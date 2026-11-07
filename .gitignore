@@ -1,2 +1,39 @@
-*.ini
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.ruff_cache/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+
+# Models and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.joblib
+*.pkl
+*.safetensors
+
+# Datasets
+*.parquet
+
+# ML experiment artifacts
+mlruns/
+mlartifacts/
+wandb/
+lightning_logs/
+runs/
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Local IDE files
+.vscode/
+.idea/
 /data

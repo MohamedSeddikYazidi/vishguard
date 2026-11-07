@@ -1,15 +1,15 @@
 # Research Blueprint & Engineering Roadmap: Détection du Vishing (Voice Phishing)
 
-**Project:** Détection du Vishing using the VISHGUARD Dataset  
-**Role:** AI Research Assistant & MLOps Engineer  
-**Date:** November 2026  
-**Status:** Implementation Phase Kick-off  
+**Project:** Détection du Vishing using the VISHGUARD Dataset
+**Role:** AI Research Assistant & MLOps Engineer
+**Date:** November 2026
+**Status:** Implementation Phase Kick-off
 
 ---
 
 ## Executive Summary
 
-This document establishes the theoretical foundation, empirical dataset analysis, deep learning architecture, bias mitigation strategies, engineering execution roadmap, and collaborative 4-person team workflow for detecting **Voice Phishing (Vishing)**. 
+This document establishes the theoretical foundation, empirical dataset analysis, deep learning architecture, bias mitigation strategies, engineering execution roadmap, and collaborative 4-person team workflow for detecting **Voice Phishing (Vishing)**.
 
 Using the multilingual **VISHGUARD** dataset (English, French, and Modern Standard Arabic) along with the conversational **ASLC-448** Arabic scam benchmark, this project investigates multimodal detection combining linguistic features, acoustic foundation embeddings, and prosodic markers, while resolving the critical challenge of **validity bias** in synthetic Text-to-Speech (TTS) datasets.
 
@@ -63,7 +63,7 @@ The VISHGUARD corpus exhibits near-perfect class balance across all three suppor
 
 #### Audio & Lexical Profiles
 * **Audio Characteristics**:
-  * Sampling rates vary across files (`24,000 Hz`, `44,100 Hz`, and `48,000 Hz`) with a mix of stereo and mono audio.  
+  * Sampling rates vary across files (`24,000 Hz`, `44,100 Hz`, and `48,000 Hz`) with a mix of stereo and mono audio.
     > **Data Engineering Requirement:** Audio must be systematically resampled to **16 kHz mono 16-bit PCM** during ingestion.
   * Audio duration: $\mu = 21.74\,\text{s}$, $\sigma = 5.97\,\text{s}$, range $[10.00\,\text{s}, 38.05\,\text{s}]$, median $= 20.93\,\text{s}$.
 * **Lexical Properties**:
@@ -92,18 +92,18 @@ The VISHGUARD corpus exhibits near-perfect class balance across all three suppor
 
 ### 2.1 Research Questions (RQs) Formulation
 
-* **RQ1: Value of Multimodality**  
-  *Do emotional, prosodic, and acoustic signals provide complementary predictive value beyond lexical transcripts alone?*  
+* **RQ1: Value of Multimodality**
+  *Do emotional, prosodic, and acoustic signals provide complementary predictive value beyond lexical transcripts alone?*
   * **Hypothesis:** Lexical models capture scam semantic cues (e.g., "bank fraud department", "immediate wire transfer"), but acoustic and prosodic models capture conversational urgency, synthetic stress, and speaking rate, enhancing detection early in the call and reducing false alarms.
   * **Validation Protocol:** Modality ablation matrix: Text-only vs. Audio-only vs. Early Fusion (concatenation) vs. Cross-Attention Fusion.
 
-* **RQ2: Cross-Lingual & Cross-Speaker Generalization**  
-  *Does the multimodal architecture generalize across languages (EN, FR, MSA) and unseen speech domains?*  
+* **RQ2: Cross-Lingual & Cross-Speaker Generalization**
+  *Does the multimodal architecture generalize across languages (EN, FR, MSA) and unseen speech domains?*
   * **Hypothesis:** Shared cross-lingual representations (XLM-R / XLS-R) learn language-agnostic persuasion semantics, enabling effective zero-shot and few-shot cross-lingual transfer.
   * **Validation Protocol:** Leave-One-Language-Out (LOLO) experiments (e.g., train on EN + FR, evaluate zero-shot on AR).
 
-* **RQ3: Validity Bias & Synthetic TTS Fingerprints**  
-  *To what extent do model predictions rely on synthetic TTS artifacts (vocoder phase quirks, high-frequency spectral artifacts) rather than genuine social-engineering markers?*  
+* **RQ3: Validity Bias & Synthetic TTS Fingerprints**
+  *To what extent do model predictions rely on synthetic TTS artifacts (vocoder phase quirks, high-frequency spectral artifacts) rather than genuine social-engineering markers?*
   * **Hypothesis:** Deep speech encoders can easily overfit to the single neural TTS voice used per language in VISHGUARD.
   * **Validation Protocol:** Out-of-distribution evaluation against ASLC-448 (real human speech) and synthetic perturbation stress tests.
 
@@ -206,6 +206,7 @@ To support scaling from thousands of calls to enterprise telecommunication volum
   def extract_multimodal_features_partition(iterator):
       """Distributed partition mapper for audio-text feature extraction."""
       import torchaudio
+
       model = load_frozen_feature_extractor()
       for batch in iterator:
           wav_16k = preprocess_audio(batch["audio_path"])
@@ -214,7 +215,7 @@ To support scaling from thousands of calls to enterprise telecommunication volum
               "id": batch["id"],
               "audio_features": ssl_feats.numpy(),
               "text": batch["script"],
-              "label": batch["type"]
+              "label": batch["type"],
           }
   ```
 * **Memory-Mapped Streaming DataLoaders**: PyTorch `IterableDataset` with memory mapping (`mmap`) prevents RAM saturation during high-throughput GPU training.
@@ -292,7 +293,7 @@ VishGuard/
 
 ## 5. Team Organization & Collaborative 4-Person Work Breakdown
 
-To ensure **equal workload, identical learning progression, and maximum collaboration**, the team operates via an **End-to-End Modality Stream Matrix**. 
+To ensure **equal workload, identical learning progression, and maximum collaboration**, the team operates via an **End-to-End Modality Stream Matrix**.
 
 No member is relegated to pure boilerplate: **every member conducts exploratory data analysis, every member builds and trains machine learning models, every member contributes to the engineering pipeline, and every member leads a core research evaluation**.
 
