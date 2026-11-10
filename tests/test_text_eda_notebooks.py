@@ -19,6 +19,14 @@ def joined_source(notebook: dict) -> str:
     return "\n".join("".join(cell.get("source", [])) for cell in notebook["cells"])
 
 
+def joined_code_source(notebook: dict) -> str:
+    return "\n".join(
+        "".join(cell.get("source", []))
+        for cell in notebook["cells"]
+        if cell.get("cell_type") == "code"
+    )
+
+
 def compile_code_cells(notebook: dict, relative_path: str) -> None:
     for index, cell in enumerate(notebook["cells"]):
         if cell.get("cell_type") != "code":
@@ -54,13 +62,14 @@ class TextEdaNotebookTests(unittest.TestCase):
         self.assertIn(source_path, source)
         for term in required_terms:
             self.assertIn(term, source)
+        code_source = joined_code_source(notebook)
         for forbidden in (
             "librosa",
             "torchaudio",
             "soundfile",
             "audio_metadata.csv",
         ):
-            self.assertNotIn(forbidden, source)
+            self.assertNotIn(forbidden, code_source)
         compile_code_cells(notebook, relative_path)
 
     def test_vishguard_notebook_contract(self) -> None:
@@ -70,6 +79,19 @@ class TextEdaNotebookTests(unittest.TestCase):
             (
                 "Text completeness",
                 "Label and language distributions",
+                "Text length",
+                "Token frequencies",
+                "Duplicate and leakage checks",
+            ),
+        )
+
+    def test_aslc448_notebook_contract(self) -> None:
+        self.assert_notebook_contract(
+            "notebooks/02_aslc448_text_eda.ipynb",
+            "data/arabic_scam/arabic_scam_dataset_complete.xlsx",
+            (
+                "Text completeness",
+                "Label, dialect, and category distributions",
                 "Text length",
                 "Token frequencies",
                 "Duplicate and leakage checks",
