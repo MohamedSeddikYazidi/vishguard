@@ -37,3 +37,6 @@ runs/
 .vscode/
 .idea/
 /data
+
+# Local Git worktrees
+/.worktrees/
