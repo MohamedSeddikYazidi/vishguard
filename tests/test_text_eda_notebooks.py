@@ -81,6 +81,10 @@ class TextEdaNotebookTests(unittest.TestCase):
                 "Label and language distributions",
                 "Text length",
                 "Token frequencies",
+                "Annotation distributions and co-occurrence",
+                "annotation_summaries",
+                "annotation_prevalence",
+                "annotation_cooccurrence",
                 "Duplicate and leakage checks",
             ),
         )
