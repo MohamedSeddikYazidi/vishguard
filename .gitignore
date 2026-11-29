@@ -30,7 +30,11 @@ mlartifacts/
 wandb/
 lightning_logs/
 runs/
-
+mlruns/
+mlflow.db
+mlartifacts/
+artifacts/features/*.npz
+artifacts/fusion/*.npz
 # Notebook temporary files
 .ipynb_checkpoints/
 
