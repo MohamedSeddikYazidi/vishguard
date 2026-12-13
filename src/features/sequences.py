@@ -27,20 +27,9 @@ def latent_length(length, kernels, strides):
 
 def compress(sequence, maximum=128):
     sequence = np.asarray(sequence)
-    if (
-        sequence.ndim != 2
-        or not len(sequence)
-        or not np.isfinite(sequence).all()
-        or maximum < 1
-    ):
+    if sequence.ndim != 2 or not len(sequence) or not np.isfinite(sequence).all() or maximum < 1:
         raise ValueError("invalid feature sequence")
     edges = np.linspace(0, len(sequence), min(maximum, len(sequence)) + 1, dtype=int)
     regions = list(zip(edges[:-1].tolist(), edges[1:].tolist()))
-    result = np.stack([sequence[a:b].mean(axis=0) for a, b in regions]).astype(
-        np.float32
-    )
-    return result, {
-        "original_length": len(sequence),
-        "compressed_length": len(result),
-        "regions": regions,
-    }
+    result = np.stack([sequence[a:b].mean(axis=0) for a, b in regions]).astype(np.float32)
+    return result, {"original_length": len(sequence), "compressed_length": len(result), "regions": regions}

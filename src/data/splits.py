@@ -25,75 +25,30 @@ def digest(data):
 
 
 def canonical(value):
-    return json.dumps(
-        value, sort_keys=True, ensure_ascii=False, separators=(",", ":")
-    ).encode("utf-8")
+    return json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
 
 def config(path):
     value = yaml.safe_load(path.read_text(encoding="utf-8"))["split"]
-    required = {
-        "dataset_version",
-        "dataset_path",
-        "id_column",
-        "target_column",
-        "text_column",
-        "audio_column",
-        "language_column",
-        "strategy",
-        "seed",
-        "ratios",
-        "near_duplicate",
-        "normalization",
-        "duplicate_rule",
-        "output_dir",
-        "split_version",
-        "ratio_tolerance",
-        "class_tolerance",
-    }
+    required = {"dataset_version", "dataset_path", "id_column", "target_column", "text_column",
+                "audio_column", "language_column", "strategy", "seed", "ratios", "near_duplicate",
+                "normalization", "duplicate_rule", "output_dir", "split_version",
+                "ratio_tolerance", "class_tolerance"}
     if set(value) != required:
-        raise ValueError(
-            f"split keys mismatch: missing={required - set(value)}, extra={set(value) - required}"
-        )
-    for key in (
-        "dataset_version",
-        "dataset_path",
-        "id_column",
-        "target_column",
-        "text_column",
-        "audio_column",
-        "language_column",
-        "output_dir",
-        "split_version",
-    ):
+        raise ValueError(f"split keys mismatch: missing={required-set(value)}, extra={set(value)-required}")
+    for key in ("dataset_version", "dataset_path", "id_column", "target_column", "text_column",
+                "audio_column", "language_column", "output_dir", "split_version"):
         if not isinstance(value[key], str) or not value[key].strip():
             raise ValueError(f"{key} must be a nonempty string")
-    if (
-        value["strategy"] != "stratified_similarity_groups"
-        or value["normalization"] != "nfkc_casefold_whitespace_v1"
-        or value["duplicate_rule"] != "group_exact_and_near_text"
-    ):
+    if value["strategy"] != "stratified_similarity_groups" or value["normalization"] != "nfkc_casefold_whitespace_v1" or value["duplicate_rule"] != "group_exact_and_near_text":
         raise ValueError("unsupported splitting strategy or duplicate rule")
     if type(value["seed"]) is not int or value["seed"] < 0:
         raise ValueError("seed must be a nonnegative integer")
     ratios = value["ratios"]
-    if (
-        set(ratios) != set(NAMES)
-        or any(
-            type(ratios[n]) not in (int, float) or not 0 < ratios[n] < 1 for n in NAMES
-        )
-        or abs(sum(ratios.values()) - 1) > 1e-9
-    ):
-        raise ValueError(
-            "ratios must contain positive train, val, test values summing to one"
-        )
+    if set(ratios) != set(NAMES) or any(type(ratios[n]) not in (int, float) or not 0 < ratios[n] < 1 for n in NAMES) or abs(sum(ratios.values())-1) > 1e-9:
+        raise ValueError("ratios must contain positive train, val, test values summing to one")
     near = value["near_duplicate"]
-    if (
-        set(near) != {"method", "threshold"}
-        or near["method"] != "tfidf_char_3_5_cosine"
-        or type(near["threshold"]) not in (int, float)
-        or not 0 < near["threshold"] <= 1
-    ):
+    if set(near) != {"method", "threshold"} or near["method"] != "tfidf_char_3_5_cosine" or type(near["threshold"]) not in (int, float) or not 0 < near["threshold"] <= 1:
         raise ValueError("unsupported near duplicate settings")
     for key in ("ratio_tolerance", "class_tolerance"):
         if type(value[key]) not in (int, float) or not 0 <= value[key] < 1:
@@ -109,25 +64,14 @@ def load_rows(path, cfg):
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
         raise ValueError("dataset must be a nonempty JSON list")
-    needed = [
-        cfg[k]
-        for k in (
-            "id_column",
-            "target_column",
-            "text_column",
-            "audio_column",
-            "language_column",
-        )
-    ]
+    needed = [cfg[k] for k in ("id_column", "target_column", "text_column", "audio_column", "language_column")]
     if len(set(needed)) != len(needed):
         raise ValueError("configured columns must be distinct")
     ids = set()
     audio_paths = set()
     audio_root = path.parent.resolve()
     for row in rows:
-        if not isinstance(row, dict) or any(
-            not isinstance(row.get(k), str) or not row[k].strip() for k in needed
-        ):
+        if not isinstance(row, dict) or any(not isinstance(row.get(k), str) or not row[k].strip() for k in needed):
             raise ValueError("missing or empty required dataset field")
         sample_id = row[cfg["id_column"]]
         if sample_id in ids:
@@ -135,11 +79,7 @@ def load_rows(path, cfg):
         ids.add(sample_id)
         audio_value = Path(row[cfg["audio_column"]])
         audio_path = (audio_root / audio_value).resolve()
-        if (
-            audio_value.is_absolute()
-            or audio_value.drive
-            or not audio_path.is_relative_to(audio_root)
-        ):
+        if audio_value.is_absolute() or audio_value.drive or not audio_path.is_relative_to(audio_root):
             raise ValueError("audio path escapes dataset directory")
         if not audio_path.is_file():
             raise ValueError("missing linked audio file")
@@ -189,21 +129,10 @@ def assign(grouped, cfg):
     counts = {name: Counter() for name in NAMES}
     for label in labels:
         subset = [g for g in grouped if g[0][target] == label]
-        subset.sort(
-            key=lambda g: (
-                -len(g),
-                digest(f"{cfg['seed']}:{min(r[id_key] for r in g)}".encode()),
-            )
-        )
+        subset.sort(key=lambda g: (-len(g), digest(f"{cfg['seed']}:{min(r[id_key] for r in g)}".encode())))
         for group in subset:
             # Greedy per-class balance; large related components take priority.
-            name = min(
-                NAMES,
-                key=lambda n: (
-                    counts[n][label] / cfg["ratios"][n] / totals[label],
-                    NAMES.index(n),
-                ),
-            )
+            name = min(NAMES, key=lambda n: (counts[n][label] / cfg["ratios"][n] / totals[label], NAMES.index(n)))
             allocated[name].extend(r[id_key] for r in group)
             counts[name][label] += len(group)
     return {name: sorted(allocated[name]) for name in NAMES}
@@ -212,9 +141,7 @@ def assign(grouped, cfg):
 def read_manifests(directory):
     result = {}
     for name in NAMES:
-        with (directory / f"{name}_ids.csv").open(
-            newline="", encoding="utf-8"
-        ) as handle:
+        with (directory / f"{name}_ids.csv").open(newline="", encoding="utf-8") as handle:
             reader = csv.DictReader(handle)
             if reader.fieldnames != ["sample_id"]:
                 raise ValueError("invalid manifest schema")
@@ -236,13 +163,10 @@ def validate(rows, grouped, assignments, cfg):
     for name in NAMES:
         subset = [r for r in rows if owner[r[id_key]] == name]
         distributions[name] = dict(sorted(Counter(r[target] for r in subset).items()))
-        if abs(len(subset) / len(rows) - cfg["ratios"][name]) > cfg["ratio_tolerance"]:
+        if abs(len(subset)/len(rows) - cfg["ratios"][name]) > cfg["ratio_tolerance"]:
             raise ValueError(f"{name} size exceeds tolerance")
         for label, total in labels.items():
-            if (
-                abs(distributions[name].get(label, 0) / total - cfg["ratios"][name])
-                > cfg["class_tolerance"]
-            ):
+            if abs(distributions[name].get(label, 0)/total - cfg["ratios"][name]) > cfg["class_tolerance"]:
                 raise ValueError(f"{name} class {label} exceeds tolerance")
     return distributions
 
@@ -258,9 +182,7 @@ def run(cfg_path, mode):
         distributions = validate(rows, grouped, assignments, cfg)
         output.mkdir(parents=True, exist_ok=True)
         for name in NAMES:
-            with (output / f"{name}_ids.csv").open(
-                "w", newline="", encoding="utf-8"
-            ) as handle:
+            with (output / f"{name}_ids.csv").open("w", newline="", encoding="utf-8") as handle:
                 writer = csv.writer(handle, lineterminator="\n")
                 writer.writerow(["sample_id"])
                 writer.writerows([[i] for i in assignments[name]])
@@ -269,56 +191,30 @@ def run(cfg_path, mode):
         distributions = validate(rows, grouped, assignments, cfg)
         if assignments != assign(grouped, cfg):
             raise ValueError("manifests differ from deterministic assignments")
-    checksums = {
-        name: digest((output / f"{name}_ids.csv").read_bytes()) for name in NAMES
-    }
+    checksums = {name: digest((output / f"{name}_ids.csv").read_bytes()) for name in NAMES}
     metadata = {
-        "dataset_version": cfg["dataset_version"],
-        "dataset_sha256": digest(source.read_bytes()),
-        "split_version": cfg["split_version"],
-        "strategy": cfg["strategy"],
-        "seed": cfg["seed"],
-        "config_sha256": digest(canonical(cfg)),
-        "requested_ratios": cfg["ratios"],
+        "dataset_version": cfg["dataset_version"], "dataset_sha256": digest(source.read_bytes()),
+        "split_version": cfg["split_version"], "strategy": cfg["strategy"], "seed": cfg["seed"],
+        "config_sha256": digest(canonical(cfg)), "requested_ratios": cfg["ratios"],
         "actual_sizes": {n: len(assignments[n]) for n in NAMES},
         "class_distributions": distributions,
-        "group_statistics": {
-            "groups": len(grouped),
-            "multi_sample_groups": sum(len(g) > 1 for g in grouped),
-            "largest_group": max(map(len, grouped)),
-        },
-        "exclusions": {"count": 0, "reason": "none"},
-        "manifest_sha256": checksums,
-        "software": {
-            "python": sys.version.split()[0],
-            "numpy": np.__version__,
-            "scipy": scipy.__version__,
-            "scikit_learn": sklearn.__version__,
-            "pyyaml": yaml.__version__,
-        },
+        "group_statistics": {"groups": len(grouped), "multi_sample_groups": sum(len(g)>1 for g in grouped),
+                             "largest_group": max(map(len, grouped))},
+        "exclusions": {"count": 0, "reason": "none"}, "manifest_sha256": checksums,
+        "software": {"python": sys.version.split()[0], "numpy": np.__version__,
+                     "scipy": scipy.__version__, "scikit_learn": sklearn.__version__, "pyyaml": yaml.__version__},
     }
     if mode == "validate":
-        stored = json.loads(
-            (output / "split_metadata.json").read_text(encoding="utf-8")
-        )
+        stored = json.loads((output / "split_metadata.json").read_text(encoding="utf-8"))
         if stored != metadata:
-            raise ValueError(
-                "frozen metadata differs from dataset, config, or manifests"
-            )
+            raise ValueError("frozen metadata differs from dataset, config, or manifests")
     else:
         (output / "split_metadata.json").write_bytes(canonical(metadata) + b"\n")
-    report = {
-        "status": "valid",
-        "sample_count": len(rows),
-        "split_sizes": metadata["actual_sizes"],
-        "class_distributions": distributions,
-        "groups": metadata["group_statistics"],
-        "exact_duplicate_text_groups": sum(n > 1 for n in Counter(texts).values()),
-        "conflicting_target_groups": 0,
-        "group_overlap": 0,
-        "sample_overlap": 0,
-        "excluded_samples": 0,
-    }
+    report = {"status": "valid", "sample_count": len(rows), "split_sizes": metadata["actual_sizes"],
+              "class_distributions": distributions, "groups": metadata["group_statistics"],
+              "exact_duplicate_text_groups": sum(n>1 for n in Counter(texts).values()),
+              "conflicting_target_groups": 0, "group_overlap": 0, "sample_overlap": 0,
+              "excluded_samples": 0}
     (output / "split_report.json").write_bytes(canonical(report) + b"\n")
     return report
 

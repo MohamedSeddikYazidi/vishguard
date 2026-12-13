@@ -1,0 +1,4 @@
+# Preserve exact source bytes used by the Phase 1 feature and split artifacts.
+/src/data/splits.py text eol=lf
+/src/features/encoders.py text eol=lf
+/src/features/sequences.py text eol=lf

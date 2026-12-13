@@ -23,6 +23,8 @@ repos:
       - id: ruff-check
         args: [--fix]
       - id: ruff-format
+        # These exact source bytes are recorded in the Phase 1 artifact provenance.
+        exclude: '^src/(?:data/splits|features/(?:encoders|sequences))\.py$'
 
   # Clean Jupyter notebook outputs
   - repo: https://github.com/kynan/nbstripout

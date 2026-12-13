@@ -1,6 +1,6 @@
-# Phase 1 implementation status (2026-12-12)
+# Multimodal feature extraction and cache verification
 
-The Phase 1 continuation adds guarded extraction, staging and publication of completed caches, and local MLflow tracking. See the manual workflow below. The hardware and dataset measurements below come from the first implementation pass.
+Phase 1 completed guarded extraction, publication of the four train and validation caches, and local MLflow tracking. Phase 1.5 restored the exact source bytes recorded by those caches and verified them with the strict validator. Dataset and hardware measurements below describe the original local inspection. See [HANDOFF.md](HANDOFF.md) for run IDs and production measurements.
 
 ## Verified local hardware
 
@@ -8,13 +8,13 @@ Windows 11 Professional x64; Intel i5-12500H (16 logical cores); 33,268,216 KiB 
 
 ## Verified source metadata
 
-Hugging Face metadata API resolved FacebookAI/xlm-roberta-base to e73636d4f797dec63c3081bb6ed5c7b0bb3f2089 (MIT) and facebook/wav2vec2-xls-r-300m to 1a640f32ac3e39899438a2931f9924c02f080a54 (Apache 2.0). No model weights were fetched.
+The initial metadata-only inspection resolved `FacebookAI/xlm-roberta-base` to `e73636d4f797dec63c3081bb6ed5c7b0bb3f2089` (MIT) and `facebook/wav2vec2-xls-r-300m` to `1a640f32ac3e39899438a2931f9924c02f080a54` (Apache 2.0). The subsequent smoke and production runs used these same revisions.
 
 ## Dataset inspection
 
 All 3,059 calls passed manifest checksums, strict ID membership, unique contained audio-path checks, filename identity, and transcript-file correspondence. Training duration min/median/p95/max is 9.999875/20.931/31.792993/37.091995 seconds. Whitespace word counts are 24/48/74/89 at the same percentiles. Rates are 24 kHz (1,102), 44.1 kHz (796), and 48 kHz (241). Audio is stereo for 1,774 calls and mono for 365. Expected 20-second windows with 2-second overlap yield 3,295 training chunks. All 2,139 training WAV files decoded, with zero empty or nonfinite recordings. Checkpoint tokenizer statistics are pending.
 
-Maximum float32 feature payload across 3,059 calls is 2,806,644,736 bytes (128 positions, 768+1,024 dimensions). Allow at least a second copy for DVC plus temporary shards, metadata, and model downloads. This excludes package-installation disk use. Batch defaults are provisional and measured encoder VRAM remains pending.
+Maximum float32 feature payload across 3,059 calls is 2,806,644,736 bytes (128 positions, 768+1,024 dimensions). Allow for a DVC copy, temporary shards, metadata, and checkpoint downloads in the staging budget. The measured production peaks were approximately 1.13 GB allocated for text and 1.74 GB for audio. See [HANDOFF.md](HANDOFF.md#production-evidence) for exact measurements and batch settings.
 
 ## Implemented components
 
@@ -22,11 +22,11 @@ The call loader reuses split utilities and joins strictly by call ID. The featur
 
 ## Verification on 2026-12-13
 
-Python 3.13.12, PyTorch 2.10.0+cu128, CUDA runtime 12.8, Transformers 4.57.6 and MLflow 3.18.1 were verified locally. The synthetic CUDA allocation, matrix multiplication and synchronization passed. CUDA reported 7,451,181,056 free bytes out of 8,585,216,000 at the import check. Both split stages were reconciled and all ten split SHA-256 checksums matched the original baseline. Real checkpoint compatibility and encoder peak VRAM remain manual smoke checks. See [EXPERIMENT_TRACKING.md](EXPERIMENT_TRACKING.md) for the local UI command.
+Python 3.13.12, PyTorch 2.10.0+cu128, CUDA runtime 12.8, Transformers 4.57.6, and MLflow 3.18.1 were verified locally. Synthetic CUDA allocation, matrix multiplication, and synchronization passed. The four production stages completed and have local DVC lock entries. All four production partitions and both smoke caches passed the strict CLI validator again after Phase 1.5 source restoration. All ten frozen split SHA-256 values matched the baseline.
 
-The 20-test suite passed, including mocked text and audio encoders, staged extraction and resume against a temporary SQLite database, corruption and source invalidation, authorization, and dataset alignment. Ruff, dependency checks, lock consistency and `git diff --check` passed. Root DVC dry reproduction selected only the split stages. The explicit feature stage resolved in a DVC dry run and has no execution lock entries yet.
+Root dataset and split DVC status is current. The separate feature pipeline retains extraction-time metadata and reports seven source dependencies as modified. The cache validator checks current representation provenance and payloads independently of feature stage freshness. See [DECISIONS.md](DECISIONS.md#phase-15-source-provenance-reconciliation-2026-12-13) for the remediation boundary and supported follow-up operation.
 
-Manual workflow from PowerShell at the repository root:
+Historical extraction workflow from PowerShell at the repository root. For cache consumption, use the `validate` commands. Any smoke or production extraction requires separate authorization and review of DVC dependency state.
 
 ```powershell
 uv run --no-sync python -m src.features.cli cuda-check
@@ -67,7 +67,7 @@ The disk check uses the expected maximum tensor payload, metadata, one temporary
 
 Feature identity covers the settings and packages that affect representations, pinned encoder and sequence code, and frozen inputs. It excludes disk policy, tracking packages, and timing orchestration. The two pre-audit smoke caches remain readable with their original metadata and checksums through an explicit source-revision compatibility check. Changes to encoder or sequence code outside that equivalence still invalidate the applicable cache.
 
-## Production readiness audit
+## Historical smoke audit
 
 Both real smoke runs reached 100%, passed cache validation, and ended FINISHED in MLflow. They processed the same two Arabic training calls. Text tensors were `[86, 768]` and `[89, 768]`, each from a single window without compression. Audio tensors were both `[128, 1024]`, compressed from 1,505 and 1,576 frames. Both recordings were stereo, sampled at 44.1 and 48 kHz, and each crossed the 20-second chunk boundary. All values were finite float32. The audited encoder revisions match the pinned configuration.
 

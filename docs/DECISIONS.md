@@ -10,11 +10,36 @@ Adopt cosine 0.85 for a separately versioned call-level split after reviewing th
 
 ## Python environment for frozen splits (2026-12-12)
 
-Use uv with `pyproject.toml`, `.python-version`, and `uv.lock` as the single dependency declaration and resolved lock. Pin Python 3.13.12 and the direct split-library versions recorded in v1/v2 metadata. Include DVC S3 support; keep Ruff and notebook packages in development/EDA groups. The former `requirements-split.txt` was removed after a clean uv environment passed tests and both split validations. Forced DVC reproduction under that environment preserved all ten frozen artifact hashes. PyTorch, Transformers, audio, and GPU stacks remain future decisions. See [ENVIRONMENT.md](ENVIRONMENT.md).
+Use uv with `pyproject.toml`, `.python-version`, and `uv.lock` as the single dependency declaration and resolved lock. Pin Python 3.13.12 and the direct split-library versions recorded in v1/v2 metadata. Include DVC S3 support and keep Ruff and notebook packages in development and EDA groups. The former `requirements-split.txt` was removed after a clean uv environment passed tests and both split validations. Forced DVC reproduction under that environment preserved all ten frozen artifact hashes. The multimodal stack was selected during Phase 1. See [ENVIRONMENT.md](ENVIRONMENT.md).
 
 ## Phase 1 foundation (2026-12-12)
-Pin encoder metadata revisions and select the official PyTorch CUDA 12.8 wheel index for the local RTX 4060. Keep model loading opt-in and batch size 1 provisional. Implementation is incomplete; production is not approved. See MULTIMODAL_ARCHITECTURE.md.
+The foundation pinned encoder metadata revisions and selected the official PyTorch CUDA 12.8 wheel index for the local RTX 4060. Model loading was opt-in and batch size one was provisional. The continuation updated those batch settings and recorded the authorization requirements for production. See [MULTIMODAL_ARCHITECTURE.md](MULTIMODAL_ARCHITECTURE.md).
 
 ## Phase 1 continuation (2026-12-13)
 
 Use four text windows and one audio chunk per forward pass initially. Publish only verified caches and keep resumable shards outside final DVC outputs. Record each attempt in local SQLite. Require explicit authorization for pretrained smoke inference, production extraction, and separate test access. Validate real encoder behavior and peak VRAM with the manual smoke protocol before production.
+
+## Phase 1.5 source provenance reconciliation (2026-12-13)
+
+Restore the exact extraction-time encoder and sequence source bytes and retain the existing strict validator. Ruff 0.17.4 applied to the recovered blobs produced the committed `0f8175e` files byte for byte. Both historical and formatted files are UTF-8 without a BOM, with LF line endings only and identical comments. Normalizing line endings leaves the differences intact. The formatting changed wrapping, spacing, and optional parentheses and trailing commas. Python ASTs and function instructions match. The formatted encoder module adds import-time `NOP` instructions and changes source locations. This comparison supports exact restoration without a claim of cross-platform runtime equivalence.
+
+| Source | Original Git blob | Extraction-time SHA-256 | Formatted SHA-256 at `0f8175e` | Original → formatted bytes / LF lines |
+| --- | --- | --- | --- | --- |
+| `src/features/encoders.py` | `97724729bb103c40e0b60429fdaa9d1979eee29d` | `773e1a6acbdd4bbd1276c559948af69d6c0e5ae5f9912fc7271deb26551a3e63` | `497c41bcfaff154dc6e74a807bad4b26d9148c9548bf5a7a3d13837e08bc8b8b` | 6,465 / 139 → 7,031 / 196 |
+| `src/features/sequences.py` | `bee84bb7fa7ef2ae74e7b37fb2c1d8748e7bf3d2` | `eab6206ef031f66c8140d4c2514f90bb28c96f0d954004082e15dfdee1d1b9dc` | `ec8e490ad4c4259e8ddd8b27a3797101093dcb0a5c13fa970ee76e593734abe2` | 1,393 / 35 → 1,478 / 46 |
+
+Restore `src/data/splits.py` from blob `abdc1519b625b8c4bf36408782093742a579016c` as well. It matches the locked MD5 `ca03a5d0fe0eb82239ac5dc62b1f2f7a` and the formatted file has the same AST and compiled instructions. This clears root DVC dependency drift with all frozen assignments and reports intact. Git had system-level `core.autocrlf=true`, an unset `core.eol`, and no applicable attributes. Pin LF for these three files in `.gitattributes` and exclude only these paths from the Ruff formatting hook. Lint still applies. Keep these paths out of ad hoc formatting runs while they anchor these artifacts.
+
+The four feature stages still report seven modified source dependencies. Git blobs matching the lock were recovered for `src/features/{cache,extract,operations,settings}.py`, `src/data/multimodal.py`, and `src/tracking/local.py`. Their ASTs match the current files. The original `src/features/cli.py` bytes for locked MD5 `98828f3e77406b614817c68e404cc639` were unavailable in the local Git and DVC objects checked, so its exact diff is unverified. DVC reported dependency drift only. Preserve both original lockfiles and all feature cache files and MLflow runs. The feature DVC lock remains historical evidence and the strict cache validator is the Phase 2 consumption gate.
+
+If the team later reviews the CLI difference and approves adopting the verified outputs under the current orchestration, use the following supported metadata operation from the repository root. Record it as metadata adoption and retain the original lock as historical evidence. Verify strict validation, output tree hashes, and DVC status around the operation. Phase 1.5 left this decision open.
+
+```powershell
+$featureStages = @(
+    'configs/features/dvc.yaml:extract@text-train'
+    'configs/features/dvc.yaml:extract@audio-train'
+    'configs/features/dvc.yaml:extract@text-val'
+    'configs/features/dvc.yaml:extract@audio-val'
+)
+uv run --no-sync dvc commit --force --no-relink $featureStages
+```

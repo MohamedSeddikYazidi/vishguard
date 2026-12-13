@@ -1,6 +1,6 @@
 # VISHGUARD engineering handoff
 
-Snapshot date: 2026-12-13. Phase 1 production extraction completed locally for training and validation. Phase 2 is approved for implementation in a new conversation. Resolve the source fingerprint mismatch below before connecting the production caches to model code.
+Snapshot date: 2026-12-13. Phase 1 production extraction completed locally for training and validation. Phase 1.5 restored the original representation source bytes and verified the production caches. Phase 2 model and dataset implementation is pending. See [EXPERIMENTS.md](EXPERIMENTS.md) for the approved experiment protocol.
 
 ## Project and workspace
 
@@ -12,7 +12,7 @@ VISHGUARD researches whether lexical and acoustic evidence improve detection of 
 | RQ2 | Assess cross-language and cross-speaker or speech-domain generalization. Design a separate leave-one-language-out protocol. The mixed-language Split v2 does not establish unseen language or speaker performance. |
 | RQ3 | Measure reliance on synthetic TTS or vocoder fingerprints through perturbation testing and transfer to the separate ASLC-448 corpus. Reconcile its text/audio coverage and label mapping before evaluation. |
 
-Work in `C:/Users/user/Desktop/VishGuard`, on `feature/multimodal-fusion`, at HEAD `10b9404` as inspected. There is also a detached worktree under the local Kilo pool, at `aa34895`. Use the active VishGuard worktree for continuity. Git contains staged Phase 1 files and unstaged changes, including formatting in source, tests, and the feature lock. A fresh clone of HEAD alone will not have this working state. Preserve the index and working tree before making further changes.
+Use the active worktree at `C:/Users/user/Desktop/VishGuard` on `feature/multimodal-fusion`. Phase 1 is committed at `0f8175e`. The local Phase 1.5 source and documentation changes were prepared on top of that commit. The original extraction runs recorded `10b9404` and a dirty working tree, which remains their historical Git provenance.
 
 The root holds `params.yaml`, the uv environment files, and the Dataset/Split DVC definitions. `data/` holds local DVC-managed raw data, `notebooks/` holds text EDA, `src/data/` holds manifest and call loaders, `src/features/` holds extraction and cache utilities, and `src/tracking/` holds MLflow integration. `configs/` holds the historical split and opt-in feature pipeline. `artifacts/` holds local manifests and feature caches, `mlruns-local/` holds SQLite and aggregate reports, and `tests/` holds unittest coverage. The proposed modeling and training modules are future work.
 
@@ -55,13 +55,15 @@ Matching cache fingerprints respectively:
 
 MLflow uses SQLite at `mlruns-local/mlflow.db` and local aggregate artifacts. Runs record Git state, hashes, checkpoint revisions, phase timings, resource use, counts, throughput and validation. Inference throughput uses synchronized forwards and new chunks. Smoke runs `fcd76abe82a94688bb0ff27164b02aeb` (text) and `e8de37b9e39f4f6c8ddf378d3dfbfa42` (audio) are separate two-call runs. No model training or evaluation metrics exist in this Phase 1 evidence. [Tracking guide](EXPERIMENT_TRACKING.md)
 
-### Open provenance check before Phase 2
+### Phase 1.5 provenance verification
 
-The current working-tree text validation command returned `stale or corrupt shard`. All four stored origins differ from current origins only in source hashes. The Git **index** blobs of `src/features/encoders.py` and `src/features/sequences.py` match the exact stored SHA-256 values. The working copies parse to the same Python ASTs as those staged blobs, but formatting changed their bytes. DVC also reports modified source dependencies for the root split and opt-in feature pipelines. This handoff did not restore code, alter identities, refresh locks, or regenerate caches. First review the staged versus unstaged source and choose an explicit provenance reconciliation that preserves the working tree and caches. Re-run strict validation before consuming production features. The recorded-origin audit verifies the tensors and frozen inputs independently and should not replace that acceptance check.
+Ruff formatting changed the committed bytes of the two source files used by the cache fingerprint. The extraction-time Git blobs were recovered and restored exactly. All four production partitions and both isolated smoke caches passed the existing strict CLI validator. Text and audio call IDs matched the frozen train and validation manifests exactly. Before-and-after SHA-256 checks covered every production cache file and all ten split artifacts. The production indexes, safetensors, shard records, and original MLflow evidence retain their historical provenance.
+
+The root DVC dataset and split stages are current after exact restoration of the splitter. The opt-in extraction stages still report seven source dependencies as modified. Their feature lock remains the historical extraction record. This drift concerns extraction reproduction and lock maintenance. Strict cache validation is the gate for Phase 2 consumption. See [DECISIONS.md](DECISIONS.md) for the source hashes, prevention policy, and deferred DVC operation.
 
 ### Commands from the repository root
 
-Read-only environment, status and validation commands:
+Environment, status and cache validation commands:
 
 ```powershell
 uv lock --check
@@ -73,14 +75,14 @@ uv run --no-sync python -m src.features.cli validate --modality text --partition
 uv run --no-sync python -m src.features.cli validate --modality audio --partition val
 ```
 
-The last successful suite before closure was 21 tests. Split tests cover versions, grouping and manifests. Feature tests cover authorization, sequence processing, mock encoder execution, source validation, restart, disk and timing checks, and isolated SQLite tracking. EDA tests cover notebook contracts. The handoff reran Ruff and the lock check; use these commands to refresh the suite in the next session:
+The unittest suite covers versions, grouping and manifests, extraction authorization, sequence processing, mock encoders, cache validation, restart, disk and timing checks, isolated SQLite tracking, and notebook contracts. Refresh tests and lint with:
 
 ```powershell
 uv run --no-sync python -m unittest discover -s tests -q
 uv run --no-sync ruff check src tests
 ```
 
-The exact production reproduction or resume command for each stage is below. These are manual operations, contingent on explicit authorization and the provenance reconciliation. DVC versions the successful output locally and writes `configs/features/dvc.lock`. Repeat only the interrupted target to resume. Documentation for a fresh environment and the local MLflow UI is in [ENVIRONMENT.md](ENVIRONMENT.md) and [EXPERIMENT_TRACKING.md](EXPERIMENT_TRACKING.md).
+The production reproduction or resume commands below are retained for a separately authorized extraction operation. Review the feature DVC dependency drift before using them. DVC versions successful output locally and writes `configs/features/dvc.lock`. Repeat only the interrupted target when resuming. See [ENVIRONMENT.md](ENVIRONMENT.md) and [EXPERIMENT_TRACKING.md](EXPERIMENT_TRACKING.md).
 
 ```powershell
 $env:VISHGUARD_FEATURE_EXECUTE = '1'
@@ -107,6 +109,6 @@ Test feature directories for text and audio were absent at inspection. AWS S3 sy
 ## Source of truth for the next conversation
 
 - Start with [AGENTS.md](../AGENTS.md), [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md), [ARCHITECTURE.md](ARCHITECTURE.md), [DECISIONS.md](DECISIONS.md), [ROADMAP.md](ROADMAP.md), and the [research blueprint](../RESEARCH_BLUEPRINT.md).
-- Read [DATA_SPLITS.md](DATA_SPLITS.md), the [multimodal runbook](MULTIMODAL_ARCHITECTURE.md), [ENVIRONMENT.md](ENVIRONMENT.md), and [EXPERIMENT_TRACKING.md](EXPERIMENT_TRACKING.md). Historical verification notes in those files predate the production evidence and current source drift documented here.
+- Read [DATA_SPLITS.md](DATA_SPLITS.md), the [multimodal runbook](MULTIMODAL_ARCHITECTURE.md), [ENVIRONMENT.md](ENVIRONMENT.md), [EXPERIMENT_TRACKING.md](EXPERIMENT_TRACKING.md), and [EXPERIMENTS.md](EXPERIMENTS.md).
 - Inspect [params.yaml](../params.yaml), [split pipeline](../dvc.yaml), [split lock](../dvc.lock), [v1 configuration](../configs/splits/v1.yaml), [feature pipeline](../configs/features/dvc.yaml), [feature lock](../configs/features/dvc.lock), [pyproject.toml](../pyproject.toml), and [uv.lock](../uv.lock).
 - Read [call loader](../src/data/multimodal.py), [split loader](../src/data/splits.py), [cache reader](../src/features/cache.py), [identity and validation](../src/features/extract.py), [encoder adapters](../src/features/encoders.py), [sequence operations](../src/features/sequences.py), [CLI](../src/features/cli.py), [MLflow lifecycle](../src/tracking/local.py), and the [feature](../tests/test_feature_pipeline.py) and [split](../tests/test_splits.py) tests. Confirm the local completion indexes and matching MLflow runs before relying on any generated artifact.
