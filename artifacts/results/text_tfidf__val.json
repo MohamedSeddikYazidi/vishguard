@@ -1,0 +1,18 @@
+{
+ "run": "text_tfidf",
+ "split": "val",
+ "params": {
+  "threshold_from_val": 0.42,
+  "n_words": 26
+ },
+ "metrics": {
+  "n": 459,
+  "acc": 0.9956,
+  "macro_f1": 0.9956,
+  "auc": 0.9998,
+  "eer": 0.0044,
+  "F1_ar": 0.9933,
+  "F1_en": 0.9938,
+  "F1_fr": 1.0
+ }
+}

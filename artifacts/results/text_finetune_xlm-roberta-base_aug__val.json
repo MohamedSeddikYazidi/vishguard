@@ -1,0 +1,20 @@
+{
+ "run": "text_finetune_xlm-roberta-base_aug",
+ "split": "val",
+ "params": {
+  "base_model": "xlm-roberta-base",
+  "augment": true,
+  "best_epoch": 2,
+  "threshold_from_val": 0.13
+ },
+ "metrics": {
+  "n": 459,
+  "acc": 0.9978,
+  "macro_f1": 0.9978,
+  "auc": 1.0,
+  "eer": 0.0044,
+  "F1_ar": 0.9933,
+  "F1_en": 1.0,
+  "F1_fr": 1.0
+ }
+}

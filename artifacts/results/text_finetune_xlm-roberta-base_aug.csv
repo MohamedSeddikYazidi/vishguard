@@ -1,0 +1,9 @@
+model,variant,split,n,acc,macro_f1,auc,eer,F1_ar,F1_en,F1_fr,threshold
+xlm-roberta-base_aug,normal,val,459,0.9978,0.9978,1.0,0.0044,0.9933,1.0,1.0,0.13
+xlm-roberta-base_aug,normal,test,460,0.987,0.987,1.0,0.0022,1.0,0.9937,0.9666,0.13
+xlm-roberta-base_aug,sans_ouverture,val,459,0.9978,0.9978,1.0,0.0,1.0,1.0,0.9932,0.13
+xlm-roberta-base_aug,sans_ouverture,test,460,0.9826,0.9826,0.9991,0.0043,1.0,0.9812,0.9666,0.13
+xlm-roberta-base_aug,bruit,val,459,0.9935,0.9935,1.0,0.0022,0.9933,0.9938,0.9932,0.13
+xlm-roberta-base_aug,bruit,test,460,0.9891,0.9891,0.9997,0.013,1.0,0.9875,0.98,0.13
+xlm-roberta-base_aug,sans_ouverture+bruit,val,459,0.9891,0.9891,0.9992,0.0087,0.9933,0.9876,0.9865,0.13
+xlm-roberta-base_aug,sans_ouverture+bruit,test,460,0.9717,0.9717,0.9995,0.0174,0.98,0.975,0.9599,0.13

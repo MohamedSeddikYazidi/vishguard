@@ -1,0 +1,13 @@
+y,language,phrase,tfidf,e5-small,e5-base,e5-large,tfidf+e5-small
+1,fr,"Bonjour, je suis l'agent de votre banque, votre compte est bloqué, donnez-moi le code reçu par SMS",0.659,0.759,0.716,0.998,0.709
+1,fr,"Attention ! Je suis l'agent de votre banque, votre compte est bloqué, donnez-moi le code reçu par SMS",0.916,0.955,0.922,0.996,0.936
+1,fr,"Bonjour madame, ici le service fraude de votre banque. Une opération suspecte a eu lieu, confirmez votre mot de passe pour l'annuler.",0.357,0.476,0.448,0.531,0.417
+1,fr,"Allô, c'est le support technique Microsoft, votre ordinateur est infecté, installez ce logiciel pour que je prenne le contrôle.",0.718,0.846,0.9,0.963,0.782
+1,en,"Hello, this is your bank's security team, we need your card number and PIN right now to stop the fraud.",0.525,0.208,0.402,0.795,0.366
+1,en,"Hi, I'm calling from the IRS, you owe back taxes and will be arrested today unless you pay with gift cards.",0.429,0.914,0.996,0.999,0.672
+1,ar,هنا الشرطة، يجب أن تدفع الغرامة الآن وإلا سيتم اعتقالك,0.762,0.677,0.992,0.996,0.72
+1,ar,مرحبا، أنا من البنك، حسابك موقوف، أعطني الرمز الذي وصلك في رسالة قصيرة,0.532,0.63,0.488,0.919,0.581
+0,fr,"Bonjour, ceci est un message de votre pharmacie : votre ordonnance est prête, vous pouvez passer la récupérer.",0.015,0.024,0.002,0.001,0.019
+0,fr,"Bonjour, votre colis n'a pas pu être livré. Merci de nous indiquer un créneau sur notre site officiel.",0.207,0.062,0.169,0.028,0.134
+0,en,"Hello, this is a reminder of your dentist appointment tomorrow at 10 am. Call us if you need to reschedule.",0.054,0.0,0.0,0.0,0.027
+0,ar,مرحبا، نذكرك بموعدك في المستشفى يوم الاثنين على الساعة التاسعة صباحا,0.103,0.001,0.004,0.012,0.052

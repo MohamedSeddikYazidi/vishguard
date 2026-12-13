@@ -1,0 +1,18 @@
+{
+ "run": "text_e5-large_oldsplit",
+ "split": "test",
+ "params": {
+  "threshold_from_val": 0.84,
+  "n_words": 26
+ },
+ "metrics": {
+  "n": 459,
+  "acc": 0.9956,
+  "macro_f1": 0.9956,
+  "auc": 1.0,
+  "eer": 0.0,
+  "F1_ar": 1.0,
+  "F1_en": 0.9875,
+  "F1_fr": 1.0
+ }
+}
