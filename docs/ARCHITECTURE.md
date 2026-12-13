@@ -191,7 +191,33 @@ When making significant architectural changes:
 
 ## 14. Implemented Python environment
 
-`pyproject.toml` declares the current split runtime and DVC S3 dependencies, with `dev` and `eda` groups for Ruff and existing notebooks. `.python-version` pins Python 3.13.12 and `uv.lock` resolves transitive packages. uv creates the ignored `.venv`; `venv/` is a separate pre-existing environment. Future model and GPU dependencies are undecided and must be added only with an implementation. See `docs/ENVIRONMENT.md`.
+`pyproject.toml` declares the split runtime and DVC S3 dependencies. The `dev` and `eda` groups supply Ruff and notebook tooling. The `multimodal` group supplies the existing PyTorch CUDA 12.8 environment, encoder tooling, and MLflow. `.python-version` pins Python 3.13.12 and `uv.lock` resolves transitive packages. See [ENVIRONMENT.md](ENVIRONMENT.md).
 
 ## Phase 1 multimodal extraction
 The call loader, frozen encoder adapters, cache and tracking modules support guarded Phase 1 extraction. The default DVC pipeline covers the splits. Explicit production targets live under `configs/features`, with separate staging and finished feature paths. See [MULTIMODAL_ARCHITECTURE.md](MULTIMODAL_ARCHITECTURE.md) for the manual workflow and verification limits.
+
+## Phase 2 cached-feature classifiers
+
+`src/data/cached_features.py` exposes `CachedFeatureDataset` and `collate_features`. A dataset joins frozen train or validation membership to annotation labels by call ID and validates both production cache indexes with the Phase 1 `validate_cache` contract. Opening the dataset hashes text from the checked annotation and streams the selected WAV bytes for provenance. Sample access reads a tensor by call ID from each validated safetensors shard. The cache must remain immutable for the life of the dataset. Transcript sidecars and audio decoding are outside this path.
+
+The collator pads text and audio independently and returns `[B, Lt, 768]` and `[B, La, 1024]` inputs with boolean validity masks of shape `[B, Lt]` and `[B, La]`. `True` marks a valid position. Labels are float32 `[B]`. Call IDs and languages travel outside the model inputs.
+
+The factory accepts `concat`, `gated`, `cross_attention`, `text_only`, and `audio_only`. Each active modality uses its own `Linear → LayerNorm → GELU` projection. Concatenation and gating use masked means, and the gate uses a sigmoid per projected channel. Cross-attention adds sinusoidal positions and updates each stream from the other stream in parallel using four heads, residual connections, LayerNorm and a width-256 feed-forward sublayer. The context validity mask is inverted for PyTorch key padding. Padded query positions are cleared before masked means, and the two means are concatenated. Unimodal controls instantiate and consume only their own projection. The shared `[128, 64]` head applies GELU and dropout `0.3` and returns raw logits of shape `[B]`.
+
+```python
+import yaml
+from torch.utils.data import DataLoader
+
+from src.data.cached_features import CachedFeatureDataset, collate_features
+from src.data.splits import ROOT
+from src.models.multimodal import build_model
+
+config = yaml.safe_load((ROOT / "params.yaml").read_bytes())["model"]
+dataset = CachedFeatureDataset("val")
+loader = DataLoader(dataset, batch_size=4, collate_fn=collate_features)
+batch = next(iter(loader))
+model = build_model({**config, "variant": "cross_attention"})
+logits = model(**batch["inputs"])
+```
+
+The model configuration is separate from `split` and `multimodal` and does not enter extraction fingerprints. The shared training and evaluation pipeline remains Phase 3 work. [Experiment protocol](EXPERIMENTS.md)

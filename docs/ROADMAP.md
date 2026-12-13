@@ -8,7 +8,7 @@ The uv environment is defined by `pyproject.toml`, `.python-version`, and `uv.lo
 
 - **Phase 1 complete.** The pinned text and audio encoders produced two smoke caches and four production train and validation caches. DVC records the production outputs and local MLflow records all six extraction runs. [Handoff](HANDOFF.md#production-evidence)
 - **Phase 1.5 complete for cache consumption.** Exact source restoration cleared strict cache validation and root DVC drift. Historical feature lock dependency drift remains deferred. Cache bytes, original fingerprints, and frozen split hashes were preserved. [Decision record](DECISIONS.md#phase-15-source-provenance-reconciliation-2026-12-13)
-- **Phase 2 pending.** Build the shared cached-feature dataset, dynamic masking, and five model variants with synthetic contract tests and a train/validation cache-to-forward check. [Approved design](HANDOFF.md#approved-phase-2-design-planned)
+- **Phase 2 complete.** The cached-feature dataset, dynamic masking, and five model variants passed synthetic CPU/CUDA contract checks and train/validation cache loading, collation, and forward checks. [Implemented design](ARCHITECTURE.md#phase-2-cached-feature-classifiers)
 - **Phase 3 pending.** Build shared training and evaluation, run pilots, and then run the controlled five-variant, five-seed comparison. [Experiment protocol](EXPERIMENTS.md)
 
 ## Next research work

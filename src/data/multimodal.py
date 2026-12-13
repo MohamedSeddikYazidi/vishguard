@@ -6,8 +6,8 @@ from pathlib import Path
 from src.data.splits import canonical, config, digest, load_rows, read_manifests
 
 
-def calls(root, params):
-    cfg = config(params)
+def frozen_samples(root, cfg):
+    """Join the checked annotation and manifests without reading transcript sidecars."""
     source = root / cfg["dataset_path"]
     directory = root / cfg["output_dir"]
     metadata = json.loads(
@@ -46,18 +46,8 @@ def calls(root, params):
             if row[cfg["target_column"]] not in {"fraudulent", "legitimate"}:
                 raise ValueError("unsupported label")
             audio = source.parent / row[cfg["audio_column"]]
-            transcript_file = source.parent / "transcripts" / f"{sample_id}.txt"
-            if (
-                audio.stem != sample_id
-                or not transcript_file.is_file()
-                or not transcript_file.resolve().is_relative_to(source.parent.resolve())
-            ):
+            if audio.stem != sample_id:
                 raise ValueError("text/audio call identity mismatch")
-            if (
-                transcript_file.read_text(encoding="utf-8").strip()
-                != row[cfg["text_column"]].strip()
-            ):
-                raise ValueError("transcript file differs from annotation")
             samples.append(
                 {
                     "id": sample_id,
@@ -69,4 +59,20 @@ def calls(root, params):
                 }
             )
         result[partition] = samples
+    return result
+
+
+def calls(root, params):
+    cfg = config(params)
+    directory = (root / cfg["dataset_path"]).parent
+    result = frozen_samples(root, cfg)
+    for samples in result.values():
+        for sample in samples:
+            transcript = directory / "transcripts" / f"{sample['id']}.txt"
+            if not transcript.is_file() or not transcript.resolve().is_relative_to(
+                directory.resolve()
+            ):
+                raise ValueError("text/audio call identity mismatch")
+            if transcript.read_text(encoding="utf-8").strip() != sample["text"].strip():
+                raise ValueError("transcript file differs from annotation")
     return result

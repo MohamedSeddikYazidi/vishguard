@@ -9,6 +9,7 @@ __pycache__/
 
 # Models and checkpoints
 models/
+!/src/models/
 checkpoints/
 *.pt
 *.pth

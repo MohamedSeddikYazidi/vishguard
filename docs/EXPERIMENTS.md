@@ -17,7 +17,7 @@ The six historical MLflow runs and local aggregate files also retained the same 
 
 ## Approved RQ1 model comparison
 
-Use Dataset v1 and frozen Split v2 with call-level alignment. The 2,139 training calls and 460 validation calls are shared across variants. Predict legitimate (`0`) or fraudulent (`1`) from the designated cached modalities. Use call IDs for joins and reporting only. Keep IDs, paths, language labels, and target-derived metadata out of predictor inputs. Preserve per-modality validity masks through aggregation and attention. [Split protocol](DATA_SPLITS.md) · [Architecture contract](HANDOFF.md#approved-phase-2-design-planned)
+Use Dataset v1 and frozen Split v2 with call-level alignment. The 2,139 training calls and 460 validation calls are shared across variants. Predict legitimate (`0`) or fraudulent (`1`) from the designated cached modalities. Use call IDs for joins and reporting only. Keep IDs, paths, language labels, and target-derived metadata out of predictor inputs. Preserve per-modality validity masks through aggregation and attention. [Split protocol](DATA_SPLITS.md) · [Architecture contract](ARCHITECTURE.md#phase-2-cached-feature-classifiers)
 
 | Variant | Inputs |
 | --- | --- |
@@ -28,6 +28,20 @@ Use Dataset v1 and frozen Split v2 with call-level alignment. The 2,139 training
 | Audio-only control | Audio |
 
 Phase 2 implements and verifies the model and batch interfaces. In Phase 3, run pilots before the controlled matrix of all five variants with seeds **42, 123, 2024, 2025, 2026** for **25 runs**. Fit on training data. Use validation only for model selection, early stopping, hyperparameter and threshold choices. Fix and record the evaluation and selection rules before the controlled runs. Compare like-for-like splits, report per-seed outcomes and spread across seeds, and report language-specific behavior and coverage where applicable.
+
+## Executed Phase 2 verification (2026-12-13)
+
+All 30 tests passed locally. All five variants passed synthetic CPU and CUDA forward/backward checks. Padding invariance held with uneven sequence lengths and altered padded values. Unimodal controls ignored the unused modality and produced no gradients for it. The real-cache check loaded and collated all 2,139 training and 460 validation calls in frozen order. Cross-shard sample batches produced finite logits for all five models. These are interface checks. Model training, optimizer updates, and predictive scoring remain pending.
+
+| Variant | Trainable parameters |
+| --- | ---: |
+| Concatenation fusion | 271,361 |
+| Vector-valued gated fusion | 287,873 |
+| Bidirectional cross-attention | 536,321 |
+| Text-only control | 123,521 |
+| Audio-only control | 156,289 |
+
+The existing strict CLI validated all four production caches. The model configuration left all four extraction fingerprints unchanged. The production tree hashes above, all three protected source hashes, and all ten frozen split artifact hashes matched their pre-Phase 2 values. The test cache directories remained absent.
 
 ## Tracking and held-out evaluation
 

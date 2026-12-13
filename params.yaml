@@ -57,3 +57,11 @@ multimodal:
   disk_preflight:
     reserve_mib: 2048
     margin_percent: 15
+
+model:
+  variant: concat
+  projection_dim: 128
+  hidden_dims: [128, 64]
+  dropout: 0.3
+  attention_heads: 4
+  attention_ff_dim: 256

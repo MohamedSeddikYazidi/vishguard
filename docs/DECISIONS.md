@@ -43,3 +43,9 @@ $featureStages = @(
 )
 uv run --no-sync dvc commit --force --no-relink $featureStages
 ```
+
+## Phase 2 cache consumption and model contract (2026-12-13)
+
+Use the shared frozen call join and the Phase 1 strict validator to open train and validation caches. Check selected source hashes and both production completion indexes at dataset creation. Read tensors by call ID from the validated immutable shards. Phase 1 extraction still checks transcript sidecars. Phase 2 uses the checked annotation transcript hashes and streams WAV hashes without decoding. Models receive only tensors and validity masks, while the batch carries labels and logging metadata separately.
+
+Use a top-level `model` section in `params.yaml` for model settings, with concatenation as the default for construction. This default does not represent model selection. All variants return a raw `[B]` binary logit. Use masked mean pooling and form the two cross-attention directions from the same pre-attention inputs. Architecture settings stay outside cache identity. Phase 2 preserved the seven-path feature DVC drift and left the historical lock untouched. The reusable call join refactor changed an already stale dependency, `src/data/multimodal.py`.

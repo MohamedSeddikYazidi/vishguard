@@ -1,6 +1,6 @@
 # VISHGUARD engineering handoff
 
-Snapshot date: 2026-12-13. Phase 1 production extraction completed locally for training and validation. Phase 1.5 restored the original representation source bytes and verified the production caches. Phase 2 model and dataset implementation is pending. See [EXPERIMENTS.md](EXPERIMENTS.md) for the approved experiment protocol.
+Snapshot date: 2026-12-13. Phase 1 production extraction completed locally for training and validation. Phase 1.5 restored the original representation source bytes. Phase 2 implemented the cached dataset, dynamic collation, and five classifier variants. The next phase is the shared training and evaluation pipeline. See [EXPERIMENTS.md](EXPERIMENTS.md) for the approved experiment protocol.
 
 ## Project and workspace
 
@@ -12,9 +12,9 @@ VISHGUARD researches whether lexical and acoustic evidence improve detection of 
 | RQ2 | Assess cross-language and cross-speaker or speech-domain generalization. Design a separate leave-one-language-out protocol. The mixed-language Split v2 does not establish unseen language or speaker performance. |
 | RQ3 | Measure reliance on synthetic TTS or vocoder fingerprints through perturbation testing and transfer to the separate ASLC-448 corpus. Reconcile its text/audio coverage and label mapping before evaluation. |
 
-Use the active worktree at `C:/Users/user/Desktop/VishGuard` on `feature/multimodal-fusion`. Phase 1 is committed at `0f8175e`. The local Phase 1.5 source and documentation changes were prepared on top of that commit. The original extraction runs recorded `10b9404` and a dirty working tree, which remains their historical Git provenance.
+Use the active worktree at `C:/Users/user/Desktop/VishGuard` on `feature/multimodal-fusion`. Phase 1 is committed at `0f8175e` and Phase 1.5 at `1cc3248`. The original extraction runs recorded `10b9404` and a dirty working tree, which remains their historical Git provenance.
 
-The root holds `params.yaml`, the uv environment files, and the Dataset/Split DVC definitions. `data/` holds local DVC-managed raw data, `notebooks/` holds text EDA, `src/data/` holds manifest and call loaders, `src/features/` holds extraction and cache utilities, and `src/tracking/` holds MLflow integration. `configs/` holds the historical split and opt-in feature pipeline. `artifacts/` holds local manifests and feature caches, `mlruns-local/` holds SQLite and aggregate reports, and `tests/` holds unittest coverage. The proposed modeling and training modules are future work.
+The root holds `params.yaml`, the uv environment files, and the Dataset/Split DVC definitions. `data/` holds local DVC-managed raw data, `notebooks/` holds text EDA, `src/data/` holds manifest, call, and cached-feature loaders, `src/features/` holds extraction and cache utilities, `src/models/` holds classifiers, and `src/tracking/` holds MLflow integration. `configs/` holds the historical split and opt-in feature pipeline. `artifacts/` holds local manifests and feature caches, `mlruns-local/` holds SQLite and aggregate reports, and `tests/` holds unittest coverage. Shared training and evaluation are pending.
 
 Follow [AGENTS.md](../AGENTS.md): read the overview, architecture, decisions and roadmap before substantial changes. Inspect implementation, reuse existing modules, use Graphify when an appropriate index is available and verify against local code, and apply Ponytail when relevant to coding. Preserve approved behavior and unrelated edits. Keep work modular, testable and reproducible, prevent evaluation leakage, and record parameters and metrics. Update roadmap and decision records after major work, architecture when structure changes, and experiment records when measured results exist.
 
@@ -93,12 +93,13 @@ uv run --no-sync dvc repro 'configs/features/dvc.yaml:extract@audio-val'
 Remove-Item Env:VISHGUARD_FEATURE_EXECUTE
 ```
 
-## Approved Phase 2 design (planned)
+## Implemented Phase 2 design
 
-- Build a shared cached-feature dataset that joins frozen split membership, text, audio and binary labels by call ID. Dynamically pad each modality and return boolean validity masks. Use masks consistently in pooling, attention and any sequence reduction. Check mask polarity at the PyTorch attention interface and keep padded positions out of the reduction.
-- Project text from 768 to 128 and audio from 1,024 to 128 with the shared design **Linear → LayerNorm → GELU**, using separate modality parameters.
-- Implement five variants through one configuration-driven model factory: concatenation fusion, vector-valued gated fusion, one bidirectional cross-attention block, text-only control, and audio-only control. Cross attention uses four heads, feed-forward dimension 256 and sinusoidal positional encoding. The two controls use only their designated modality. Preserve comparable training interfaces across variants.
-- Use the common MLP classifier design with hidden widths `[128, 64]`, dropout 0.3 and one raw binary logit per call. Exact pooling and shape contracts should be explicit in the implementation and its tests.
+The cached-feature dataset joins frozen split membership, text, audio, and binary labels by call ID. The collator pads each modality independently and emits boolean validity masks. Separate **Linear → LayerNorm → GELU** layers project text from 768 to 128 and audio from 1,024 to 128.
+
+One factory builds concatenation fusion, vector-valued gated fusion, bidirectional cross-attention, and text-only and audio-only controls. Cross-attention uses one block with four heads, feed-forward width 256, and sinusoidal positions. The shared MLP design has hidden widths `[128, 64]`, dropout `0.3`, and one raw binary logit per call.
+
+`CachedFeatureDataset` opens a frozen train or validation partition using strict cache validation. `collate_features` returns keyword model inputs under `batch["inputs"]`, float32 `batch["labels"]` of shape `[B]`, and call and language metadata for logging. `build_model` accepts the top-level `model` mapping from `params.yaml`. See [ARCHITECTURE.md](ARCHITECTURE.md#phase-2-cached-feature-classifiers) for variant names, masking, and a usage example.
 
 ## Future experiments and remaining work
 
