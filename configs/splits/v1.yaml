@@ -1,0 +1,18 @@
+split:
+  dataset_version: v1
+  dataset_path: data/vishguard/annotations_with_audio.json
+  id_column: id
+  target_column: type
+  text_column: script
+  audio_column: audio_path
+  language_column: language
+  strategy: stratified_similarity_groups
+  seed: 42
+  ratios: {train: 0.70, val: 0.15, test: 0.15}
+  near_duplicate: {method: tfidf_char_3_5_cosine, threshold: 0.90}
+  normalization: nfkc_casefold_whitespace_v1
+  duplicate_rule: group_exact_and_near_text
+  output_dir: artifacts/splits/v1
+  split_version: v1
+  ratio_tolerance: 0.02
+  class_tolerance: 0.03

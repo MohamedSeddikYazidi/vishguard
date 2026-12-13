@@ -1,0 +1,43 @@
+vars:
+  - ../../params.yaml
+stages:
+  extract:
+    foreach:
+      text-train: {modality: text, partition: train}
+      text-val: {modality: text, partition: val}
+      audio-train: {modality: audio, partition: train}
+      audio-val: {modality: audio, partition: val}
+    do:
+      wdir: ../..
+      cmd: uv run --no-sync python -m src.features.cli extract --modality ${item.modality} --partition ${item.partition} --execute
+      deps:
+        - ${split.dataset_path}
+        - data/vishguard/audio
+        - data/vishguard/transcripts
+        - ${split.output_dir}/train_ids.csv
+        - ${split.output_dir}/val_ids.csv
+        - ${split.output_dir}/test_ids.csv
+        - ${split.output_dir}/split_metadata.json
+        - src/features/cache.py
+        - src/features/cli.py
+        - src/features/encoders.py
+        - src/features/extract.py
+        - src/features/operations.py
+        - src/features/sequences.py
+        - src/features/settings.py
+        - src/data/multimodal.py
+        - src/data/splits.py
+        - src/tracking/local.py
+        - pyproject.toml
+        - uv.lock
+      params:
+        - split
+        - multimodal.dataset_version
+        - multimodal.split_version
+        - multimodal.cache_version
+        - multimodal.output_dir
+        - multimodal.${item.modality}
+        - multimodal.extraction
+      outs:
+        - ${multimodal.output_dir}/${item.modality}/${item.partition}:
+            persist: true

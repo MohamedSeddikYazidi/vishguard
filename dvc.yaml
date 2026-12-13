@@ -1,0 +1,67 @@
+vars:
+  - params.yaml
+stages:
+  split_generate:
+    cmd: python -m src.data.splits generate --params configs/splits/v1.yaml
+    deps:
+      - data/vishguard/annotations_with_audio.json
+      - data/vishguard/audio
+      - src/data/splits.py
+      - pyproject.toml
+      - uv.lock
+    params:
+      - configs/splits/v1.yaml:
+          - split
+    outs:
+      - artifacts/splits/v1/train_ids.csv
+      - artifacts/splits/v1/val_ids.csv
+      - artifacts/splits/v1/test_ids.csv
+      - artifacts/splits/v1/split_metadata.json
+  split_validate:
+    cmd: python -m src.data.splits validate --params configs/splits/v1.yaml
+    deps:
+      - data/vishguard/annotations_with_audio.json
+      - data/vishguard/audio
+      - src/data/splits.py
+      - pyproject.toml
+      - uv.lock
+      - artifacts/splits/v1/train_ids.csv
+      - artifacts/splits/v1/val_ids.csv
+      - artifacts/splits/v1/test_ids.csv
+      - artifacts/splits/v1/split_metadata.json
+    params:
+      - configs/splits/v1.yaml:
+          - split
+    outs:
+      - artifacts/splits/v1/split_report.json
+  split_v2_generate:
+    cmd: python -m src.data.splits generate
+    deps:
+      - data/vishguard/annotations_with_audio.json
+      - data/vishguard/audio
+      - src/data/splits.py
+      - pyproject.toml
+      - uv.lock
+    params:
+      - split
+    outs:
+      - ${split.output_dir}/train_ids.csv
+      - ${split.output_dir}/val_ids.csv
+      - ${split.output_dir}/test_ids.csv
+      - ${split.output_dir}/split_metadata.json
+  split_v2_validate:
+    cmd: python -m src.data.splits validate
+    deps:
+      - data/vishguard/annotations_with_audio.json
+      - data/vishguard/audio
+      - src/data/splits.py
+      - pyproject.toml
+      - uv.lock
+      - ${split.output_dir}/train_ids.csv
+      - ${split.output_dir}/val_ids.csv
+      - ${split.output_dir}/test_ids.csv
+      - ${split.output_dir}/split_metadata.json
+    params:
+      - split
+    outs:
+      - ${split.output_dir}/split_report.json

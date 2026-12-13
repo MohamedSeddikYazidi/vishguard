@@ -1,0 +1,274 @@
+schema: '2.0'
+stages:
+  split_generate:
+    cmd: python -m src.data.splits generate --params configs/splits/v1.yaml
+    deps:
+    - path: data/vishguard/annotations_with_audio.json
+      hash: md5
+      md5: f5c46259c2e57018a38490f6cdad31cd
+      size: 2691761
+    - path: data/vishguard/audio
+      hash: md5
+      md5: 6698850144d3a4ba9508ca74360ccaaa.dir
+      size: 8091922866
+      nfiles: 3059
+    - path: pyproject.toml
+      hash: md5
+      md5: bdd8d6583ec0ae03971d933c00bc6958
+      size: 794
+    - path: src/data/splits.py
+      hash: md5
+      md5: ca03a5d0fe0eb82239ac5dc62b1f2f7a
+      size: 11005
+    - path: uv.lock
+      hash: md5
+      md5: be70c8ce1daca8a906cce73b5a60238a
+      size: 354964
+    params:
+      configs/splits/v1.yaml:
+        split:
+          dataset_version: v1
+          dataset_path: data/vishguard/annotations_with_audio.json
+          id_column: id
+          target_column: type
+          text_column: script
+          audio_column: audio_path
+          language_column: language
+          strategy: stratified_similarity_groups
+          seed: 42
+          ratios:
+            train: 0.7
+            val: 0.15
+            test: 0.15
+          near_duplicate:
+            method: tfidf_char_3_5_cosine
+            threshold: 0.9
+          normalization: nfkc_casefold_whitespace_v1
+          duplicate_rule: group_exact_and_near_text
+          output_dir: artifacts/splits/v1
+          split_version: v1
+          ratio_tolerance: 0.02
+          class_tolerance: 0.03
+    outs:
+    - path: artifacts/splits/v1/split_metadata.json
+      hash: md5
+      md5: 3f87da4fc8fdd939dd40fa25d918ab6a
+      size: 995
+    - path: artifacts/splits/v1/test_ids.csv
+      hash: md5
+      md5: 658db581f249d7853fad573304c790ae
+      size: 8930
+    - path: artifacts/splits/v1/train_ids.csv
+      hash: md5
+      md5: 035005a55b18f68af30824b606c4e6bc
+      size: 41412
+    - path: artifacts/splits/v1/val_ids.csv
+      hash: md5
+      md5: ed12df192018c97161db5f013226e077
+      size: 8910
+  split_validate:
+    cmd: python -m src.data.splits validate --params configs/splits/v1.yaml
+    deps:
+    - path: artifacts/splits/v1/split_metadata.json
+      hash: md5
+      md5: 3f87da4fc8fdd939dd40fa25d918ab6a
+      size: 995
+    - path: artifacts/splits/v1/test_ids.csv
+      hash: md5
+      md5: 658db581f249d7853fad573304c790ae
+      size: 8930
+    - path: artifacts/splits/v1/train_ids.csv
+      hash: md5
+      md5: 035005a55b18f68af30824b606c4e6bc
+      size: 41412
+    - path: artifacts/splits/v1/val_ids.csv
+      hash: md5
+      md5: ed12df192018c97161db5f013226e077
+      size: 8910
+    - path: data/vishguard/annotations_with_audio.json
+      hash: md5
+      md5: f5c46259c2e57018a38490f6cdad31cd
+      size: 2691761
+    - path: data/vishguard/audio
+      hash: md5
+      md5: 6698850144d3a4ba9508ca74360ccaaa.dir
+      size: 8091922866
+      nfiles: 3059
+    - path: pyproject.toml
+      hash: md5
+      md5: bdd8d6583ec0ae03971d933c00bc6958
+      size: 794
+    - path: src/data/splits.py
+      hash: md5
+      md5: ca03a5d0fe0eb82239ac5dc62b1f2f7a
+      size: 11005
+    - path: uv.lock
+      hash: md5
+      md5: be70c8ce1daca8a906cce73b5a60238a
+      size: 354964
+    params:
+      configs/splits/v1.yaml:
+        split:
+          dataset_version: v1
+          dataset_path: data/vishguard/annotations_with_audio.json
+          id_column: id
+          target_column: type
+          text_column: script
+          audio_column: audio_path
+          language_column: language
+          strategy: stratified_similarity_groups
+          seed: 42
+          ratios:
+            train: 0.7
+            val: 0.15
+            test: 0.15
+          near_duplicate:
+            method: tfidf_char_3_5_cosine
+            threshold: 0.9
+          normalization: nfkc_casefold_whitespace_v1
+          duplicate_rule: group_exact_and_near_text
+          output_dir: artifacts/splits/v1
+          split_version: v1
+          ratio_tolerance: 0.02
+          class_tolerance: 0.03
+    outs:
+    - path: artifacts/splits/v1/split_report.json
+      hash: md5
+      md5: 68f897fa7c74e91a5931a0da65b7f181
+      size: 436
+  split_v2_generate:
+    cmd: python -m src.data.splits generate
+    deps:
+    - path: data/vishguard/annotations_with_audio.json
+      hash: md5
+      md5: f5c46259c2e57018a38490f6cdad31cd
+      size: 2691761
+    - path: data/vishguard/audio
+      hash: md5
+      md5: 6698850144d3a4ba9508ca74360ccaaa.dir
+      size: 8091922866
+      nfiles: 3059
+    - path: pyproject.toml
+      hash: md5
+      md5: bdd8d6583ec0ae03971d933c00bc6958
+      size: 794
+    - path: src/data/splits.py
+      hash: md5
+      md5: ca03a5d0fe0eb82239ac5dc62b1f2f7a
+      size: 11005
+    - path: uv.lock
+      hash: md5
+      md5: be70c8ce1daca8a906cce73b5a60238a
+      size: 354964
+    params:
+      params.yaml:
+        split:
+          dataset_version: v1
+          dataset_path: data/vishguard/annotations_with_audio.json
+          id_column: id
+          target_column: type
+          text_column: script
+          audio_column: audio_path
+          language_column: language
+          strategy: stratified_similarity_groups
+          seed: 42
+          ratios:
+            train: 0.7
+            val: 0.15
+            test: 0.15
+          near_duplicate:
+            method: tfidf_char_3_5_cosine
+            threshold: 0.85
+          normalization: nfkc_casefold_whitespace_v1
+          duplicate_rule: group_exact_and_near_text
+          output_dir: artifacts/splits/v2
+          split_version: v2
+          ratio_tolerance: 0.02
+          class_tolerance: 0.03
+    outs:
+    - path: artifacts/splits/v2/split_metadata.json
+      hash: md5
+      md5: ce8d3965764be0f832b84474ff6c2e91
+      size: 995
+    - path: artifacts/splits/v2/test_ids.csv
+      hash: md5
+      md5: c653faedfdcfa69cdd95705b42608277
+      size: 8947
+    - path: artifacts/splits/v2/train_ids.csv
+      hash: md5
+      md5: 62b0d0bee48d7f59bf005ba29da35dd4
+      size: 41375
+    - path: artifacts/splits/v2/val_ids.csv
+      hash: md5
+      md5: 125fbab4692fdfcbf1214051f2a1a061
+      size: 8930
+  split_v2_validate:
+    cmd: python -m src.data.splits validate
+    deps:
+    - path: artifacts/splits/v2/split_metadata.json
+      hash: md5
+      md5: ce8d3965764be0f832b84474ff6c2e91
+      size: 995
+    - path: artifacts/splits/v2/test_ids.csv
+      hash: md5
+      md5: c653faedfdcfa69cdd95705b42608277
+      size: 8947
+    - path: artifacts/splits/v2/train_ids.csv
+      hash: md5
+      md5: 62b0d0bee48d7f59bf005ba29da35dd4
+      size: 41375
+    - path: artifacts/splits/v2/val_ids.csv
+      hash: md5
+      md5: 125fbab4692fdfcbf1214051f2a1a061
+      size: 8930
+    - path: data/vishguard/annotations_with_audio.json
+      hash: md5
+      md5: f5c46259c2e57018a38490f6cdad31cd
+      size: 2691761
+    - path: data/vishguard/audio
+      hash: md5
+      md5: 6698850144d3a4ba9508ca74360ccaaa.dir
+      size: 8091922866
+      nfiles: 3059
+    - path: pyproject.toml
+      hash: md5
+      md5: bdd8d6583ec0ae03971d933c00bc6958
+      size: 794
+    - path: src/data/splits.py
+      hash: md5
+      md5: ca03a5d0fe0eb82239ac5dc62b1f2f7a
+      size: 11005
+    - path: uv.lock
+      hash: md5
+      md5: be70c8ce1daca8a906cce73b5a60238a
+      size: 354964
+    params:
+      params.yaml:
+        split:
+          dataset_version: v1
+          dataset_path: data/vishguard/annotations_with_audio.json
+          id_column: id
+          target_column: type
+          text_column: script
+          audio_column: audio_path
+          language_column: language
+          strategy: stratified_similarity_groups
+          seed: 42
+          ratios:
+            train: 0.7
+            val: 0.15
+            test: 0.15
+          near_duplicate:
+            method: tfidf_char_3_5_cosine
+            threshold: 0.85
+          normalization: nfkc_casefold_whitespace_v1
+          duplicate_rule: group_exact_and_near_text
+          output_dir: artifacts/splits/v2
+          split_version: v2
+          ratio_tolerance: 0.02
+          class_tolerance: 0.03
+    outs:
+    - path: artifacts/splits/v2/split_report.json
+      hash: md5
+      md5: 8d50fe4afe576740dc5d66b759b38fde
+      size: 436

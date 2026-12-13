@@ -25,6 +25,10 @@ checkpoints/
 
 # ML experiment artifacts
 mlruns/
+/mlruns-local/
+/artifacts/features/
+/artifacts/feature-staging/
+/artifacts/feature-smoke/
 mlartifacts/
 wandb/
 lightning_logs/
