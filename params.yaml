@@ -65,3 +65,35 @@ model:
   dropout: 0.3
   attention_heads: 4
   attention_ff_dim: 256
+
+training:
+  device: cuda
+  cpu_fallback: false
+  precision: float32
+  seed: 42
+  deterministic: true
+  batch_size: 32
+  max_epochs: 50
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  loss: BCEWithLogitsLoss
+  positive_weight: null
+  gradient_clip_norm: 1.0
+  patience: 7
+  monitor: macro_f1
+  improvement_tolerance: 0.00000001
+  scheduler: disabled
+  num_workers: 0
+  train_partition: train
+  shuffle_train: true
+
+evaluation:
+  partition: val
+  shuffle: false
+  threshold: 0.5
+  attention_batches: 0
+  save_private_predictions: false
+
+experiment:
+  protocol: pilot

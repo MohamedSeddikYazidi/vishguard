@@ -1,6 +1,6 @@
 # VISHGUARD engineering handoff
 
-Snapshot date: 2026-12-13. Phase 1 production extraction completed locally for training and validation. Phase 1.5 restored the original representation source bytes. Phase 2 implemented the cached dataset, dynamic collation, and five classifier variants. The next phase is the shared training and evaluation pipeline. See [EXPERIMENTS.md](EXPERIMENTS.md) for the approved experiment protocol.
+Snapshot date: 2026-12-13. The Phase 4B audit verified the original shuffled runs and identified validation checkpoint selection as a limitation. Phase 4C implements zero-update and fixed-epoch controls. The next research step is manual execution and review of those controls before the controlled matrix. See [DIAGNOSTICS.md](DIAGNOSTICS.md) and [EXPERIMENTS.md](EXPERIMENTS.md).
 
 ## Project and workspace
 
@@ -14,7 +14,7 @@ VISHGUARD researches whether lexical and acoustic evidence improve detection of 
 
 Use the active worktree at `C:/Users/user/Desktop/VishGuard` on `feature/multimodal-fusion`. Phase 1 is committed at `0f8175e` and Phase 1.5 at `1cc3248`. The original extraction runs recorded `10b9404` and a dirty working tree, which remains their historical Git provenance.
 
-The root holds `params.yaml`, the uv environment files, and the Dataset/Split DVC definitions. `data/` holds local DVC-managed raw data, `notebooks/` holds text EDA, `src/data/` holds manifest, call, and cached-feature loaders, `src/features/` holds extraction and cache utilities, `src/models/` holds classifiers, and `src/tracking/` holds MLflow integration. `configs/` holds the historical split and opt-in feature pipeline. `artifacts/` holds local manifests and feature caches, `mlruns-local/` holds SQLite and aggregate reports, and `tests/` holds unittest coverage. Shared training and evaluation are pending.
+The root holds `params.yaml`, the uv environment files, and the Dataset/Split DVC definitions. `data/` holds local DVC-managed raw data, `notebooks/` holds text EDA, `src/data/` holds manifest, call, and cached-feature loaders, `src/features/` holds extraction and cache utilities, `src/models/` holds classifiers, `src/training/` holds the shared runner, and `src/tracking/` holds the MLflow lifecycle. `configs/` holds the historical split and opt-in feature pipeline. `artifacts/` holds local manifests and feature caches, `mlruns-local/` holds SQLite and aggregate reports, and `tests/` holds unittest coverage.
 
 Follow [AGENTS.md](../AGENTS.md): read the overview, architecture, decisions and roadmap before substantial changes. Inspect implementation, reuse existing modules, use Graphify when an appropriate index is available and verify against local code, and apply Ponytail when relevant to coding. Preserve approved behavior and unrelated edits. Keep work modular, testable and reproducible, prevent evaluation leakage, and record parameters and metrics. Update roadmap and decision records after major work, architecture when structure changes, and experiment records when measured results exist.
 
@@ -103,7 +103,7 @@ One factory builds concatenation fusion, vector-valued gated fusion, bidirection
 
 ## Future experiments and remaining work
 
-After Phase 2, implement a shared training and evaluation pipeline in Phase 3. Run pilots before the controlled matrix of five models by five seeds (42, 123, 2024, 2025, 2026), for 25 controlled runs. Version experiments with DVC and track them in MLflow. Use only training and validation during development, and validation only for choosing models and settings. Reserve test feature extraction and final evaluation for a separate explicitly authorized pass. Produce a comparative research report with variation across seeds and per-language behavior where appropriate.
+The Phase 4A diagnostics are complete. Run the two Phase 4C protocols manually using the predeclared seeds and endpoint policies. Compare them separately from the historical validation-selected controls before considering the controlled matrix. Keep the held-out partition reserved for separately authorized final evaluation. [Phase 4C protocol](DIAGNOSTICS.md#phase-4c-fixed-protocol-negative-controls)
 
 Test feature directories for text and audio were absent at inspection. AWS S3 synchronization remains deferred. Preserve Dataset v1, both frozen split versions and existing feature artifacts. Synthetic speech, reference transcripts and unknown speaker, campaign, template and recording ancestry limit real-call claims. Cross-platform bitwise identity has not been established. RQ2 and RQ3 require separate protocols and evidence rather than extrapolation from RQ1.
 

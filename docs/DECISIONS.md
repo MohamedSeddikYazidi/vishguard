@@ -48,4 +48,18 @@ uv run --no-sync dvc commit --force --no-relink $featureStages
 
 Use the shared frozen call join and the Phase 1 strict validator to open train and validation caches. Check selected source hashes and both production completion indexes at dataset creation. Read tensors by call ID from the validated immutable shards. Phase 1 extraction still checks transcript sidecars. Phase 2 uses the checked annotation transcript hashes and streams WAV hashes without decoding. Models receive only tensors and validity masks, while the batch carries labels and logging metadata separately.
 
+## Phase 3 selection, identity and publication (2026-12-13)
+
+Use one FP32 runner for all five cached-feature architectures and a fixed validation threshold of 0.5. Select on validation macro F1, then BCE, then earliest epoch, with a tolerance of 1e-8 and a default patience of seven epochs. Use a distinct seeded sampler and retain the training RNG states at each completed epoch. Resumption uses a local restricted PyTorch state file, SHA-256-checked best safetensors and a linked MLflow attempt. Model and training identity remain independent of extraction configuration.
+
+Publish a completed run directory with an explicit `dvc add`. The directory's dependency manifest captures resolved parameters, implementation and lock hashes, frozen dataset and split identity, and the applicable cache hashes. The artifact directory contains aggregate metrics and the selected safetensors. Keeping publication outside the reproduction graph protects in-progress checkpoints from DVC output cleanup and prevents stale feature-stage reproduction. The two existing DVC YAML files and lockfiles retain their earlier scope and history. [Runbook](TRAINING_RUNBOOK.md)
+
 Use a top-level `model` section in `params.yaml` for model settings, with concatenation as the default for construction. This default does not represent model selection. All variants return a raw `[B]` binary logit. Use masked mean pooling and form the two cross-attention directions from the same pre-attention inputs. Architecture settings stay outside cache identity. Phase 2 preserved the seven-path feature DVC drift and left the historical lock untouched. The reusable call join refactor changed an already stale dependency, `src/data/multimodal.py`.
+
+## Phase 4A diagnostic separation (2026-12-13)
+
+Fit classical preprocessing only on the frozen training cohort and keep shuffled labels in a training-only dataset view. Track diagnostic attempts under `VishGuard/Diagnostics`. Keep identifying predictions outside completed runs. The frozen artifacts contain aggregate grouping statistics and no original per-call group map. Private exports derive versioned component IDs from the frozen train and validation transcripts at cosine 0.85. Document the different IDF scope and leave the original split and pilot untouched. [Diagnostic protocol](DIAGNOSTICS.md)
+
+## Phase 4C predeclared negative-control endpoints (2026-12-13)
+
+Use separate zero-update and fixed-epoch control identifiers in the diagnostic experiment. The fixed control verifies every shuffled target before optimization, saves epochs 1, 3 and 15, and delays validation until all training is complete. Epoch 15 is primary. Preserve the historical validation-selected controls as their own comparison group. [Phase 4C protocol](DIAGNOSTICS.md#phase-4c-fixed-protocol-negative-controls)

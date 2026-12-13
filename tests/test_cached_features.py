@@ -139,6 +139,16 @@ class CachedFeatureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "invalid completion index"):
             CachedFeatureDataset("val", root=self.root)
 
+    def test_unimodal_dataset_ignores_unused_cache(self):
+        audio = self.samples["train"][0]["audio"]
+        audio.write_bytes(b"changed")
+        text = CachedFeatureDataset("train", root=self.root, modalities=("text",))
+        batch = next(iter(DataLoader(text, batch_size=2, collate_fn=collate_features)))
+        self.assertEqual(set(batch["inputs"]), {"text", "text_mask"})
+        self.assertEqual(set(text.cache_fingerprints), {"text"})
+        with self.assertRaisesRegex(ValueError, "stale or corrupt shard"):
+            CachedFeatureDataset("train", root=self.root, modalities=("audio",))
+
     def test_model_configuration_is_outside_feature_identity(self):
         params = yaml.safe_load(self.params.read_bytes())
         params["model"].update(

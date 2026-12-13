@@ -14,7 +14,7 @@ def filtered(values, allowed):
 
 
 @contextmanager
-def tracking(uri, experiment, name, enabled=True):
+def tracking(uri, experiment, name, enabled=True, *, independent=False):
     if not enabled:
         yield None
         return
@@ -35,7 +35,12 @@ def tracking(uri, experiment, name, enabled=True):
             )
         else:
             experiment_id = existing.experiment_id
-        active = mlflow.start_run(run_name=name, experiment_id=experiment_id)
+        if independent:
+            # An explicit run ID prevents MLflow from reusing MLFLOW_RUN_ID.
+            created = client.create_run(experiment_id, run_name=name)
+            active = mlflow.start_run(run_id=created.info.run_id)
+        else:
+            active = mlflow.start_run(run_name=name, experiment_id=experiment_id)
         try:
             yield active
         except KeyboardInterrupt:
@@ -50,7 +55,7 @@ def tracking(uri, experiment, name, enabled=True):
         mlflow.set_tracking_uri(previous)
 
 
-def resources(directory, torch):
+def resources(directory, torch, *, include_cuda=True):
     import psutil
 
     metrics = {
@@ -58,7 +63,7 @@ def resources(directory, torch):
         "ram_bytes": psutil.virtual_memory().used,
         "disk_free_bytes": psutil.disk_usage(str(directory)).free,
     }
-    if torch.cuda.is_available():
+    if include_cuda and torch.cuda.is_available():
         free, total = torch.cuda.mem_get_info()
         metrics.update(
             vram_used_bytes=total - free,

@@ -12,18 +12,21 @@ from src.features.settings import directories, settings
 
 
 class CachedFeatureDataset(Dataset):
-    """Join both modalities by call ID and read tensors from immutable cache shards."""
+    """Join selected modalities by call ID and read immutable cache shards."""
 
-    def __init__(self, partition, *, root=ROOT):
+    def __init__(self, partition, *, root=ROOT, modalities=("text", "audio")):
         if partition not in {"train", "val"}:
             raise ValueError("cached feature datasets support train and val partitions")
+        modalities = tuple(modalities)
+        if modalities not in {("text",), ("audio",), ("text", "audio")}:
+            raise ValueError("expected text, audio, or both modalities in order")
 
         cfg, split = settings(root / "params.yaml")
-        samples = frozen_samples(root, split)[partition]
-        self._examples = [(s["id"], s["label"], s["language"]) for s in samples]
+        samples = frozen_samples(root, split, partitions=(partition,))[partition]
+        self.examples = tuple((s["id"], s["label"], s["language"]) for s in samples)
         self._paths = {}
         self.cache_fingerprints = {}
-        for modality in ("text", "audio"):
+        for modality in modalities:
             directory, _ = directories(root, cfg, modality, partition, smoke=False)
             origin = identity(root, cfg, split, modality, partition, smoke=False)
             specs = list(shard_specs(samples, origin))
@@ -36,10 +39,10 @@ class CachedFeatureDataset(Dataset):
             }
 
     def __len__(self):
-        return len(self._examples)
+        return len(self.examples)
 
     def __getitem__(self, index):
-        call_id, label, language = self._examples[index]
+        call_id, label, language = self.examples[index]
         sample = {"call_id": call_id, "label": label, "language": language}
         for modality, paths in self._paths.items():
             with safe_open(paths[call_id], framework="pt", device="cpu") as shard:
@@ -54,11 +57,17 @@ def collate_features(samples):
 
     inputs = {}
     for modality in ("text", "audio"):
+        if not any(modality in sample for sample in samples):
+            continue
+        if not all(modality in sample for sample in samples):
+            raise ValueError("batch samples have inconsistent modalities")
         sequences = [s[modality] for s in samples]
         lengths = torch.tensor([len(sequence) for sequence in sequences])
         padded = pad_sequence(sequences, batch_first=True)
         inputs[modality] = padded
         inputs[f"{modality}_mask"] = torch.arange(padded.size(1)) < lengths[:, None]
+    if not inputs:
+        raise ValueError("batch requires at least one modality")
     return {
         "inputs": inputs,
         "labels": torch.tensor([s["label"] for s in samples], dtype=torch.float32),

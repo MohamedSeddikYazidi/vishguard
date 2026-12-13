@@ -30,6 +30,10 @@ mlruns/
 /artifacts/features/
 /artifacts/feature-staging/
 /artifacts/feature-smoke/
+/artifacts/training/work/
+/artifacts/training/private/
+/artifacts/training/diagnostics/
+/artifacts/training/completed/*/
 mlartifacts/
 wandb/
 lightning_logs/

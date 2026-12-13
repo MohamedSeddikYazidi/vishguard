@@ -18,6 +18,8 @@ Maximum float32 feature payload across 3,059 calls is 2,806,644,736 bytes (128 p
 
 ## Implemented components
 
+Phase 3 extends cache consumption with an explicit modality selection. The training CLI accepts only train and validation development data. The text-only and audio-only controls open only the selected modality's shards. Cache identity remains governed by the Phase 1 extraction contract. Run planning can strictly verify current caches without executing a model forward on production calls. [Training runbook](TRAINING_RUNBOOK.md)
+
 The call loader reuses split utilities and joins strictly by call ID. The feature modules validate settings, process windows, calculate convolution frame counts, compress sequences, store safetensors and verify cache integrity. The tracking module manages the local MLflow run lifecycle. The CLI supports configuration checks, dry runs, synthetic CUDA diagnostics, authorized extraction and cache validation.
 
 ## Verification on 2026-12-13

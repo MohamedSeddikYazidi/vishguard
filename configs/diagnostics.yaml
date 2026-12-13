@@ -1,0 +1,10 @@
+# Phase 4A fixed baseline protocol. D03/D04 are also D05 single-feature controls.
+d03: {features: [word_count]}
+d04: {features: [duration]}
+d05: {features: [word_count, character_count, duration, sampling_rate, channel_count]}
+d05-chars: {features: [character_count]}
+d05-rate: {features: [sampling_rate]}
+d05-channels: {features: [channel_count]}
+d06: {tfidf: char, estimator: nearest_neighbor}
+d07-char: {tfidf: char, estimator: logistic_regression}
+d07-word: {tfidf: word, estimator: logistic_regression}

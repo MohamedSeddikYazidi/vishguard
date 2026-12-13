@@ -196,6 +196,14 @@ When making significant architectural changes:
 ## Phase 1 multimodal extraction
 The call loader, frozen encoder adapters, cache and tracking modules support guarded Phase 1 extraction. The default DVC pipeline covers the splits. Explicit production targets live under `configs/features`, with separate staging and finished feature paths. See [MULTIMODAL_ARCHITECTURE.md](MULTIMODAL_ARCHITECTURE.md) for the manual workflow and verification limits.
 
+## Phase 3 shared training and validation
+
+`src/training/cli.py` resolves the model, training, evaluation and experiment settings. `runner.py` verifies authorization, validates train and validation cache identities through `CachedFeatureDataset`, and builds the selected factory model and loaders. It uses `engine.py` for training and frozen-order validation, `metrics.py` for partition and language metrics, `checkpoint.py` for atomic epoch-boundary resume and best-weight selection, and `reporting.py` for aggregate plots and paired-seed comparison. `provenance.py` and `reproducibility.py` capture the protocol, hardware, environment and RNG state. The runner delegates the local MLflow lifecycle to `src/tracking/local.py`. Completed output is published under a per-run directory for opt-in DVC versioning. [Runbook](TRAINING_RUNBOOK.md)
+
+### Phase 4C diagnostic execution
+
+`src/training/negative_controls.py` uses the shared model factory, cached dataset, optimizer-step engine, evaluation metrics and private prediction writer. The fixed control isolates the training loader from validation, records permutation checks at each batch, and evaluates the predeclared checkpoints after training. The zero-update control uses the same validation path with independently seeded initial weights. [Diagnostic protocol](DIAGNOSTICS.md#phase-4c-fixed-protocol-negative-controls)
+
 ## Phase 2 cached-feature classifiers
 
 `src/data/cached_features.py` exposes `CachedFeatureDataset` and `collate_features`. A dataset joins frozen train or validation membership to annotation labels by call ID and validates both production cache indexes with the Phase 1 `validate_cache` contract. Opening the dataset hashes text from the checked annotation and streams the selected WAV bytes for provenance. Sample access reads a tensor by call ID from each validated safetensors shard. The cache must remain immutable for the life of the dataset. Transcript sidecars and audio decoding are outside this path.
