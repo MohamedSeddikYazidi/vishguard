@@ -1,0 +1,13 @@
+model,eval,accuracy,f1,auc,f1_en,f1_fr,f1_ar,window
+longueur seule (contrôle) | texte complet,VISHGUARD split_random,0.8714596949891068,0.8713986541995717,0.9565407252705526,0.8202535708554004,0.9394992104669524,0.850109011627907,texte complet
+longueur seule (contrôle) | texte complet,VISHGUARD split_lot,0.86,0.8599439775910365,0.9466361659041476,0.8762399622106755,0.9095238095238095,0.7835871789042964,texte complet
+TF-IDF caractères (baseline) | texte complet,VISHGUARD split_random,1.0,1.0,1.0,1.0,1.0,1.0,texte complet
+TF-IDF caractères (baseline) | texte complet,VISHGUARD split_lot,0.9925,0.992499953124707,1.0,1.0,0.9774231879137667,1.0,texte complet
+TF-IDF mots | texte complet,VISHGUARD split_random,1.0,1.0,1.0,1.0,1.0,1.0,texte complet
+TF-IDF mots | texte complet,VISHGUARD split_lot,0.99,0.9899997499937498,1.0,1.0,0.9698822463768115,1.0,texte complet
+longueur seule (contrôle) | 26 premiers mots,VISHGUARD split_random,0.5206971677559913,0.5182068017863277,0.5195082589709512,0.47426067907995617,0.47719298245614034,0.5714493244879183,26 premiers mots
+longueur seule (contrôle) | 26 premiers mots,VISHGUARD split_lot,0.5525,0.5516902404968975,0.5529763244081103,0.49615384615384617,0.4496551724137931,0.6771466620346245,26 premiers mots
+TF-IDF caractères (baseline) | 26 premiers mots,VISHGUARD split_random,1.0,1.0,1.0,1.0,1.0,1.0,26 premiers mots
+TF-IDF caractères (baseline) | 26 premiers mots,VISHGUARD split_lot,0.9975,0.9974999843749024,1.0,1.0,0.9924795024031665,1.0,26 premiers mots
+TF-IDF mots | 26 premiers mots,VISHGUARD split_random,0.9934640522875817,0.9934635558825624,0.9999810138598823,0.9874921826141339,0.9932885906040269,1.0,26 premiers mots
+TF-IDF mots | 26 premiers mots,VISHGUARD split_lot,0.995,0.995,1.0,1.0,0.9849547511312218,1.0,26 premiers mots

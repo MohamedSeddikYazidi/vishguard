@@ -1,0 +1,8 @@
+{
+ "split_random/train": "67dde62ef6f1",
+ "split_random/val": "b91f8a147df9",
+ "split_random/test": "d894d7596acb",
+ "split_lot/train": "5310bfc280d5",
+ "split_lot/val": "3b33519f205d",
+ "split_lot/test": "3b07423555ea"
+}

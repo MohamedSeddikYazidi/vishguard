@@ -1,0 +1,9 @@
+model,type,split,version,accuracy,f1,auc,seuil
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_random,normal,0.9978213507625272,0.9978213093977986,1.0,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_random,sans_ouverture,0.9934640522875817,0.9934639281933956,0.99933548509588,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_random,bruit,0.9978213507625272,0.9978213093977986,1.0,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_random,sans_ouverture+bruit,0.9912854030501089,0.9912853616859693,0.9980634137079931,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_lot,normal,1.0,1.0,1.0,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_lot,sans_ouverture,0.9975,0.9974999843749024,1.0,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_lot,bruit,1.0,1.0,1.0,0.05
+xlm-roberta-base (fine-tuné + augmentation),Transformer fine-tuné,split_lot,sans_ouverture+bruit,0.99,0.9899997499937498,0.9997999949998749,0.05

@@ -1,0 +1,1719 @@
+id,split,window,score_text
+lot1_en_legit_004,split_random,texte complet,0.0016172999685844002
+lot1_fr_legit_008,split_random,texte complet,0.0013735281503177166
+lot1_en_fraud_013,split_random,texte complet,0.9909147191132551
+lot1_fr_legit_014,split_random,texte complet,0.0011172750833743472
+lot1_ar_fraud_021,split_random,texte complet,0.9820779600683015
+lot1_en_fraud_025,split_random,texte complet,0.9574731906323234
+lot1_ar_legit_027,split_random,texte complet,0.002621820507298077
+lot1_en_legit_028,split_random,texte complet,0.00033138419426056764
+lot1_en_fraud_040,split_random,texte complet,0.99570711803351
+lot1_ar_fraud_054,split_random,texte complet,0.981669726651685
+lot1_en_fraud_064,split_random,texte complet,0.9549544827184419
+lot1_fr_fraud_068,split_random,texte complet,0.9876187265929731
+lot1_ar_fraud_075,split_random,texte complet,0.994338544877917
+lot1_en_legit_076,split_random,texte complet,0.00025498857257264814
+lot1_ar_legit_078,split_random,texte complet,0.000303718642014787
+lot1_en_fraud_079,split_random,texte complet,0.9777223657792801
+lot1_en_legit_082,split_random,texte complet,8.7594324778229e-05
+lot2_en_fraud_101,split_random,texte complet,0.9897630317945302
+lot2_fr_legit_108,split_random,texte complet,0.0056094574761236865
+lot2_ar_fraud_115,split_random,texte complet,0.9703992204923125
+lot2_fr_fraud_117,split_random,texte complet,0.9996233378978854
+lot2_en_fraud_119,split_random,texte complet,0.9224026445535849
+lot2_ar_legit_124,split_random,texte complet,0.007679715192543588
+lot2_en_legit_128,split_random,texte complet,9.985342139440179e-05
+lot2_fr_fraud_132,split_random,texte complet,0.9959516791309366
+lot2_fr_fraud_138,split_random,texte complet,0.995681895816199
+lot2_en_fraud_140,split_random,texte complet,0.9971532522240827
+lot2_fr_legit_153,split_random,texte complet,0.00034232395665321304
+lot2_fr_fraud_192,split_random,texte complet,0.9992043360049027
+lot2_ar_legit_193,split_random,texte complet,0.007433004314121963
+lot2_en_legit_197,split_random,texte complet,0.007082255581853853
+lot2_en_legit_140b,split_random,texte complet,1.1095281920273848e-05
+lot2_en_fraud_148b,split_random,texte complet,0.9958014007658869
+lot2_ar_legit_176b,split_random,texte complet,0.004432268386019972
+lot2_ar_fraud_177b,split_random,texte complet,0.9931381546215247
+lot2_ar_fraud_183b,split_random,texte complet,0.9971203055432137
+lot2_ar_fraud_189b,split_random,texte complet,0.9743800691570281
+lot2_ar_legit_194b,split_random,texte complet,0.000574757514705167
+lot2_ar_fraud_197b,split_random,texte complet,0.9749710586976924
+lot3_en_fraud_204,split_random,texte complet,0.9970291575226239
+lot3_ar_legit_209,split_random,texte complet,0.0013136791161472798
+lot3_ar_legit_221,split_random,texte complet,0.005746541526086633
+lot3_ar_legit_227,split_random,texte complet,0.0008118498185037676
+lot3_fr_fraud_232,split_random,texte complet,0.9990197180535689
+lot3_en_fraud_250,split_random,texte complet,0.9997150106888424
+lot3_ar_legit_256,split_random,texte complet,0.0024511134264777507
+lot3_en_fraud_260,split_random,texte complet,0.9990042736174841
+lot3_en_legit_261,split_random,texte complet,8.490058206808762e-05
+lot3_fr_fraud_272,split_random,texte complet,0.9993172647042973
+lot3_en_fraud_274,split_random,texte complet,0.9997339839352647
+lot3_fr_legit_282,split_random,texte complet,0.0014735960611561743
+lot3_fr_legit_288,split_random,texte complet,0.005337031318665568
+lot3_en_fraud_290,split_random,texte complet,0.9997266924213423
+lot3_fr_legit_295,split_random,texte complet,0.0009473848510157881
+lot3_ar_fraud_296,split_random,texte complet,0.9930572349735348
+lot3_ar_legit_299,split_random,texte complet,0.0027371918699025063
+lot4_en_legit_305,split_random,texte complet,0.002136855682617931
+lot4_en_fraud_314,split_random,texte complet,0.9981141422602317
+lot4_ar_legit_319,split_random,texte complet,0.0002907027943985628
+lot4_ar_fraud_340,split_random,texte complet,0.998067154191606
+lot4_ar_fraud_368,split_random,texte complet,0.9998035935095743
+lot4_ar_legit_389,split_random,texte complet,0.002247737479469699
+lot4_en_fraud_391,split_random,texte complet,0.9997266924213423
+lot4_en_fraud_397,split_random,texte complet,0.998218738835379
+lot4_en_legit_400,split_random,texte complet,0.008437181610037798
+lot5_fr_legit_415,split_random,texte complet,0.0006733084035461423
+lot5_en_legit_419,split_random,texte complet,1.75152395451981e-05
+lot5_ar_legit_440,split_random,texte complet,0.0027371918699025063
+lot5_en_legit_444,split_random,texte complet,0.0009474067442056807
+lot5_en_fraud_447,split_random,texte complet,0.9967022928678348
+lot5_en_legit_454,split_random,texte complet,0.00012648345984169731
+lot5_fr_legit_455,split_random,texte complet,0.0007570034733968544
+lot5_en_fraud_457,split_random,texte complet,0.9991664024421196
+lot5_ar_fraud_471,split_random,texte complet,0.995022128420238
+lot5_ar_legit_489,split_random,texte complet,0.00040837096231884236
+lot5_en_fraud_491,split_random,texte complet,0.9997150106888424
+lot5_fr_legit_492,split_random,texte complet,0.0014735960611561743
+lot5_en_legit_494,split_random,texte complet,0.000550317304512615
+lot5_fr_fraud_495,split_random,texte complet,0.9987546791163641
+lot5_ar_legit_496,split_random,texte complet,0.0018455240603357155
+lot6_fr_legit_515,split_random,texte complet,0.0006733084035461423
+lot6_en_legit_527,split_random,texte complet,0.00012648345984169731
+lot6_en_fraud_530,split_random,texte complet,0.9979049047122702
+lot6_fr_legit_540,split_random,texte complet,0.0008801236778238182
+lot6_en_legit_542,split_random,texte complet,0.0009474067442056807
+lot6_fr_legit_546,split_random,texte complet,0.008311345402566292
+lot6_fr_fraud_550,split_random,texte complet,0.9817293699354717
+lot6_ar_fraud_569,split_random,texte complet,0.995022128420238
+lot6_en_fraud_573,split_random,texte complet,0.9986651483040633
+lot6_ar_legit_587,split_random,texte complet,0.00040837096231884236
+lot6_en_legit_598,split_random,texte complet,0.008437181610037798
+lot7_ar_fraud_612,split_random,texte complet,0.9991855906917856
+lot7_en_fraud_616,split_random,texte complet,0.9997339839352647
+lot7_fr_legit_623,split_random,texte complet,0.00018031012457475582
+lot7_en_legit_637,split_random,texte complet,0.0007019072468829511
+lot7_fr_legit_643,split_random,texte complet,0.004563092970655575
+lot7_fr_legit_645,split_random,texte complet,0.0008801236778238182
+lot7_fr_fraud_646,split_random,texte complet,0.9651276138631343
+lot7_fr_fraud_656,split_random,texte complet,0.9991494222131997
+lot7_fr_fraud_664,split_random,texte complet,0.9995688058276697
+lot7_fr_legit_665,split_random,texte complet,0.0011639830255853302
+lot7_ar_fraud_676,split_random,texte complet,0.9995787952352102
+lot7_ar_legit_689,split_random,texte complet,0.0004544871545188494
+lot8_fr_fraud_702,split_random,texte complet,0.9943471692805823
+lot8_ar_legit_709,split_random,texte complet,0.0012886660765578217
+lot8_en_legit_737,split_random,texte complet,0.0008172955334505713
+lot8_ar_fraud_742,split_random,texte complet,0.9976806628209303
+lot8_ar_legit_745,split_random,texte complet,0.004309405844194481
+lot8_ar_legit_751,split_random,texte complet,0.009677222401452164
+lot8_en_fraud_752,split_random,texte complet,0.9997137163526063
+lot8_fr_fraud_756,split_random,texte complet,0.9994658223964031
+lot8_en_legit_761,split_random,texte complet,0.000202429006107586
+lot8_fr_fraud_762,split_random,texte complet,0.9817490594568241
+lot8_ar_legit_769,split_random,texte complet,0.024881934491882897
+lot8_fr_fraud_774,split_random,texte complet,0.9216795899101063
+lot8_fr_legit_777,split_random,texte complet,0.002567930712737855
+lot8_fr_legit_783,split_random,texte complet,0.002312400331484047
+lot8_en_legit_785,split_random,texte complet,0.0003264741034406975
+lot8_fr_fraud_786,split_random,texte complet,0.9987652192607044
+lot8_en_fraud_792,split_random,texte complet,0.9967022928678348
+lot8_ar_fraud_800,split_random,texte complet,0.995022128420238
+lot9_en_legit_801,split_random,texte complet,0.00010876397470182179
+lot9_ar_fraud_806,split_random,texte complet,0.9998170959142445
+lot9_fr_fraud_812,split_random,texte complet,0.9943471692805823
+lot9_en_legit_824,split_random,texte complet,0.001063210575149088
+lot9_ar_legit_833,split_random,texte complet,0.0026152127934611206
+lot9_fr_fraud_838,split_random,texte complet,0.9994921019443556
+lot9_en_legit_844,split_random,texte complet,5.8306791319101676e-05
+lot9_fr_fraud_845,split_random,texte complet,0.9991494222131997
+lot9_fr_fraud_852,split_random,texte complet,0.9993148365666439
+lot9_en_legit_854,split_random,texte complet,0.008795112324830032
+lot9_fr_legit_855,split_random,texte complet,0.004174105241934156
+lot9_fr_fraud_858,split_random,texte complet,0.9996942857335276
+lot9_en_fraud_861,split_random,texte complet,0.9995654805078498
+lot9_fr_fraud_865,split_random,texte complet,0.9817490594568241
+lot9_fr_legit_868,split_random,texte complet,0.0020012670765862093
+lot9_en_fraud_871,split_random,texte complet,0.9981805663356327
+lot9_fr_legit_875,split_random,texte complet,0.00153004297026205
+lot9_ar_fraud_876,split_random,texte complet,0.9987898918253778
+lot9_ar_legit_879,split_random,texte complet,0.0002907027943985628
+lot9_en_fraud_887,split_random,texte complet,0.9994788730539766
+lot9_fr_legit_888,split_random,texte complet,0.0009763752307843757
+lot9_en_fraud_897,split_random,texte complet,0.9817627793048181
+lot10_fr_fraud_912,split_random,texte complet,0.9943471692805823
+lot10_en_legit_914,split_random,texte complet,2.5306440077647234e-05
+lot10_fr_legit_935,split_random,texte complet,0.0005442906610795505
+lot10_fr_fraud_938,split_random,texte complet,0.9994921019443556
+lot10_fr_legit_942,split_random,texte complet,0.021587234409038772
+lot10_ar_legit_946,split_random,texte complet,0.004309405844194481
+lot10_en_fraud_951,split_random,texte complet,0.9993992152190342
+lot10_en_legit_954,split_random,texte complet,0.008795112324830032
+lot10_ar_fraud_963,split_random,texte complet,0.9984664683788368
+lot10_ar_fraud_969,split_random,texte complet,0.9996100705388101
+lot10_ar_fraud_976,split_random,texte complet,0.9987898918253778
+lot10_ar_legit_979,split_random,texte complet,0.0002907027943985628
+lot10_en_fraud_981,split_random,texte complet,0.9967022928678348
+lot10_fr_fraud_985,split_random,texte complet,0.9980292242599657
+lot10_fr_legit_988,split_random,texte complet,0.0009763752307843757
+lot10_ar_fraud_989,split_random,texte complet,0.9995787952352102
+lot10_fr_fraud_992,split_random,texte complet,0.9216795899101063
+lot10_ar_legit_999,split_random,texte complet,0.0015813569144830513
+lot10_ar_fraud_1000,split_random,texte complet,0.9994938231560894
+lot11_fr_fraud_1002,split_random,texte complet,0.9994756960043784
+lot11_ar_fraud_1023,split_random,texte complet,0.9830391431617805
+lot11_en_fraud_1040,split_random,texte complet,0.9991350713976314
+lot11_fr_fraud_1042,split_random,texte complet,0.9982499488894508
+lot11_en_fraud_1047,split_random,texte complet,0.9997137163526063
+lot11_ar_fraud_1049,split_random,texte complet,0.9994280623893771
+lot11_fr_fraud_1052,split_random,texte complet,0.9996668941170341
+lot11_fr_fraud_1058,split_random,texte complet,0.9986489411414828
+lot11_en_legit_1060,split_random,texte complet,0.0003385502135063142
+lot11_fr_fraud_1078,split_random,texte complet,0.9979648638859779
+lot11_en_fraud_1081,split_random,texte complet,0.9979316759709698
+lot11_ar_fraud_1083,split_random,texte complet,0.9973227255605703
+lot11_ar_legit_1086,split_random,texte complet,0.0010639681193868893
+lot11_ar_legit_1093,split_random,texte complet,0.00035780096327297606
+lot12_fr_fraud_1106,split_random,texte complet,0.9895819650731199
+lot12_en_legit_1107,split_random,texte complet,0.010817306403512708
+lot12_fr_fraud_1112,split_random,texte complet,0.9985768977234335
+lot12_en_legit_1116,split_random,texte complet,0.00040755868111270246
+lot12_ar_legit_1131,split_random,texte complet,0.00378326028003983
+lot12_en_legit_1155,split_random,texte complet,0.000824654534631947
+lot12_ar_legit_1191,split_random,texte complet,0.00035780096327297606
+lot13_en_legit_1204,split_random,texte complet,0.00017965862540907438
+lot13_en_legit_1207,split_random,texte complet,0.0008953661167633636
+lot13_en_fraud_1217,split_random,texte complet,0.993363410106606
+lot13_en_fraud_1226,split_random,texte complet,0.9992522119853288
+lot13_en_legit_1228,split_random,texte complet,0.00018345927659404036
+lot13_ar_legit_1231,split_random,texte complet,0.00378326028003983
+lot13_ar_fraud_1232,split_random,texte complet,0.9998980606276805
+lot13_ar_legit_1235,split_random,texte complet,6.009665678346937e-05
+lot13_en_fraud_1252,split_random,texte complet,0.993363410106606
+lot13_en_legit_1253,split_random,texte complet,0.0010222782650688527
+lot13_en_fraud_1256,split_random,texte complet,0.9997137163526063
+lot13_fr_legit_1269,split_random,texte complet,0.0011336834990672512
+lot13_ar_fraud_1274,split_random,texte complet,0.9995867252741071
+lot13_ar_fraud_1278,split_random,texte complet,0.999687531208544
+lot13_ar_fraud_1280,split_random,texte complet,0.9987235340409915
+lot13_ar_legit_1291,split_random,texte complet,0.00035780096327297606
+lot13_ar_legit_1293,split_random,texte complet,0.00011277469207193084
+lot14_en_fraud_1302,split_random,texte complet,0.999724874581293
+lot14_fr_fraud_1312,split_random,texte complet,0.9980644868421168
+lot14_fr_fraud_1318,split_random,texte complet,0.9994629932612156
+lot14_fr_legit_1327,split_random,texte complet,0.004669210112821712
+lot14_fr_fraud_1330,split_random,texte complet,0.9760117806958557
+lot14_ar_fraud_1332,split_random,texte complet,0.9998980606276805
+lot14_ar_fraud_1338,split_random,texte complet,0.9997038657494268
+lot14_en_fraud_1346,split_random,texte complet,0.9993754655024943
+lot14_ar_fraud_1372,split_random,texte complet,0.9993759890949365
+lot14_ar_fraud_1380,split_random,texte complet,0.9982461598619959
+lot14_fr_legit_1381,split_random,texte complet,0.00245284814660306
+lot14_fr_fraud_1388,split_random,texte complet,0.9987064375414565
+lot15_en_legit_1407,split_random,texte complet,0.0016591962838208736
+lot15_en_fraud_1411,split_random,texte complet,0.9934572886694046
+lot15_en_legit_1416,split_random,texte complet,0.0001992581184034924
+lot15_fr_legit_1421,split_random,texte complet,0.0028984842355722824
+lot15_en_fraud_1441,split_random,texte complet,0.9995027245556882
+lot15_en_legit_1452,split_random,texte complet,0.0006602330209458869
+lot15_en_fraud_1453,split_random,texte complet,0.9934572886694046
+lot15_ar_legit_1468,split_random,texte complet,0.0005205228723212617
+lot15_ar_fraud_1473,split_random,texte complet,0.9993759890949365
+lot15_ar_fraud_1485,split_random,texte complet,0.9982461598619959
+lot15_ar_fraud_1498,split_random,texte complet,0.9973227255605703
+lot15_ar_fraud_1499,split_random,texte complet,0.9997474824868506
+lot16_fr_legit_1509,split_random,texte complet,0.0008458854419600296
+lot16_en_legit_1510,split_random,texte complet,0.0010059469715073199
+lot16_en_legit_1513,split_random,texte complet,0.00277604964628321
+lot16_fr_fraud_1524,split_random,texte complet,0.9961096949451851
+lot16_en_legit_1532,split_random,texte complet,3.169264335576256e-05
+lot16_ar_legit_1534,split_random,texte complet,0.00038034961637974644
+lot16_en_legit_1537,split_random,texte complet,0.02125177922202266
+lot16_en_legit_1542,split_random,texte complet,0.0017034437805352155
+lot16_en_fraud_1549,split_random,texte complet,0.9994535870203197
+lot16_en_legit_1554,split_random,texte complet,0.0003016305410208367
+lot16_ar_fraud_1564,split_random,texte complet,0.9997501861111129
+lot16_en_legit_1568,split_random,texte complet,0.00041082604457992204
+lot16_ar_legit_1571,split_random,texte complet,0.0004795780783600913
+lot16_ar_legit_1574,split_random,texte complet,0.0034792985545994554
+lot16_ar_legit_1591,split_random,texte complet,0.004499437892709776
+lot16_en_legit_1592,split_random,texte complet,0.0028738416298332847
+lot16_ar_legit_1594,split_random,texte complet,0.000787447821867661
+lot17_en_fraud_1607,split_random,texte complet,0.9985502344699119
+lot17_fr_fraud_1615,split_random,texte complet,0.997230377067183
+lot17_fr_fraud_1626,split_random,texte complet,0.9973081227778424
+lot17_ar_legit_1630,split_random,texte complet,0.000673695620892203
+lot17_fr_fraud_1631,split_random,texte complet,0.9976739323093202
+lot17_en_fraud_1635,split_random,texte complet,0.9851435326920938
+lot17_ar_legit_1639,split_random,texte complet,0.003144092004470224
+lot17_ar_fraud_1643,split_random,texte complet,0.9966205012752666
+lot17_en_legit_1647,split_random,texte complet,0.00042141448859183447
+lot17_fr_legit_1648,split_random,texte complet,0.0038387713889374824
+lot17_ar_fraud_1654,split_random,texte complet,0.9996705426150653
+lot17_en_legit_1662,split_random,texte complet,7.111873369257869e-06
+lot17_fr_legit_1667,split_random,texte complet,0.07250962737123075
+lot17_fr_fraud_1678,split_random,texte complet,0.9960054303109124
+lot17_ar_legit_1679,split_random,texte complet,0.0029475731330437464
+lot17_en_fraud_1682,split_random,texte complet,0.9981557774465074
+lot17_en_fraud_1685,split_random,texte complet,0.9985833933417987
+lot17_fr_fraud_1691,split_random,texte complet,0.9992453614259446
+lot17_fr_fraud_1700,split_random,texte complet,0.9953877146005483
+lot18_fr_legit_1704,split_random,texte complet,0.001245919601016618
+lot18_en_fraud_1707,split_random,texte complet,0.9997319426563329
+lot18_ar_fraud_1713,split_random,texte complet,0.9990718248464929
+lot18_en_legit_1714,split_random,texte complet,0.000260632667129788
+lot18_en_legit_1722,split_random,texte complet,0.036956632514603995
+lot18_fr_fraud_1723,split_random,texte complet,0.9992966798684529
+lot18_en_fraud_1755,split_random,texte complet,0.9997292034677686
+lot18_en_legit_1762,split_random,texte complet,8.108833557530902e-06
+lot18_fr_legit_1770,split_random,texte complet,0.0003323634855792003
+lot18_ar_legit_1773,split_random,texte complet,0.0021387024284805476
+lot18_fr_legit_1786,split_random,texte complet,0.0041413674208118124
+lot19_fr_legit_1801,split_random,texte complet,0.0010373746957127881
+lot19_ar_fraud_1806,split_random,texte complet,0.9995459384129816
+lot19_en_legit_1811,split_random,texte complet,0.0005627387269830708
+lot19_fr_legit_1813,split_random,texte complet,0.004241999765409406
+lot19_fr_fraud_1822,split_random,texte complet,0.8648340449576504
+lot19_ar_legit_1833,split_random,texte complet,0.0008847676236383245
+lot19_fr_legit_1867,split_random,texte complet,0.0003211178339385175
+lot19_en_fraud_1874,split_random,texte complet,0.9990458042720414
+lot19_en_fraud_1880,split_random,texte complet,0.998890555568193
+lot19_ar_legit_1881,split_random,texte complet,0.0007103708776048354
+lot19_ar_legit_1887,split_random,texte complet,0.0018566908182762435
+lot19_fr_fraud_1894,split_random,texte complet,0.9864461423987848
+lot19_fr_fraud_1900,split_random,texte complet,0.99872245784754
+lot20_en_fraud_1902,split_random,texte complet,0.9756504842417028
+lot20_en_legit_1905,split_random,texte complet,0.0005640310374388091
+lot20_ar_legit_1909,split_random,texte complet,0.0010058313686158787
+lot20_en_fraud_1926,split_random,texte complet,0.999769046956324
+lot20_ar_fraud_1936,split_random,texte complet,0.998688263552588
+lot20_en_fraud_1944,split_random,texte complet,0.9982836507820602
+lot20_ar_legit_1945,split_random,texte complet,0.001231615364964308
+lot20_fr_legit_1949,split_random,texte complet,0.0013849341281033083
+lot20_en_fraud_1968,split_random,texte complet,0.9882134122912533
+lot20_en_legit_1977,split_random,texte complet,0.007674219361396763
+lot20_ar_legit_1999,split_random,texte complet,0.0007481501313216565
+lot21_ar_legit_2009,split_random,texte complet,0.0029876912215581935
+lot21_en_legit_2017,split_random,texte complet,0.0003693586642824428
+lot21_fr_legit_2019,split_random,texte complet,0.0032458277091412416
+lot21_ar_fraud_2024,split_random,texte complet,0.9986463213912296
+lot21_fr_legit_2031,split_random,texte complet,0.006521729276665236
+lot21_ar_fraud_2036,split_random,texte complet,0.9995087882148932
+lot21_fr_legit_2037,split_random,texte complet,0.0006252753867272208
+lot21_ar_legit_2051,split_random,texte complet,0.0007817338284798171
+lot21_fr_legit_2055,split_random,texte complet,0.0017284904763337115
+lot21_ar_legit_2063,split_random,texte complet,7.753399069144665e-05
+lot21_en_fraud_2086,split_random,texte complet,0.9958392101588114
+lot21_ar_legit_2087,split_random,texte complet,0.0006086110278079521
+lot21_en_fraud_2092,split_random,texte complet,0.9990998076658107
+lot21_fr_fraud_2094,split_random,texte complet,0.9985722073374184
+lot22_fr_fraud_2104,split_random,texte complet,0.9983435242670792
+lot22_fr_legit_2107,split_random,texte complet,0.0004062413418513573
+lot22_fr_legit_2113,split_random,texte complet,8.317512958694465e-05
+lot22_ar_legit_2115,split_random,texte complet,0.0008903039790534354
+lot22_fr_legit_2119,split_random,texte complet,0.013532481441337209
+lot22_en_legit_2129,split_random,texte complet,0.003234395122301831
+lot22_en_fraud_2138,split_random,texte complet,0.9819965692962217
+lot22_fr_legit_2149,split_random,texte complet,0.003995635994711473
+lot22_en_legit_2159,split_random,texte complet,1.482992285469468e-05
+lot22_fr_fraud_2164,split_random,texte complet,0.9998640130692978
+lot22_en_fraud_2168,split_random,texte complet,0.9991577752510087
+lot22_ar_fraud_2172,split_random,texte complet,0.99941183164257
+lot22_en_fraud_2174,split_random,texte complet,0.9987593318092598
+lot22_fr_legit_2179,split_random,texte complet,0.0013508100910984843
+lot22_ar_legit_2181,split_random,texte complet,0.0015512196264744706
+lot22_en_legit_2183,split_random,texte complet,0.0005922417850096054
+lot22_en_fraud_2192,split_random,texte complet,0.999182860636115
+lot23_fr_legit_2201,split_random,texte complet,0.000855283288843468
+lot23_ar_fraud_2212,split_random,texte complet,0.9998244658033208
+lot23_ar_fraud_2230,split_random,texte complet,0.987060896551874
+lot23_fr_legit_2231,split_random,texte complet,0.0011019156518976498
+lot23_fr_legit_2237,split_random,texte complet,0.0005461522633270252
+lot23_en_fraud_2238,split_random,texte complet,0.9784211809681131
+lot23_fr_fraud_2246,split_random,texte complet,0.9982471290424211
+lot23_ar_fraud_2248,split_random,texte complet,0.9998887088208506
+lot23_en_fraud_2256,split_random,texte complet,0.987695259486142
+lot23_ar_legit_2257,split_random,texte complet,0.0010077994516864204
+lot23_fr_fraud_2258,split_random,texte complet,0.9995256624595668
+lot23_en_legit_2259,split_random,texte complet,0.006553351299954525
+lot23_en_fraud_2262,split_random,texte complet,0.9966206068949902
+lot23_ar_fraud_2266,split_random,texte complet,0.998523964254087
+lot23_en_fraud_2268,split_random,texte complet,0.9900890522617103
+lot23_fr_fraud_2270,split_random,texte complet,0.9972196922518787
+lot23_en_legit_2271,split_random,texte complet,0.027678082585686145
+lot23_en_legit_2283,split_random,texte complet,0.0014690374345842604
+lot23_ar_fraud_2284,split_random,texte complet,0.9997013501468464
+lot23_en_fraud_2298,split_random,texte complet,0.9973668683057664
+lot24_en_fraud_2314,split_random,texte complet,0.999002968055086
+lot24_ar_fraud_2318,split_random,texte complet,0.9981922536727995
+lot24_fr_legit_2319,split_random,texte complet,0.036024614496908455
+lot24_ar_fraud_2330,split_random,texte complet,0.9992713423149404
+lot24_fr_legit_2331,split_random,texte complet,1.5696208771022907e-05
+lot24_ar_legit_2333,split_random,texte complet,0.0024147465216799594
+lot24_ar_legit_2345,split_random,texte complet,0.00013625174753204193
+lot24_fr_fraud_2346,split_random,texte complet,0.9926400878779684
+lot24_en_fraud_2350,split_random,texte complet,0.999388796823504
+lot24_fr_fraud_2352,split_random,texte complet,0.996855630906258
+lot24_en_legit_2359,split_random,texte complet,0.0005601501963125382
+lot24_ar_fraud_2360,split_random,texte complet,0.9787521481617673
+lot24_en_legit_2365,split_random,texte complet,0.0009309235624947941
+lot24_ar_fraud_2378,split_random,texte complet,0.9989773696743416
+lot24_fr_fraud_2382,split_random,texte complet,0.999774755378353
+lot24_en_legit_2389,split_random,texte complet,0.0007675471807268727
+lot24_fr_fraud_2394,split_random,texte complet,0.9813085620960763
+lot24_fr_fraud_2400,split_random,texte complet,0.9937567092248383
+lot25_fr_fraud_2408,split_random,texte complet,0.9993349471444248
+lot25_en_legit_2423,split_random,texte complet,0.009314646075963811
+lot25_fr_legit_2425,split_random,texte complet,0.002125780034843791
+lot25_ar_legit_2427,split_random,texte complet,0.0013196584037096456
+lot25_en_fraud_2430,split_random,texte complet,0.9990771101308433
+lot25_ar_legit_2433,split_random,texte complet,0.0004510386521096193
+lot25_en_fraud_2442,split_random,texte complet,0.9994379877909351
+lot25_fr_legit_2449,split_random,texte complet,0.00010634287855659177
+lot25_en_legit_2453,split_random,texte complet,0.00043119000639345854
+lot25_en_legit_2459,split_random,texte complet,0.0006802322234435664
+lot25_en_fraud_2460,split_random,texte complet,0.9983736308157771
+lot25_fr_legit_2461,split_random,texte complet,0.00026623794241279397
+lot25_fr_legit_2473,split_random,texte complet,0.00037186623805977095
+lot25_ar_fraud_2476,split_random,texte complet,0.9892377669479493
+lot25_fr_fraud_2480,split_random,texte complet,0.9914924504101262
+lot25_en_fraud_2484,split_random,texte complet,0.9974150954570042
+lot25_fr_fraud_2486,split_random,texte complet,0.9996210089173642
+lot25_ar_legit_2487,split_random,texte complet,0.012216246947889487
+lot25_en_legit_2489,split_random,texte complet,0.005297591223076366
+lot25_ar_fraud_2494,split_random,texte complet,0.996085133755816
+lot25_fr_fraud_2498,split_random,texte complet,0.9977663818491507
+lot26_fr_legit_2507,split_random,texte complet,0.004485871174664455
+lot26_fr_fraud_2508,split_random,texte complet,0.9982858775299047
+lot26_fr_legit_2513,split_random,texte complet,0.19328555653615578
+lot26_ar_fraud_2516,split_random,texte complet,0.9971947492344932
+lot26_fr_legit_2519,split_random,texte complet,0.00044939038279048657
+lot26_ar_fraud_2534,split_random,texte complet,0.9923751577076926
+lot26_en_legit_2541,split_random,texte complet,3.1364065584841655e-05
+lot26_fr_legit_2543,split_random,texte complet,0.0004489770305020618
+lot26_en_legit_2547,split_random,texte complet,0.00020748304791128839
+lot26_en_fraud_2554,split_random,texte complet,0.9995857238694358
+lot26_ar_legit_2563,split_random,texte complet,0.005718929521244561
+lot26_en_legit_2565,split_random,texte complet,0.0002627579159254154
+lot26_ar_fraud_2570,split_random,texte complet,0.9985204845701575
+lot26_en_legit_2583,split_random,texte complet,0.0013380099621498071
+lot26_fr_legit_2585,split_random,texte complet,0.0003197769250241532
+lot26_ar_legit_2593,split_random,texte complet,0.0022053409486446573
+lot27_fr_fraud_2602,split_random,texte complet,0.9993276130526559
+lot27_ar_legit_2615,split_random,texte complet,0.0013095238109598892
+lot27_en_legit_2623,split_random,texte complet,0.0014057751407140818
+lot27_ar_legit_2627,split_random,texte complet,0.008580951342068207
+lot27_fr_fraud_2632,split_random,texte complet,0.9998474281643197
+lot27_ar_fraud_2646,split_random,texte complet,0.9999022957772842
+lot27_ar_legit_2657,split_random,texte complet,0.004293400559790831
+lot27_ar_fraud_2664,split_random,texte complet,0.9982608369136244
+lot27_en_legit_2665,split_random,texte complet,0.000185382756298646
+lot27_ar_fraud_2676,split_random,texte complet,0.998101403584558
+lot27_en_legit_2677,split_random,texte complet,0.00025197007085468124
+lot27_en_fraud_2690,split_random,texte complet,0.9996842073140378
+lot27_fr_fraud_2692,split_random,texte complet,0.9993943408380475
+lot27_fr_fraud_2698,split_random,texte complet,0.9974211258629891
+lot28_en_legit_2711,split_random,texte complet,0.009731958802649076
+lot28_ar_fraud_2722,split_random,texte complet,0.9992531693711395
+lot28_fr_legit_2743,split_random,texte complet,0.0031538248206913074
+lot28_fr_legit_2749,split_random,texte complet,0.004128891585155494
+lot28_ar_legit_2751,split_random,texte complet,0.0021337060585124713
+lot28_ar_fraud_2752,split_random,texte complet,0.9979573562539644
+lot28_fr_fraud_2756,split_random,texte complet,0.9970051783194023
+lot28_ar_legit_2757,split_random,texte complet,0.0008642672208639383
+lot28_fr_legit_2761,split_random,texte complet,0.0036996412068955537
+lot28_fr_fraud_2762,split_random,texte complet,0.998855270531486
+lot28_ar_legit_2763,split_random,texte complet,0.0007748540967957242
+lot28_fr_legit_2767,split_random,texte complet,0.005909028415850225
+lot28_en_legit_2771,split_random,texte complet,0.004105536799728351
+lot28_en_fraud_2772,split_random,texte complet,0.9993450415196814
+lot28_en_legit_2777,split_random,texte complet,0.00030482438626694826
+lot29_fr_legit_2801,split_random,texte complet,0.007057924071768074
+lot29_fr_fraud_2802,split_random,texte complet,0.9968504221737703
+lot29_ar_fraud_2810,split_random,texte complet,0.9998590407567473
+lot29_fr_legit_2819,split_random,texte complet,0.02428256551397234
+lot29_fr_fraud_2832,split_random,texte complet,0.9960903585276215
+lot29_fr_legit_2843,split_random,texte complet,0.002385848136969915
+lot29_ar_fraud_2858,split_random,texte complet,0.9987855158316017
+lot29_ar_fraud_2864,split_random,texte complet,0.9996981236412823
+lot29_en_legit_2871,split_random,texte complet,0.00020919907851339286
+lot29_en_fraud_2878,split_random,texte complet,0.9977357193803326
+lot29_fr_fraud_2880,split_random,texte complet,0.9997701476371844
+lot29_ar_fraud_2882,split_random,texte complet,0.9984026043679319
+lot29_fr_legit_2885,split_random,texte complet,0.0002459410166694992
+lot29_fr_fraud_2886,split_random,texte complet,0.9974529446026908
+lot29_ar_legit_2887,split_random,texte complet,5.739026658793708e-05
+lot29_ar_fraud_2894,split_random,texte complet,0.9995965193832147
+lot29_fr_legit_2897,split_random,texte complet,0.20935865258100375
+lot29_ar_legit_2899,split_random,texte complet,0.0012369801985595728
+lot29_ar_fraud_2900,split_random,texte complet,0.9998172282502209
+lot30_en_legit_2917,split_random,texte complet,0.0013906607963410592
+lot30_ar_fraud_2928,split_random,texte complet,0.9978894441188759
+lot30_en_fraud_2930,split_random,texte complet,0.9958037652135415
+lot30_ar_legit_2933,split_random,texte complet,0.00032458648476810844
+lot30_fr_legit_2943,split_random,texte complet,0.04605578926312378
+lot30_en_fraud_2966,split_random,texte complet,0.9913441029601573
+lot30_fr_legit_2979,split_random,texte complet,0.008813168988029085
+lot30_en_legit_2983,split_random,texte complet,0.006189706590431872
+lot30_ar_fraud_2988,split_random,texte complet,0.9994846864555016
+lot30_ar_legit_2999,split_random,texte complet,0.0029426307960045087
+lot8_en_legit_701,split_lot,texte complet,0.00013727463888918282
+lot8_fr_fraud_702,split_lot,texte complet,0.9954355995974971
+lot8_ar_legit_703,split_lot,texte complet,0.0014506588696929716
+lot8_en_fraud_704,split_lot,texte complet,0.9990779388133696
+lot8_fr_legit_705,split_lot,texte complet,0.00023180902719454935
+lot8_ar_fraud_706,split_lot,texte complet,0.9995182607578756
+lot8_en_legit_707,split_lot,texte complet,9.592884117627437e-05
+lot8_fr_fraud_708,split_lot,texte complet,0.9997713556249727
+lot8_ar_legit_709,split_lot,texte complet,0.0011468630185896547
+lot8_en_fraud_710,split_lot,texte complet,0.9833531257384337
+lot8_fr_legit_711,split_lot,texte complet,0.00014449170391208792
+lot8_ar_fraud_712,split_lot,texte complet,0.997178194047567
+lot8_en_legit_713,split_lot,texte complet,1.5553728086641062e-05
+lot8_fr_fraud_714,split_lot,texte complet,0.9931907264314487
+lot8_ar_legit_715,split_lot,texte complet,0.004118161346740905
+lot8_en_fraud_716,split_lot,texte complet,0.9995818560407161
+lot8_fr_legit_717,split_lot,texte complet,0.0005435347903080405
+lot8_ar_fraud_718,split_lot,texte complet,0.9993331331996187
+lot8_en_legit_719,split_lot,texte complet,0.0002201977497434685
+lot8_fr_fraud_720,split_lot,texte complet,0.999667523625355
+lot8_ar_legit_721,split_lot,texte complet,0.005930730334590545
+lot8_en_fraud_722,split_lot,texte complet,0.9975945987617394
+lot8_fr_legit_723,split_lot,texte complet,0.00034135235183696067
+lot8_ar_fraud_724,split_lot,texte complet,0.9992983536542854
+lot8_en_legit_725,split_lot,texte complet,0.0010723753978279596
+lot8_fr_fraud_726,split_lot,texte complet,0.9995800899422939
+lot8_ar_legit_727,split_lot,texte complet,0.0294871487826631
+lot8_en_fraud_728,split_lot,texte complet,0.9998120339486335
+lot8_fr_legit_729,split_lot,texte complet,0.015225338114393083
+lot8_ar_fraud_730,split_lot,texte complet,0.9995594718712061
+lot8_en_legit_731,split_lot,texte complet,0.0008524019900481328
+lot8_fr_fraud_732,split_lot,texte complet,0.9987569057908714
+lot8_ar_legit_733,split_lot,texte complet,0.0015808341077247735
+lot8_en_fraud_734,split_lot,texte complet,0.9833531257384337
+lot8_fr_legit_735,split_lot,texte complet,0.0004095078792238617
+lot8_ar_fraud_736,split_lot,texte complet,0.9996290576860445
+lot8_en_legit_737,split_lot,texte complet,0.0007441048974985654
+lot8_fr_fraud_738,split_lot,texte complet,0.99961389818547
+lot8_ar_legit_739,split_lot,texte complet,0.027681467309691208
+lot8_en_fraud_740,split_lot,texte complet,0.9997386382672773
+lot8_fr_legit_741,split_lot,texte complet,0.01942059626909941
+lot8_ar_fraud_742,split_lot,texte complet,0.9974798955764228
+lot8_en_legit_743,split_lot,texte complet,7.381032025113854e-05
+lot8_fr_fraud_744,split_lot,texte complet,0.9993204670727068
+lot8_ar_legit_745,split_lot,texte complet,0.0036778120162246552
+lot8_en_fraud_746,split_lot,texte complet,0.9989862962664869
+lot8_fr_legit_747,split_lot,texte complet,0.001206550869612347
+lot8_ar_fraud_748,split_lot,texte complet,0.999205356112875
+lot8_en_legit_749,split_lot,texte complet,0.0006945730878371739
+lot8_fr_fraud_750,split_lot,texte complet,0.9995291923802258
+lot8_ar_legit_751,split_lot,texte complet,0.009490964068190924
+lot8_en_fraud_752,split_lot,texte complet,0.9997783688745318
+lot8_fr_legit_753,split_lot,texte complet,0.0039025589162744807
+lot8_ar_fraud_754,split_lot,texte complet,0.9987990945035047
+lot8_en_legit_755,split_lot,texte complet,0.007857183325613012
+lot8_fr_fraud_756,split_lot,texte complet,0.9995413688917278
+lot8_ar_legit_757,split_lot,texte complet,0.0006876005165252931
+lot8_en_fraud_758,split_lot,texte complet,0.9994861591119877
+lot8_fr_legit_759,split_lot,texte complet,0.0045496705724455844
+lot8_ar_fraud_760,split_lot,texte complet,0.9984165104366857
+lot8_en_legit_761,split_lot,texte complet,0.00026351430308021794
+lot8_fr_fraud_762,split_lot,texte complet,0.9853046871992875
+lot8_ar_legit_763,split_lot,texte complet,0.0028749429708925366
+lot8_en_fraud_764,split_lot,texte complet,0.9941171279404563
+lot8_fr_legit_765,split_lot,texte complet,0.0014661641042166729
+lot8_ar_fraud_766,split_lot,texte complet,0.9996290576860445
+lot8_en_legit_767,split_lot,texte complet,0.002055200486779235
+lot8_fr_fraud_768,split_lot,texte complet,0.9993408901277246
+lot8_ar_legit_769,split_lot,texte complet,0.02493938460145654
+lot8_en_fraud_770,split_lot,texte complet,0.9988637733014298
+lot8_fr_legit_771,split_lot,texte complet,0.0009752388977817598
+lot8_ar_fraud_772,split_lot,texte complet,0.9989510641881526
+lot8_en_legit_773,split_lot,texte complet,0.0005978986884264837
+lot8_fr_fraud_774,split_lot,texte complet,0.9474053580589781
+lot8_ar_legit_775,split_lot,texte complet,0.0006044187733877969
+lot8_en_fraud_776,split_lot,texte complet,0.9997146413931862
+lot8_fr_legit_777,split_lot,texte complet,0.002601455550854729
+lot8_ar_fraud_778,split_lot,texte complet,0.9991261945232767
+lot8_en_legit_779,split_lot,texte complet,0.0012654287541654728
+lot8_fr_fraud_780,split_lot,texte complet,0.9995578757645123
+lot8_ar_legit_781,split_lot,texte complet,0.0012421771562088407
+lot8_en_fraud_782,split_lot,texte complet,0.9995907146206146
+lot8_fr_legit_783,split_lot,texte complet,0.0018047495916065405
+lot8_ar_fraud_784,split_lot,texte complet,0.998733901772418
+lot8_en_legit_785,split_lot,texte complet,0.00026317877269128057
+lot8_fr_fraud_786,split_lot,texte complet,0.998811187210383
+lot8_ar_legit_787,split_lot,texte complet,0.002802346275218008
+lot8_en_fraud_788,split_lot,texte complet,0.9996893177059608
+lot8_ar_legit_789,split_lot,texte complet,0.000427351724359776
+lot8_ar_fraud_790,split_lot,texte complet,0.9994462327561316
+lot8_en_legit_791,split_lot,texte complet,0.00043920064965479637
+lot8_en_fraud_792,split_lot,texte complet,0.997261799845894
+lot8_fr_legit_793,split_lot,texte complet,0.000907693223922226
+lot8_fr_fraud_794,split_lot,texte complet,0.9984389116119403
+lot8_ar_legit_795,split_lot,texte complet,0.00046863873300673014
+lot8_ar_fraud_796,split_lot,texte complet,0.9994823176257536
+lot8_en_legit_797,split_lot,texte complet,6.402869225697316e-05
+lot8_en_fraud_798,split_lot,texte complet,0.9995818560407161
+lot8_ar_legit_799,split_lot,texte complet,0.00017984769644624663
+lot8_ar_fraud_800,split_lot,texte complet,0.9957987346962974
+lot17_fr_legit_1601,split_lot,texte complet,0.0009615993915034779
+lot17_en_fraud_1602,split_lot,texte complet,0.9984550100059424
+lot17_ar_legit_1603,split_lot,texte complet,0.0036471199764470295
+lot17_fr_legit_1604,split_lot,texte complet,8.748204316878135e-05
+lot17_en_fraud_1605,split_lot,texte complet,0.9992981014283304
+lot17_ar_legit_1606,split_lot,texte complet,0.0308204635006891
+lot17_en_fraud_1607,split_lot,texte complet,0.9989974963798416
+lot17_fr_legit_1608,split_lot,texte complet,0.0014819751980557016
+lot17_ar_legit_1609,split_lot,texte complet,0.0004792957441183812
+lot17_fr_legit_1610,split_lot,texte complet,0.00029450782140212
+lot17_en_legit_1611,split_lot,texte complet,0.022032405304616982
+lot17_fr_fraud_1612,split_lot,texte complet,0.9982511870113532
+lot17_ar_fraud_1613,split_lot,texte complet,0.9990405424132471
+lot17_en_legit_1614,split_lot,texte complet,0.0039657029319181
+lot17_fr_fraud_1615,split_lot,texte complet,0.9970439440538024
+lot17_ar_fraud_1616,split_lot,texte complet,0.9996743258151773
+lot17_en_legit_1617,split_lot,texte complet,0.0592805621104161
+lot17_fr_fraud_1618,split_lot,texte complet,0.9897477581452394
+lot17_ar_fraud_1619,split_lot,texte complet,0.9976819334761768
+lot17_en_legit_1620,split_lot,texte complet,0.0003799248492537374
+lot17_ar_legit_1621,split_lot,texte complet,0.0025281925250941442
+lot17_en_legit_1622,split_lot,texte complet,0.000472629635157441
+lot17_fr_fraud_1623,split_lot,texte complet,0.9997268482393016
+lot17_ar_legit_1624,split_lot,texte complet,0.000366398667578949
+lot17_en_legit_1625,split_lot,texte complet,0.0005153012455697071
+lot17_fr_fraud_1626,split_lot,texte complet,0.9973341257263769
+lot17_ar_legit_1627,split_lot,texte complet,0.00012014472032009064
+lot17_en_legit_1628,split_lot,texte complet,0.002371288716373248
+lot17_fr_fraud_1629,split_lot,texte complet,0.9822017651591674
+lot17_ar_legit_1630,split_lot,texte complet,0.0008833714977904477
+lot17_fr_fraud_1631,split_lot,texte complet,0.9968961546732162
+lot17_en_fraud_1632,split_lot,texte complet,0.9996100652422346
+lot17_ar_legit_1633,split_lot,texte complet,0.0009294413451985131
+lot17_fr_fraud_1634,split_lot,texte complet,0.9996000446811842
+lot17_en_fraud_1635,split_lot,texte complet,0.9884149827841469
+lot17_ar_legit_1636,split_lot,texte complet,0.0024655749802592677
+lot17_fr_fraud_1637,split_lot,texte complet,0.9997928944156147
+lot17_en_fraud_1638,split_lot,texte complet,0.9980875242939315
+lot17_ar_legit_1639,split_lot,texte complet,0.0033883356165867367
+lot17_fr_fraud_1640,split_lot,texte complet,0.9996954735687209
+lot17_en_legit_1641,split_lot,texte complet,0.0030482439454967256
+lot17_fr_legit_1642,split_lot,texte complet,0.0012625998036454092
+lot17_ar_fraud_1643,split_lot,texte complet,0.9957264474278397
+lot17_en_legit_1644,split_lot,texte complet,0.0004519237196536587
+lot17_fr_legit_1645,split_lot,texte complet,0.012957043541277899
+lot17_ar_fraud_1646,split_lot,texte complet,0.9980373112382905
+lot17_en_legit_1647,split_lot,texte complet,0.0004961799868679628
+lot17_fr_legit_1648,split_lot,texte complet,0.0038726758372505015
+lot17_ar_fraud_1649,split_lot,texte complet,0.9997593830636683
+lot17_en_legit_1650,split_lot,texte complet,0.003267638870648367
+lot17_ar_fraud_1651,split_lot,texte complet,0.995391232008889
+lot17_en_fraud_1652,split_lot,texte complet,0.9956130894017746
+lot17_fr_legit_1653,split_lot,texte complet,6.407496982717392e-05
+lot17_ar_fraud_1654,split_lot,texte complet,0.9995630583072551
+lot17_en_fraud_1655,split_lot,texte complet,0.9997732819354128
+lot17_fr_legit_1656,split_lot,texte complet,0.05645699862637168
+lot17_ar_fraud_1657,split_lot,texte complet,0.9996028089689969
+lot17_en_fraud_1658,split_lot,texte complet,0.9997105203847778
+lot17_fr_legit_1659,split_lot,texte complet,0.0064017512195008765
+lot17_ar_fraud_1660,split_lot,texte complet,0.9999292435993701
+lot17_fr_legit_1661,split_lot,texte complet,0.049213269906105986
+lot17_en_legit_1662,split_lot,texte complet,7.5633432077940246e-06
+lot17_ar_fraud_1663,split_lot,texte complet,0.9964873849024386
+lot17_fr_legit_1664,split_lot,texte complet,0.001812724812657761
+lot17_en_legit_1665,split_lot,texte complet,0.00045372544890618147
+lot17_ar_fraud_1666,split_lot,texte complet,0.997226463176674
+lot17_fr_legit_1667,split_lot,texte complet,0.05843910540105728
+lot17_en_legit_1668,split_lot,texte complet,0.0022936423604072763
+lot17_ar_fraud_1669,split_lot,texte complet,0.9942834810734342
+lot17_fr_legit_1670,split_lot,texte complet,5.050988439185062e-05
+lot17_en_fraud_1671,split_lot,texte complet,0.9998115568609257
+lot17_fr_fraud_1672,split_lot,texte complet,0.9996105511226634
+lot17_ar_legit_1673,split_lot,texte complet,0.0006787303855766971
+lot17_en_fraud_1674,split_lot,texte complet,0.9817815294978749
+lot17_fr_fraud_1675,split_lot,texte complet,0.9976815377540479
+lot17_ar_legit_1676,split_lot,texte complet,0.00038777577341369483
+lot17_en_fraud_1677,split_lot,texte complet,0.9990788468257391
+lot17_fr_fraud_1678,split_lot,texte complet,0.9967355447781093
+lot17_ar_legit_1679,split_lot,texte complet,0.003682723129703021
+lot17_en_fraud_1680,split_lot,texte complet,0.9998137581580067
+lot17_ar_legit_1681,split_lot,texte complet,0.002567534063255994
+lot17_en_fraud_1682,split_lot,texte complet,0.9989324428921221
+lot17_fr_legit_1683,split_lot,texte complet,0.01494406464637095
+lot17_ar_legit_1684,split_lot,texte complet,0.0009146571230048625
+lot17_en_fraud_1685,split_lot,texte complet,0.9985500629504066
+lot17_fr_legit_1686,split_lot,texte complet,6.917009199911956e-05
+lot17_ar_legit_1687,split_lot,texte complet,0.007530227328939987
+lot17_en_fraud_1688,split_lot,texte complet,0.9998541869320765
+lot17_fr_legit_1689,split_lot,texte complet,0.0003104073153412235
+lot17_ar_legit_1690,split_lot,texte complet,0.003028244841758531
+lot17_fr_fraud_1691,split_lot,texte complet,0.9991743949246509
+lot17_en_legit_1692,split_lot,texte complet,0.00023876093743540908
+lot17_ar_fraud_1693,split_lot,texte complet,0.9997810730228875
+lot17_fr_fraud_1694,split_lot,texte complet,0.9994868543958929
+lot17_en_legit_1695,split_lot,texte complet,1.3461831750135858e-05
+lot17_ar_fraud_1696,split_lot,texte complet,0.9947220201149541
+lot17_fr_fraud_1697,split_lot,texte complet,0.9996631568969925
+lot17_en_legit_1698,split_lot,texte complet,0.0007262455141841164
+lot17_ar_fraud_1699,split_lot,texte complet,0.9997441851020256
+lot17_fr_fraud_1700,split_lot,texte complet,0.9954215190550482
+lot26_fr_legit_2501,split_lot,texte complet,0.004196221607152847
+lot26_fr_fraud_2502,split_lot,texte complet,0.9978746248202405
+lot26_ar_legit_2503,split_lot,texte complet,0.0006666626240030957
+lot26_ar_fraud_2504,split_lot,texte complet,0.9969597556159392
+lot26_en_legit_2505,split_lot,texte complet,0.0013656424233237615
+lot26_en_fraud_2506,split_lot,texte complet,0.9991084087496083
+lot26_fr_legit_2507,split_lot,texte complet,0.0041920011744615545
+lot26_fr_fraud_2508,split_lot,texte complet,0.9974930096932466
+lot26_ar_legit_2509,split_lot,texte complet,0.007917657651558024
+lot26_ar_fraud_2510,split_lot,texte complet,0.9996636658793688
+lot26_en_legit_2511,split_lot,texte complet,3.233383389572644e-05
+lot26_en_fraud_2512,split_lot,texte complet,0.9990098417643654
+lot26_fr_legit_2513,split_lot,texte complet,0.18289011194802074
+lot26_fr_fraud_2514,split_lot,texte complet,0.9995963335427551
+lot26_ar_legit_2515,split_lot,texte complet,0.002456509446355641
+lot26_ar_fraud_2516,split_lot,texte complet,0.9974992773778201
+lot26_en_legit_2517,split_lot,texte complet,0.0015660905560142386
+lot26_en_fraud_2518,split_lot,texte complet,0.9992309155404655
+lot26_fr_legit_2519,split_lot,texte complet,0.0002879948528262154
+lot26_fr_fraud_2520,split_lot,texte complet,0.9990056087489759
+lot26_ar_legit_2521,split_lot,texte complet,0.002549909570554026
+lot26_ar_fraud_2522,split_lot,texte complet,0.9883017392848331
+lot26_en_legit_2523,split_lot,texte complet,0.0322358348333343
+lot26_en_fraud_2524,split_lot,texte complet,0.9935466217682776
+lot26_fr_legit_2525,split_lot,texte complet,0.007656399144027767
+lot26_fr_fraud_2526,split_lot,texte complet,0.9997007007260872
+lot26_ar_legit_2527,split_lot,texte complet,0.0023829446677180845
+lot26_ar_fraud_2528,split_lot,texte complet,0.9994439131292516
+lot26_en_legit_2529,split_lot,texte complet,0.0065702995351154155
+lot26_en_fraud_2530,split_lot,texte complet,0.9916541339465328
+lot26_fr_legit_2531,split_lot,texte complet,0.020968714932378462
+lot26_fr_fraud_2532,split_lot,texte complet,0.9999101317050086
+lot26_ar_legit_2533,split_lot,texte complet,0.0008697713244964339
+lot26_ar_fraud_2534,split_lot,texte complet,0.98832053822893
+lot26_en_legit_2535,split_lot,texte complet,8.423476778452145e-05
+lot26_en_fraud_2536,split_lot,texte complet,0.9952449819267338
+lot26_fr_legit_2537,split_lot,texte complet,0.0001803009788975358
+lot26_fr_fraud_2538,split_lot,texte complet,0.998677116047373
+lot26_ar_legit_2539,split_lot,texte complet,0.00968430567875771
+lot26_ar_fraud_2540,split_lot,texte complet,0.9986457963467305
+lot26_en_legit_2541,split_lot,texte complet,3.0943201377735774e-05
+lot26_en_fraud_2542,split_lot,texte complet,0.9984935528534283
+lot26_fr_legit_2543,split_lot,texte complet,0.00046845278038372927
+lot26_fr_fraud_2544,split_lot,texte complet,0.9996920612947467
+lot26_ar_legit_2545,split_lot,texte complet,0.00148432045933784
+lot26_ar_fraud_2546,split_lot,texte complet,0.9972060429002554
+lot26_en_legit_2547,split_lot,texte complet,0.00013487862203948777
+lot26_en_fraud_2548,split_lot,texte complet,0.999535478323707
+lot26_fr_legit_2549,split_lot,texte complet,0.000881829201416934
+lot26_fr_fraud_2550,split_lot,texte complet,0.9993760868137673
+lot26_ar_legit_2551,split_lot,texte complet,0.013502752124901363
+lot26_ar_fraud_2552,split_lot,texte complet,0.9973551776923979
+lot26_en_legit_2553,split_lot,texte complet,0.004071064973159445
+lot26_en_fraud_2554,split_lot,texte complet,0.9995588634201347
+lot26_fr_legit_2555,split_lot,texte complet,0.0002871626942004745
+lot26_fr_fraud_2556,split_lot,texte complet,0.9975812712223555
+lot26_ar_legit_2557,split_lot,texte complet,0.0024770788124014284
+lot26_ar_fraud_2558,split_lot,texte complet,0.9994618642142351
+lot26_en_legit_2559,split_lot,texte complet,0.008352488281878862
+lot26_en_fraud_2560,split_lot,texte complet,0.9962988035305762
+lot26_fr_legit_2561,split_lot,texte complet,0.0015773417175702989
+lot26_fr_fraud_2562,split_lot,texte complet,0.9990906429469131
+lot26_ar_legit_2563,split_lot,texte complet,0.0064072709877204355
+lot26_ar_fraud_2564,split_lot,texte complet,0.994359731340625
+lot26_en_legit_2565,split_lot,texte complet,0.00037430516158160445
+lot26_en_fraud_2566,split_lot,texte complet,0.9999631959417471
+lot26_fr_legit_2567,split_lot,texte complet,0.0002532547871971642
+lot26_fr_fraud_2568,split_lot,texte complet,0.9984559244407757
+lot26_ar_legit_2569,split_lot,texte complet,0.013844339574142498
+lot26_ar_fraud_2570,split_lot,texte complet,0.9985475113905888
+lot26_en_legit_2571,split_lot,texte complet,0.0010090986596386197
+lot26_en_fraud_2572,split_lot,texte complet,0.999032160488642
+lot26_fr_legit_2573,split_lot,texte complet,0.0001868379957227303
+lot26_fr_fraud_2574,split_lot,texte complet,0.9996110576113506
+lot26_ar_legit_2575,split_lot,texte complet,0.028475751102874407
+lot26_ar_fraud_2576,split_lot,texte complet,0.9995996333698446
+lot26_en_legit_2577,split_lot,texte complet,0.0003445129817296528
+lot26_en_fraud_2578,split_lot,texte complet,0.9997804986117478
+lot26_fr_legit_2579,split_lot,texte complet,0.0017782813708258276
+lot26_fr_fraud_2580,split_lot,texte complet,0.9930084456898627
+lot26_ar_legit_2581,split_lot,texte complet,0.00044297497837129143
+lot26_ar_fraud_2582,split_lot,texte complet,0.9985427324727782
+lot26_en_legit_2583,split_lot,texte complet,0.0012240168670422892
+lot26_en_fraud_2584,split_lot,texte complet,0.999504234273262
+lot26_fr_legit_2585,split_lot,texte complet,0.00031387190856990444
+lot26_fr_fraud_2586,split_lot,texte complet,0.9993349865038827
+lot26_ar_legit_2587,split_lot,texte complet,0.0004130050555065116
+lot26_ar_fraud_2588,split_lot,texte complet,0.992841293099641
+lot26_en_legit_2589,split_lot,texte complet,0.0002665427002063305
+lot26_en_fraud_2590,split_lot,texte complet,0.9991608562789914
+lot26_fr_legit_2591,split_lot,texte complet,0.0004455006077245005
+lot26_fr_fraud_2592,split_lot,texte complet,0.9997360307751496
+lot26_ar_legit_2593,split_lot,texte complet,0.002053700151699517
+lot26_ar_fraud_2594,split_lot,texte complet,0.9997917127762634
+lot26_en_legit_2595,split_lot,texte complet,0.0016754302475825457
+lot26_en_fraud_2596,split_lot,texte complet,0.9996215537906528
+lot26_fr_legit_2597,split_lot,texte complet,0.00021981772057786184
+lot26_fr_fraud_2598,split_lot,texte complet,0.9980399976173006
+lot26_ar_legit_2599,split_lot,texte complet,0.00044732573174658416
+lot26_ar_fraud_2600,split_lot,texte complet,0.9994862699276151
+lot30_fr_legit_2901,split_lot,texte complet,0.001206569513701478
+lot30_fr_fraud_2902,split_lot,texte complet,0.9993035751095694
+lot30_ar_legit_2903,split_lot,texte complet,0.0024100312416733584
+lot30_ar_fraud_2904,split_lot,texte complet,0.9995924813758528
+lot30_en_legit_2905,split_lot,texte complet,0.0001264851325248565
+lot30_en_fraud_2906,split_lot,texte complet,0.9994073464773721
+lot30_fr_legit_2907,split_lot,texte complet,0.023761612523868814
+lot30_fr_fraud_2908,split_lot,texte complet,0.999708807328128
+lot30_ar_legit_2909,split_lot,texte complet,0.007721409855076075
+lot30_ar_fraud_2910,split_lot,texte complet,0.9998079848541178
+lot30_en_legit_2911,split_lot,texte complet,0.0013487055363552718
+lot30_en_fraud_2912,split_lot,texte complet,0.9987245129536376
+lot30_fr_legit_2913,split_lot,texte complet,0.0026683976805725908
+lot30_fr_fraud_2914,split_lot,texte complet,0.9975016382432884
+lot30_ar_legit_2915,split_lot,texte complet,0.002327260298984795
+lot30_ar_fraud_2916,split_lot,texte complet,0.9997327122443423
+lot30_en_legit_2917,split_lot,texte complet,0.0012846030187102194
+lot30_en_fraud_2918,split_lot,texte complet,0.9853906100314686
+lot30_fr_legit_2919,split_lot,texte complet,0.012336313463471419
+lot30_fr_fraud_2920,split_lot,texte complet,0.9940351532882205
+lot30_ar_legit_2921,split_lot,texte complet,0.0016483081573698372
+lot30_ar_fraud_2922,split_lot,texte complet,0.9998960428629406
+lot30_en_legit_2923,split_lot,texte complet,0.003613724333267529
+lot30_en_fraud_2924,split_lot,texte complet,0.9999382519060409
+lot30_fr_legit_2925,split_lot,texte complet,0.03505148228062303
+lot30_fr_fraud_2926,split_lot,texte complet,0.9997654269386825
+lot30_ar_legit_2927,split_lot,texte complet,0.0004849244565775241
+lot30_ar_fraud_2928,split_lot,texte complet,0.997975760986737
+lot30_en_legit_2929,split_lot,texte complet,0.0013538606447080096
+lot30_en_fraud_2930,split_lot,texte complet,0.9962049899997333
+lot30_fr_legit_2931,split_lot,texte complet,0.005633752590512578
+lot30_fr_fraud_2932,split_lot,texte complet,0.999373209706839
+lot30_ar_legit_2933,split_lot,texte complet,0.00029861398159738544
+lot30_ar_fraud_2934,split_lot,texte complet,0.9923861507663245
+lot30_en_legit_2935,split_lot,texte complet,0.0002820078052146187
+lot30_en_fraud_2936,split_lot,texte complet,0.9997055415314163
+lot30_fr_legit_2937,split_lot,texte complet,0.0018359078113812115
+lot30_fr_fraud_2938,split_lot,texte complet,0.9997670508555345
+lot30_ar_legit_2939,split_lot,texte complet,0.0036532070181478733
+lot30_ar_fraud_2940,split_lot,texte complet,0.999701862760463
+lot30_en_legit_2941,split_lot,texte complet,0.00034148115010264926
+lot30_en_fraud_2942,split_lot,texte complet,0.9982488210126351
+lot30_fr_legit_2943,split_lot,texte complet,0.03998914555596866
+lot30_fr_fraud_2944,split_lot,texte complet,0.9510685025787158
+lot30_ar_legit_2945,split_lot,texte complet,0.0006024904572333388
+lot30_ar_fraud_2946,split_lot,texte complet,0.9990053932355943
+lot30_en_legit_2947,split_lot,texte complet,0.00038858466921621655
+lot30_en_fraud_2948,split_lot,texte complet,0.99325956469668
+lot30_fr_legit_2949,split_lot,texte complet,0.0012067829089363047
+lot30_fr_fraud_2950,split_lot,texte complet,0.9997220724580673
+lot30_ar_legit_2951,split_lot,texte complet,0.001664254765598624
+lot30_ar_fraud_2952,split_lot,texte complet,0.9990559639294642
+lot30_en_legit_2953,split_lot,texte complet,0.0006556704282827609
+lot30_en_fraud_2954,split_lot,texte complet,0.9990172167551049
+lot30_fr_legit_2955,split_lot,texte complet,0.00192753081008943
+lot30_fr_fraud_2956,split_lot,texte complet,0.9990421987407231
+lot30_ar_legit_2957,split_lot,texte complet,0.0004448553578345685
+lot30_ar_fraud_2958,split_lot,texte complet,0.9989787207257673
+lot30_en_legit_2959,split_lot,texte complet,0.004254942153837688
+lot30_en_fraud_2960,split_lot,texte complet,0.9997004592088264
+lot30_fr_legit_2961,split_lot,texte complet,0.0024005828126772988
+lot30_fr_fraud_2962,split_lot,texte complet,0.9963856766505412
+lot30_ar_legit_2963,split_lot,texte complet,0.0033316017312457766
+lot30_ar_fraud_2964,split_lot,texte complet,0.9981621996958246
+lot30_en_legit_2965,split_lot,texte complet,5.546335983844413e-05
+lot30_en_fraud_2966,split_lot,texte complet,0.9906017191219784
+lot30_fr_legit_2967,split_lot,texte complet,0.11662891475369955
+lot30_fr_fraud_2968,split_lot,texte complet,0.9982395110901909
+lot30_ar_legit_2969,split_lot,texte complet,0.0005660020444823645
+lot30_ar_fraud_2970,split_lot,texte complet,0.9977774620124483
+lot30_en_legit_2971,split_lot,texte complet,0.0017128521788193419
+lot30_en_fraud_2972,split_lot,texte complet,0.9972485397649455
+lot30_fr_legit_2973,split_lot,texte complet,0.10327601370436579
+lot30_fr_fraud_2974,split_lot,texte complet,0.9798874090885026
+lot30_ar_legit_2975,split_lot,texte complet,0.00021860826668340528
+lot30_ar_fraud_2976,split_lot,texte complet,0.9995966254948931
+lot30_en_legit_2977,split_lot,texte complet,0.0014514940859418097
+lot30_en_fraud_2978,split_lot,texte complet,0.9988732472960054
+lot30_fr_legit_2979,split_lot,texte complet,0.007386786299925354
+lot30_fr_fraud_2980,split_lot,texte complet,0.9948260257379417
+lot30_ar_legit_2981,split_lot,texte complet,0.0006301158392101574
+lot30_ar_fraud_2982,split_lot,texte complet,0.9994977638101553
+lot30_en_legit_2983,split_lot,texte complet,0.005770666338270401
+lot30_en_fraud_2984,split_lot,texte complet,0.9992207784886178
+lot30_fr_legit_2985,split_lot,texte complet,0.04058455161939634
+lot30_fr_fraud_2986,split_lot,texte complet,0.9991478829020761
+lot30_ar_legit_2987,split_lot,texte complet,0.00043880884382682764
+lot30_ar_fraud_2988,split_lot,texte complet,0.9993939006814021
+lot30_en_legit_2989,split_lot,texte complet,0.0008013869334780924
+lot30_en_fraud_2990,split_lot,texte complet,0.9993930315931914
+lot30_fr_legit_2991,split_lot,texte complet,0.009058164522696742
+lot30_fr_fraud_2992,split_lot,texte complet,0.9982183674145794
+lot30_ar_legit_2993,split_lot,texte complet,0.08741510320276469
+lot30_ar_fraud_2994,split_lot,texte complet,0.9998820257238867
+lot30_en_legit_2995,split_lot,texte complet,0.031897077199041696
+lot30_en_fraud_2996,split_lot,texte complet,0.999395257593745
+lot30_fr_legit_2997,split_lot,texte complet,0.005014378418712645
+lot30_fr_fraud_2998,split_lot,texte complet,0.9997225564481872
+lot30_ar_legit_2999,split_lot,texte complet,0.0030303090924096903
+lot30_ar_fraud_3000,split_lot,texte complet,0.9996030195016739
+lot1_en_legit_004,split_random,26 premiers mots,0.0018433099116116193
+lot1_fr_legit_008,split_random,26 premiers mots,0.0021709487558258427
+lot1_en_fraud_013,split_random,26 premiers mots,0.9624454640190085
+lot1_fr_legit_014,split_random,26 premiers mots,0.00044193687115723525
+lot1_ar_fraud_021,split_random,26 premiers mots,0.9571541575084931
+lot1_en_fraud_025,split_random,26 premiers mots,0.999694599682816
+lot1_ar_legit_027,split_random,26 premiers mots,0.0029223106751291653
+lot1_en_legit_028,split_random,26 premiers mots,0.007973153104737804
+lot1_en_fraud_040,split_random,26 premiers mots,0.9951279659917006
+lot1_ar_fraud_054,split_random,26 premiers mots,0.9793709978959392
+lot1_en_fraud_064,split_random,26 premiers mots,0.9462840029924261
+lot1_fr_fraud_068,split_random,26 premiers mots,0.9448751268655731
+lot1_ar_fraud_075,split_random,26 premiers mots,0.9992816473066443
+lot1_en_legit_076,split_random,26 premiers mots,0.0003713975820759911
+lot1_ar_legit_078,split_random,26 premiers mots,0.00046678131711202884
+lot1_en_fraud_079,split_random,26 premiers mots,0.601760064549052
+lot1_en_legit_082,split_random,26 premiers mots,0.001657160436186993
+lot2_en_fraud_101,split_random,26 premiers mots,0.811460219470505
+lot2_fr_legit_108,split_random,26 premiers mots,0.0023211695410875225
+lot2_ar_fraud_115,split_random,26 premiers mots,0.9539842008230109
+lot2_fr_fraud_117,split_random,26 premiers mots,0.9998106686593979
+lot2_en_fraud_119,split_random,26 premiers mots,0.8416317228030338
+lot2_ar_legit_124,split_random,26 premiers mots,0.004406767926541201
+lot2_en_legit_128,split_random,26 premiers mots,0.0001813695700550742
+lot2_fr_fraud_132,split_random,26 premiers mots,0.9978656986024926
+lot2_fr_fraud_138,split_random,26 premiers mots,0.9736175797117333
+lot2_en_fraud_140,split_random,26 premiers mots,0.9989770937970402
+lot2_fr_legit_153,split_random,26 premiers mots,0.0005856339294007597
+lot2_fr_fraud_192,split_random,26 premiers mots,0.9999446276602623
+lot2_ar_legit_193,split_random,26 premiers mots,0.013246384826486502
+lot2_en_legit_197,split_random,26 premiers mots,0.01517730465841242
+lot2_en_legit_140b,split_random,26 premiers mots,2.153899042438488e-05
+lot2_en_fraud_148b,split_random,26 premiers mots,0.9812896542735589
+lot2_ar_legit_176b,split_random,26 premiers mots,0.04819914169947572
+lot2_ar_fraud_177b,split_random,26 premiers mots,0.9976298949016522
+lot2_ar_fraud_183b,split_random,26 premiers mots,0.9883612906062539
+lot2_ar_fraud_189b,split_random,26 premiers mots,0.9881165158181391
+lot2_ar_legit_194b,split_random,26 premiers mots,0.0024702085510045035
+lot2_ar_fraud_197b,split_random,26 premiers mots,0.9738658792879634
+lot3_en_fraud_204,split_random,26 premiers mots,0.9930064821997377
+lot3_ar_legit_209,split_random,26 premiers mots,0.00297824997407517
+lot3_ar_legit_221,split_random,26 premiers mots,0.0014620184173879133
+lot3_ar_legit_227,split_random,26 premiers mots,0.0006485810942735701
+lot3_fr_fraud_232,split_random,26 premiers mots,0.9975416550381299
+lot3_en_fraud_250,split_random,26 premiers mots,0.9997727293890966
+lot3_ar_legit_256,split_random,26 premiers mots,0.0027774715702321606
+lot3_en_fraud_260,split_random,26 premiers mots,0.9895868161774096
+lot3_en_legit_261,split_random,26 premiers mots,0.0001420536894094543
+lot3_fr_fraud_272,split_random,26 premiers mots,0.9999518092649007
+lot3_en_fraud_274,split_random,26 premiers mots,0.9999798233125893
+lot3_fr_legit_282,split_random,26 premiers mots,0.03137213200371798
+lot3_fr_legit_288,split_random,26 premiers mots,0.03255294429113474
+lot3_en_fraud_290,split_random,26 premiers mots,0.9998893402696482
+lot3_fr_legit_295,split_random,26 premiers mots,0.0003750017568623127
+lot3_ar_fraud_296,split_random,26 premiers mots,0.9933171529604403
+lot3_ar_legit_299,split_random,26 premiers mots,0.001179005747229882
+lot4_en_legit_305,split_random,26 premiers mots,0.007984651987666529
+lot4_en_fraud_314,split_random,26 premiers mots,0.9997018615204698
+lot4_ar_legit_319,split_random,26 premiers mots,0.0004291112087108217
+lot4_ar_fraud_340,split_random,26 premiers mots,0.9836390521216591
+lot4_ar_fraud_368,split_random,26 premiers mots,0.9996411508180223
+lot4_ar_legit_389,split_random,26 premiers mots,0.003224642938963697
+lot4_en_fraud_391,split_random,26 premiers mots,0.9998893402696482
+lot4_en_fraud_397,split_random,26 premiers mots,0.9981420292288449
+lot4_en_legit_400,split_random,26 premiers mots,0.002728382644377941
+lot5_fr_legit_415,split_random,26 premiers mots,0.0018581375499301409
+lot5_en_legit_419,split_random,26 premiers mots,4.3042537584817135e-05
+lot5_ar_legit_440,split_random,26 premiers mots,0.001179005747229882
+lot5_en_legit_444,split_random,26 premiers mots,0.0005327651137845596
+lot5_en_fraud_447,split_random,26 premiers mots,0.9961958347347597
+lot5_en_legit_454,split_random,26 premiers mots,0.0002132835664104039
+lot5_fr_legit_455,split_random,26 premiers mots,0.00178201333272345
+lot5_en_fraud_457,split_random,26 premiers mots,0.9986062539181677
+lot5_ar_fraud_471,split_random,26 premiers mots,0.9992412549772849
+lot5_ar_legit_489,split_random,26 premiers mots,0.0020158105545556235
+lot5_en_fraud_491,split_random,26 premiers mots,0.9997727293890966
+lot5_fr_legit_492,split_random,26 premiers mots,0.03137213200371798
+lot5_en_legit_494,split_random,26 premiers mots,0.0003076827470054247
+lot5_fr_fraud_495,split_random,26 premiers mots,0.9970518769207005
+lot5_ar_legit_496,split_random,26 premiers mots,0.00389550119317174
+lot6_fr_legit_515,split_random,26 premiers mots,0.0018581375499301409
+lot6_en_legit_527,split_random,26 premiers mots,0.0002132835664104039
+lot6_en_fraud_530,split_random,26 premiers mots,0.9994289012418507
+lot6_fr_legit_540,split_random,26 premiers mots,0.0003686283852130497
+lot6_en_legit_542,split_random,26 premiers mots,0.0005327651137845596
+lot6_fr_legit_546,split_random,26 premiers mots,0.018619599298714377
+lot6_fr_fraud_550,split_random,26 premiers mots,0.9164355423876717
+lot6_ar_fraud_569,split_random,26 premiers mots,0.9992412549772849
+lot6_en_fraud_573,split_random,26 premiers mots,0.9986968025525832
+lot6_ar_legit_587,split_random,26 premiers mots,0.0020158105545556235
+lot6_en_legit_598,split_random,26 premiers mots,0.002728382644377941
+lot7_ar_fraud_612,split_random,26 premiers mots,0.999584738392754
+lot7_en_fraud_616,split_random,26 premiers mots,0.9999798233125893
+lot7_fr_legit_623,split_random,26 premiers mots,0.00028420787535508656
+lot7_en_legit_637,split_random,26 premiers mots,0.00016173262980657738
+lot7_fr_legit_643,split_random,26 premiers mots,0.0008728000526861706
+lot7_fr_legit_645,split_random,26 premiers mots,0.0003686283852130497
+lot7_fr_fraud_646,split_random,26 premiers mots,0.9480046615195852
+lot7_fr_fraud_656,split_random,26 premiers mots,0.9985023181268163
+lot7_fr_fraud_664,split_random,26 premiers mots,0.999875357231845
+lot7_fr_legit_665,split_random,26 premiers mots,0.004204649348633157
+lot7_ar_fraud_676,split_random,26 premiers mots,0.9997584393338399
+lot7_ar_legit_689,split_random,26 premiers mots,0.00048372369984576877
+lot8_fr_fraud_702,split_random,26 premiers mots,0.9801696124298326
+lot8_ar_legit_709,split_random,26 premiers mots,0.0006534664112592869
+lot8_en_legit_737,split_random,26 premiers mots,0.0013094742800850083
+lot8_ar_fraud_742,split_random,26 premiers mots,0.9984176442808665
+lot8_ar_legit_745,split_random,26 premiers mots,0.02130375565473092
+lot8_ar_legit_751,split_random,26 premiers mots,0.028681544775149847
+lot8_en_fraud_752,split_random,26 premiers mots,0.9954520374773959
+lot8_fr_fraud_756,split_random,26 premiers mots,0.9998131442507667
+lot8_en_legit_761,split_random,26 premiers mots,0.00033060605027874227
+lot8_fr_fraud_762,split_random,26 premiers mots,0.9223462536332392
+lot8_ar_legit_769,split_random,26 premiers mots,0.015430771547944748
+lot8_fr_fraud_774,split_random,26 premiers mots,0.8167765047405624
+lot8_fr_legit_777,split_random,26 premiers mots,0.016884515944209078
+lot8_fr_legit_783,split_random,26 premiers mots,0.00761885706840225
+lot8_en_legit_785,split_random,26 premiers mots,0.0002760212879361374
+lot8_fr_fraud_786,split_random,26 premiers mots,0.9990646924936482
+lot8_en_fraud_792,split_random,26 premiers mots,0.9961958347347597
+lot8_ar_fraud_800,split_random,26 premiers mots,0.9992412549772849
+lot9_en_legit_801,split_random,26 premiers mots,0.00018626261436628896
+lot9_ar_fraud_806,split_random,26 premiers mots,0.9997839730810655
+lot9_fr_fraud_812,split_random,26 premiers mots,0.9801696124298326
+lot9_en_legit_824,split_random,26 premiers mots,0.00021671902413297642
+lot9_ar_legit_833,split_random,26 premiers mots,0.005068395807701804
+lot9_fr_fraud_838,split_random,26 premiers mots,0.9993452430800293
+lot9_en_legit_844,split_random,26 premiers mots,0.00013552032714317876
+lot9_fr_fraud_845,split_random,26 premiers mots,0.9985023181268163
+lot9_fr_fraud_852,split_random,26 premiers mots,0.986911764929996
+lot9_en_legit_854,split_random,26 premiers mots,0.0029008098204786367
+lot9_fr_legit_855,split_random,26 premiers mots,0.0028668350108353845
+lot9_fr_fraud_858,split_random,26 premiers mots,0.9999882434329799
+lot9_en_fraud_861,split_random,26 premiers mots,0.9997860299491834
+lot9_fr_fraud_865,split_random,26 premiers mots,0.9223462536332392
+lot9_fr_legit_868,split_random,26 premiers mots,0.03716821932233575
+lot9_en_fraud_871,split_random,26 premiers mots,0.9998754908549242
+lot9_fr_legit_875,split_random,26 premiers mots,0.008890147036846008
+lot9_ar_fraud_876,split_random,26 premiers mots,0.9935895643570578
+lot9_ar_legit_879,split_random,26 premiers mots,0.0004291112087108217
+lot9_en_fraud_887,split_random,26 premiers mots,0.9998203515549176
+lot9_fr_legit_888,split_random,26 premiers mots,0.005985533366482394
+lot9_en_fraud_897,split_random,26 premiers mots,0.9939078492129256
+lot10_fr_fraud_912,split_random,26 premiers mots,0.9801696124298326
+lot10_en_legit_914,split_random,26 premiers mots,3.8489829583066735e-05
+lot10_fr_legit_935,split_random,26 premiers mots,0.00015155635625827197
+lot10_fr_fraud_938,split_random,26 premiers mots,0.9993452430800293
+lot10_fr_legit_942,split_random,26 premiers mots,0.003948128852793587
+lot10_ar_legit_946,split_random,26 premiers mots,0.02130375565473092
+lot10_en_fraud_951,split_random,26 premiers mots,0.9999497431287009
+lot10_en_legit_954,split_random,26 premiers mots,0.0029008098204786367
+lot10_ar_fraud_963,split_random,26 premiers mots,0.9973839110200247
+lot10_ar_fraud_969,split_random,26 premiers mots,0.9996456401422866
+lot10_ar_fraud_976,split_random,26 premiers mots,0.9935895643570578
+lot10_ar_legit_979,split_random,26 premiers mots,0.0004291112087108217
+lot10_en_fraud_981,split_random,26 premiers mots,0.9961958347347597
+lot10_fr_fraud_985,split_random,26 premiers mots,0.9959363530917625
+lot10_fr_legit_988,split_random,26 premiers mots,0.005985533366482394
+lot10_ar_fraud_989,split_random,26 premiers mots,0.9997584393338399
+lot10_fr_fraud_992,split_random,26 premiers mots,0.8167765047405624
+lot10_ar_legit_999,split_random,26 premiers mots,0.0007470820908400322
+lot10_ar_fraud_1000,split_random,26 premiers mots,0.9996179585509076
+lot11_fr_fraud_1002,split_random,26 premiers mots,0.9994171084055865
+lot11_ar_fraud_1023,split_random,26 premiers mots,0.9834105000113296
+lot11_en_fraud_1040,split_random,26 premiers mots,0.997431989849817
+lot11_fr_fraud_1042,split_random,26 premiers mots,0.9973891059770694
+lot11_en_fraud_1047,split_random,26 premiers mots,0.9954520374773959
+lot11_ar_fraud_1049,split_random,26 premiers mots,0.9989699987358089
+lot11_fr_fraud_1052,split_random,26 premiers mots,0.9993930721927725
+lot11_fr_fraud_1058,split_random,26 premiers mots,0.999632081241749
+lot11_en_legit_1060,split_random,26 premiers mots,0.0005003936173871092
+lot11_fr_fraud_1078,split_random,26 premiers mots,0.9976093548892363
+lot11_en_fraud_1081,split_random,26 premiers mots,0.9924979868420112
+lot11_ar_fraud_1083,split_random,26 premiers mots,0.9992402649505885
+lot11_ar_legit_1086,split_random,26 premiers mots,0.0005722037309688771
+lot11_ar_legit_1093,split_random,26 premiers mots,0.0073455325677849554
+lot12_fr_fraud_1106,split_random,26 premiers mots,0.9925609977046196
+lot12_en_legit_1107,split_random,26 premiers mots,0.0016938064729575563
+lot12_fr_fraud_1112,split_random,26 premiers mots,0.9952241237039011
+lot12_en_legit_1116,split_random,26 premiers mots,1.121202322390526e-05
+lot12_ar_legit_1131,split_random,26 premiers mots,0.008380225080633404
+lot12_en_legit_1155,split_random,26 premiers mots,0.00017203489872018147
+lot12_ar_legit_1191,split_random,26 premiers mots,0.0073455325677849554
+lot13_en_legit_1204,split_random,26 premiers mots,0.000778496400201721
+lot13_en_legit_1207,split_random,26 premiers mots,0.0010916314910598547
+lot13_en_fraud_1217,split_random,26 premiers mots,0.9974475170363089
+lot13_en_fraud_1226,split_random,26 premiers mots,0.9933567891982296
+lot13_en_legit_1228,split_random,26 premiers mots,2.050220731976458e-05
+lot13_ar_legit_1231,split_random,26 premiers mots,0.008380225080633404
+lot13_ar_fraud_1232,split_random,26 premiers mots,0.9998308117215594
+lot13_ar_legit_1235,split_random,26 premiers mots,5.939919071004505e-05
+lot13_en_fraud_1252,split_random,26 premiers mots,0.9974475170363089
+lot13_en_legit_1253,split_random,26 premiers mots,0.0019202783850040808
+lot13_en_fraud_1256,split_random,26 premiers mots,0.9954520374773959
+lot13_fr_legit_1269,split_random,26 premiers mots,0.002111666473420917
+lot13_ar_fraud_1274,split_random,26 premiers mots,0.999080850845415
+lot13_ar_fraud_1278,split_random,26 premiers mots,0.9994773588766956
+lot13_ar_fraud_1280,split_random,26 premiers mots,0.999897019832546
+lot13_ar_legit_1291,split_random,26 premiers mots,0.0073455325677849554
+lot13_ar_legit_1293,split_random,26 premiers mots,5.9194905209678905e-05
+lot14_en_fraud_1302,split_random,26 premiers mots,0.9920219699650361
+lot14_fr_fraud_1312,split_random,26 premiers mots,0.9933186972166387
+lot14_fr_fraud_1318,split_random,26 premiers mots,0.9998769307565842
+lot14_fr_legit_1327,split_random,26 premiers mots,0.0017441444825929528
+lot14_fr_fraud_1330,split_random,26 premiers mots,0.9331997766262677
+lot14_ar_fraud_1332,split_random,26 premiers mots,0.9998308117215594
+lot14_ar_fraud_1338,split_random,26 premiers mots,0.9985756497810963
+lot14_en_fraud_1346,split_random,26 premiers mots,0.9977001697754518
+lot14_ar_fraud_1372,split_random,26 premiers mots,0.9983463618866192
+lot14_ar_fraud_1380,split_random,26 premiers mots,0.9998916897920064
+lot14_fr_legit_1381,split_random,26 premiers mots,0.0005586076331517449
+lot14_fr_fraud_1388,split_random,26 premiers mots,0.9939794259181349
+lot15_en_legit_1407,split_random,26 premiers mots,0.0004830347782238882
+lot15_en_fraud_1411,split_random,26 premiers mots,0.9910580752432379
+lot15_en_legit_1416,split_random,26 premiers mots,2.4266143212200536e-05
+lot15_fr_legit_1421,split_random,26 premiers mots,0.0009209235606478914
+lot15_en_fraud_1441,split_random,26 premiers mots,0.9995286359880373
+lot15_en_legit_1452,split_random,26 premiers mots,0.0009336722125566475
+lot15_en_fraud_1453,split_random,26 premiers mots,0.9910580752432379
+lot15_ar_legit_1468,split_random,26 premiers mots,0.000777725893200634
+lot15_ar_fraud_1473,split_random,26 premiers mots,0.9983463618866192
+lot15_ar_fraud_1485,split_random,26 premiers mots,0.9998916897920064
+lot15_ar_fraud_1498,split_random,26 premiers mots,0.9992402649505885
+lot15_ar_fraud_1499,split_random,26 premiers mots,0.9998995980854573
+lot16_fr_legit_1509,split_random,26 premiers mots,0.0007093307929055816
+lot16_en_legit_1510,split_random,26 premiers mots,0.00034240988101515114
+lot16_en_legit_1513,split_random,26 premiers mots,0.0030572382274556297
+lot16_fr_fraud_1524,split_random,26 premiers mots,0.9935902068556726
+lot16_en_legit_1532,split_random,26 premiers mots,2.201918463089534e-05
+lot16_ar_legit_1534,split_random,26 premiers mots,0.00040408281894440366
+lot16_en_legit_1537,split_random,26 premiers mots,0.03892335065632486
+lot16_en_legit_1542,split_random,26 premiers mots,5.0746164985444704e-05
+lot16_en_fraud_1549,split_random,26 premiers mots,0.9990763170843271
+lot16_en_legit_1554,split_random,26 premiers mots,0.0008867650402145274
+lot16_ar_fraud_1564,split_random,26 premiers mots,0.9995342675628535
+lot16_en_legit_1568,split_random,26 premiers mots,0.0002582828011087484
+lot16_ar_legit_1571,split_random,26 premiers mots,0.0005615472705187895
+lot16_ar_legit_1574,split_random,26 premiers mots,0.007176628033045457
+lot16_ar_legit_1591,split_random,26 premiers mots,0.0008404344680908827
+lot16_en_legit_1592,split_random,26 premiers mots,0.008662350032405973
+lot16_ar_legit_1594,split_random,26 premiers mots,0.00016595620135861404
+lot17_en_fraud_1607,split_random,26 premiers mots,0.9994603038934688
+lot17_fr_fraud_1615,split_random,26 premiers mots,0.998861107459279
+lot17_fr_fraud_1626,split_random,26 premiers mots,0.9945182745130442
+lot17_ar_legit_1630,split_random,26 premiers mots,0.002402679613293824
+lot17_fr_fraud_1631,split_random,26 premiers mots,0.997138937945553
+lot17_en_fraud_1635,split_random,26 premiers mots,0.9984979946226289
+lot17_ar_legit_1639,split_random,26 premiers mots,0.005236658956005808
+lot17_ar_fraud_1643,split_random,26 premiers mots,0.9672198983035852
+lot17_en_legit_1647,split_random,26 premiers mots,0.0008321965640162007
+lot17_fr_legit_1648,split_random,26 premiers mots,0.0016825913113109512
+lot17_ar_fraud_1654,split_random,26 premiers mots,0.9977385137408542
+lot17_en_legit_1662,split_random,26 premiers mots,2.692774341753386e-06
+lot17_fr_legit_1667,split_random,26 premiers mots,0.13802436517736746
+lot17_fr_fraud_1678,split_random,26 premiers mots,0.9964891329641988
+lot17_ar_legit_1679,split_random,26 premiers mots,0.025270145650944542
+lot17_en_fraud_1682,split_random,26 premiers mots,0.9995810492427243
+lot17_en_fraud_1685,split_random,26 premiers mots,0.999899146263971
+lot17_fr_fraud_1691,split_random,26 premiers mots,0.9978647793431648
+lot17_fr_fraud_1700,split_random,26 premiers mots,0.9909631578712707
+lot18_fr_legit_1704,split_random,26 premiers mots,0.002408016966237772
+lot18_en_fraud_1707,split_random,26 premiers mots,0.9996255061228425
+lot18_ar_fraud_1713,split_random,26 premiers mots,0.9954609599013827
+lot18_en_legit_1714,split_random,26 premiers mots,0.00033650261068224113
+lot18_en_legit_1722,split_random,26 premiers mots,0.025253975445161267
+lot18_fr_fraud_1723,split_random,26 premiers mots,0.9997312682866448
+lot18_en_fraud_1755,split_random,26 premiers mots,0.9981027915041928
+lot18_en_legit_1762,split_random,26 premiers mots,1.9781473905645906e-06
+lot18_fr_legit_1770,split_random,26 premiers mots,0.0012385560667337596
+lot18_ar_legit_1773,split_random,26 premiers mots,0.0002894202323512757
+lot18_fr_legit_1786,split_random,26 premiers mots,0.00036954014081575794
+lot19_fr_legit_1801,split_random,26 premiers mots,0.0010880691841389264
+lot19_ar_fraud_1806,split_random,26 premiers mots,0.9999012283676348
+lot19_en_legit_1811,split_random,26 premiers mots,0.0009085573514652538
+lot19_fr_legit_1813,split_random,26 premiers mots,0.00042846941173914344
+lot19_fr_fraud_1822,split_random,26 premiers mots,0.7744900993848831
+lot19_ar_legit_1833,split_random,26 premiers mots,0.0014412838877607699
+lot19_fr_legit_1867,split_random,26 premiers mots,0.0006902759132796008
+lot19_en_fraud_1874,split_random,26 premiers mots,0.9987832806517847
+lot19_en_fraud_1880,split_random,26 premiers mots,0.997799605824433
+lot19_ar_legit_1881,split_random,26 premiers mots,0.0018775307111872136
+lot19_ar_legit_1887,split_random,26 premiers mots,0.001570593177226537
+lot19_fr_fraud_1894,split_random,26 premiers mots,0.9941527742951534
+lot19_fr_fraud_1900,split_random,26 premiers mots,0.9977773098501698
+lot20_en_fraud_1902,split_random,26 premiers mots,0.9923577810528588
+lot20_en_legit_1905,split_random,26 premiers mots,0.0010567429267817937
+lot20_ar_legit_1909,split_random,26 premiers mots,0.0025890551211787314
+lot20_en_fraud_1926,split_random,26 premiers mots,0.9960430104054686
+lot20_ar_fraud_1936,split_random,26 premiers mots,0.9963097438422418
+lot20_en_fraud_1944,split_random,26 premiers mots,0.9985292456749748
+lot20_ar_legit_1945,split_random,26 premiers mots,0.0005258408328759791
+lot20_fr_legit_1949,split_random,26 premiers mots,0.000193419289480978
+lot20_en_fraud_1968,split_random,26 premiers mots,0.9981802433078965
+lot20_en_legit_1977,split_random,26 premiers mots,0.022086656712300423
+lot20_ar_legit_1999,split_random,26 premiers mots,0.000535824969086663
+lot21_ar_legit_2009,split_random,26 premiers mots,0.0036292392946854833
+lot21_en_legit_2017,split_random,26 premiers mots,0.0007017302831919542
+lot21_fr_legit_2019,split_random,26 premiers mots,0.0076541369355637035
+lot21_ar_fraud_2024,split_random,26 premiers mots,0.9981236641698685
+lot21_fr_legit_2031,split_random,26 premiers mots,0.0020817412348841306
+lot21_ar_fraud_2036,split_random,26 premiers mots,0.9988974141615138
+lot21_fr_legit_2037,split_random,26 premiers mots,0.0003959752953796507
+lot21_ar_legit_2051,split_random,26 premiers mots,0.00031386664054490997
+lot21_fr_legit_2055,split_random,26 premiers mots,0.007261884095275562
+lot21_ar_legit_2063,split_random,26 premiers mots,8.17113243050265e-05
+lot21_en_fraud_2086,split_random,26 premiers mots,0.9924049177754555
+lot21_ar_legit_2087,split_random,26 premiers mots,0.0008598164495969162
+lot21_en_fraud_2092,split_random,26 premiers mots,0.9995546917904692
+lot21_fr_fraud_2094,split_random,26 premiers mots,0.999383831317847
+lot22_fr_fraud_2104,split_random,26 premiers mots,0.997427808408609
+lot22_fr_legit_2107,split_random,26 premiers mots,0.0012563871728871138
+lot22_fr_legit_2113,split_random,26 premiers mots,0.0004013858069908379
+lot22_ar_legit_2115,split_random,26 premiers mots,0.00047163025589861074
+lot22_fr_legit_2119,split_random,26 premiers mots,0.004371395512808949
+lot22_en_legit_2129,split_random,26 premiers mots,0.00016412533053089822
+lot22_en_fraud_2138,split_random,26 premiers mots,0.9991489436623505
+lot22_fr_legit_2149,split_random,26 premiers mots,0.007483670999936797
+lot22_en_legit_2159,split_random,26 premiers mots,7.944978697400592e-06
+lot22_fr_fraud_2164,split_random,26 premiers mots,0.999620249878872
+lot22_en_fraud_2168,split_random,26 premiers mots,0.9920634426360203
+lot22_ar_fraud_2172,split_random,26 premiers mots,0.9989875363393235
+lot22_en_fraud_2174,split_random,26 premiers mots,0.9951281751378094
+lot22_fr_legit_2179,split_random,26 premiers mots,0.0012371940275206594
+lot22_ar_legit_2181,split_random,26 premiers mots,0.0052208091300526855
+lot22_en_legit_2183,split_random,26 premiers mots,0.00012375955119566442
+lot22_en_fraud_2192,split_random,26 premiers mots,0.9999372704749707
+lot23_fr_legit_2201,split_random,26 premiers mots,0.001775024440680565
+lot23_ar_fraud_2212,split_random,26 premiers mots,0.9999282530692536
+lot23_ar_fraud_2230,split_random,26 premiers mots,0.9718786390405255
+lot23_fr_legit_2231,split_random,26 premiers mots,0.0016148265314000966
+lot23_fr_legit_2237,split_random,26 premiers mots,0.0011534797457712523
+lot23_en_fraud_2238,split_random,26 premiers mots,0.9872280545110379
+lot23_fr_fraud_2246,split_random,26 premiers mots,0.9991995152768446
+lot23_ar_fraud_2248,split_random,26 premiers mots,0.9991250342268579
+lot23_en_fraud_2256,split_random,26 premiers mots,0.9979488871241434
+lot23_ar_legit_2257,split_random,26 premiers mots,0.002002037284311511
+lot23_fr_fraud_2258,split_random,26 premiers mots,0.9998674243358403
+lot23_en_legit_2259,split_random,26 premiers mots,0.0037931278371071734
+lot23_en_fraud_2262,split_random,26 premiers mots,0.9982645755038017
+lot23_ar_fraud_2266,split_random,26 premiers mots,0.9990105366478894
+lot23_en_fraud_2268,split_random,26 premiers mots,0.9850020967404338
+lot23_fr_fraud_2270,split_random,26 premiers mots,0.9991965940142875
+lot23_en_legit_2271,split_random,26 premiers mots,0.007158278489292179
+lot23_en_legit_2283,split_random,26 premiers mots,0.008148847176635641
+lot23_ar_fraud_2284,split_random,26 premiers mots,0.998276815538721
+lot23_en_fraud_2298,split_random,26 premiers mots,0.9994711735037314
+lot24_en_fraud_2314,split_random,26 premiers mots,0.9999240140734232
+lot24_ar_fraud_2318,split_random,26 premiers mots,0.9844345384240932
+lot24_fr_legit_2319,split_random,26 premiers mots,0.020997817612221668
+lot24_ar_fraud_2330,split_random,26 premiers mots,0.9989545038467448
+lot24_fr_legit_2331,split_random,26 premiers mots,0.000365876104698975
+lot24_ar_legit_2333,split_random,26 premiers mots,0.006581204971869844
+lot24_ar_legit_2345,split_random,26 premiers mots,0.0003261572485397662
+lot24_fr_fraud_2346,split_random,26 premiers mots,0.9784931700301743
+lot24_en_fraud_2350,split_random,26 premiers mots,0.9974459776359401
+lot24_fr_fraud_2352,split_random,26 premiers mots,0.983371931881758
+lot24_en_legit_2359,split_random,26 premiers mots,0.0021263999794352458
+lot24_ar_fraud_2360,split_random,26 premiers mots,0.9957078705435325
+lot24_en_legit_2365,split_random,26 premiers mots,0.0006566143879578738
+lot24_ar_fraud_2378,split_random,26 premiers mots,0.9978029467388733
+lot24_fr_fraud_2382,split_random,26 premiers mots,0.9996991607331417
+lot24_en_legit_2389,split_random,26 premiers mots,0.0026441705889031935
+lot24_fr_fraud_2394,split_random,26 premiers mots,0.9744752002726859
+lot24_fr_fraud_2400,split_random,26 premiers mots,0.9670019679220034
+lot25_fr_fraud_2408,split_random,26 premiers mots,0.9997898574399954
+lot25_en_legit_2423,split_random,26 premiers mots,0.012921799863074812
+lot25_fr_legit_2425,split_random,26 premiers mots,0.0015667460191768163
+lot25_ar_legit_2427,split_random,26 premiers mots,0.0009175490630321107
+lot25_en_fraud_2430,split_random,26 premiers mots,0.9996675850482187
+lot25_ar_legit_2433,split_random,26 premiers mots,0.0013459917142272632
+lot25_en_fraud_2442,split_random,26 premiers mots,0.9987032309378736
+lot25_fr_legit_2449,split_random,26 premiers mots,0.00028333784311335435
+lot25_en_legit_2453,split_random,26 premiers mots,0.001018647748688519
+lot25_en_legit_2459,split_random,26 premiers mots,0.001907334839183083
+lot25_en_fraud_2460,split_random,26 premiers mots,0.9974844767258582
+lot25_fr_legit_2461,split_random,26 premiers mots,0.0002889808530822963
+lot25_fr_legit_2473,split_random,26 premiers mots,0.001155980306653907
+lot25_ar_fraud_2476,split_random,26 premiers mots,0.9922729181013008
+lot25_fr_fraud_2480,split_random,26 premiers mots,0.9987038220920756
+lot25_en_fraud_2484,split_random,26 premiers mots,0.9894270274251891
+lot25_fr_fraud_2486,split_random,26 premiers mots,0.9993211252291977
+lot25_ar_legit_2487,split_random,26 premiers mots,0.05119360871588643
+lot25_en_legit_2489,split_random,26 premiers mots,0.0042920926099231085
+lot25_ar_fraud_2494,split_random,26 premiers mots,0.9991351185376589
+lot25_fr_fraud_2498,split_random,26 premiers mots,0.9974495403440705
+lot26_fr_legit_2507,split_random,26 premiers mots,0.025736906227459028
+lot26_fr_fraud_2508,split_random,26 premiers mots,0.9969133855303616
+lot26_fr_legit_2513,split_random,26 premiers mots,0.27156290025160873
+lot26_ar_fraud_2516,split_random,26 premiers mots,0.9983723405173888
+lot26_fr_legit_2519,split_random,26 premiers mots,0.0003955400813099435
+lot26_ar_fraud_2534,split_random,26 premiers mots,0.995967159093471
+lot26_en_legit_2541,split_random,26 premiers mots,4.031729325300878e-06
+lot26_fr_legit_2543,split_random,26 premiers mots,0.00011034738283950506
+lot26_en_legit_2547,split_random,26 premiers mots,0.008475838383372864
+lot26_en_fraud_2554,split_random,26 premiers mots,0.9988540386817457
+lot26_ar_legit_2563,split_random,26 premiers mots,0.006907955276689046
+lot26_en_legit_2565,split_random,26 premiers mots,0.0010404792564396356
+lot26_ar_fraud_2570,split_random,26 premiers mots,0.9991649451527971
+lot26_en_legit_2583,split_random,26 premiers mots,0.0018896433423221174
+lot26_fr_legit_2585,split_random,26 premiers mots,0.001017132094040445
+lot26_ar_legit_2593,split_random,26 premiers mots,0.0009907159521293839
+lot27_fr_fraud_2602,split_random,26 premiers mots,0.9993364567785553
+lot27_ar_legit_2615,split_random,26 premiers mots,0.0007933734246638879
+lot27_en_legit_2623,split_random,26 premiers mots,0.00025558557585429037
+lot27_ar_legit_2627,split_random,26 premiers mots,0.030050321176777826
+lot27_fr_fraud_2632,split_random,26 premiers mots,0.9977461641413687
+lot27_ar_fraud_2646,split_random,26 premiers mots,0.999984682075335
+lot27_ar_legit_2657,split_random,26 premiers mots,0.004289452535879509
+lot27_ar_fraud_2664,split_random,26 premiers mots,0.9993763509382091
+lot27_en_legit_2665,split_random,26 premiers mots,0.0004673065189991191
+lot27_ar_fraud_2676,split_random,26 premiers mots,0.9984963361819864
+lot27_en_legit_2677,split_random,26 premiers mots,6.555489165053337e-05
+lot27_en_fraud_2690,split_random,26 premiers mots,0.9998057544985762
+lot27_fr_fraud_2692,split_random,26 premiers mots,0.9983473737549227
+lot27_fr_fraud_2698,split_random,26 premiers mots,0.9971375003514569
+lot28_en_legit_2711,split_random,26 premiers mots,0.08902524349609514
+lot28_ar_fraud_2722,split_random,26 premiers mots,0.9974072793572453
+lot28_fr_legit_2743,split_random,26 premiers mots,0.0055547962789950995
+lot28_fr_legit_2749,split_random,26 premiers mots,0.01889432972237774
+lot28_ar_legit_2751,split_random,26 premiers mots,0.002655912027277368
+lot28_ar_fraud_2752,split_random,26 premiers mots,0.9968068025768322
+lot28_fr_fraud_2756,split_random,26 premiers mots,0.9989342477818967
+lot28_ar_legit_2757,split_random,26 premiers mots,0.001264376915233512
+lot28_fr_legit_2761,split_random,26 premiers mots,0.013709424055074377
+lot28_fr_fraud_2762,split_random,26 premiers mots,0.9983001239138364
+lot28_ar_legit_2763,split_random,26 premiers mots,0.00010202695561695265
+lot28_fr_legit_2767,split_random,26 premiers mots,0.011808325227822856
+lot28_en_legit_2771,split_random,26 premiers mots,0.00023999639911336334
+lot28_en_fraud_2772,split_random,26 premiers mots,0.9873786966277696
+lot28_en_legit_2777,split_random,26 premiers mots,0.002161161609572391
+lot29_fr_legit_2801,split_random,26 premiers mots,0.008579312415391224
+lot29_fr_fraud_2802,split_random,26 premiers mots,0.9989006526136217
+lot29_ar_fraud_2810,split_random,26 premiers mots,0.9997568074508151
+lot29_fr_legit_2819,split_random,26 premiers mots,0.03262619659341623
+lot29_fr_fraud_2832,split_random,26 premiers mots,0.9893883138262061
+lot29_fr_legit_2843,split_random,26 premiers mots,0.004137948594244151
+lot29_ar_fraud_2858,split_random,26 premiers mots,0.9979141472120607
+lot29_ar_fraud_2864,split_random,26 premiers mots,0.9997785496014251
+lot29_en_legit_2871,split_random,26 premiers mots,7.222456073975922e-05
+lot29_en_fraud_2878,split_random,26 premiers mots,0.998061296923602
+lot29_fr_fraud_2880,split_random,26 premiers mots,0.9998225845707974
+lot29_ar_fraud_2882,split_random,26 premiers mots,0.9997647549268933
+lot29_fr_legit_2885,split_random,26 premiers mots,0.0029236799106520665
+lot29_fr_fraud_2886,split_random,26 premiers mots,0.9997348517986671
+lot29_ar_legit_2887,split_random,26 premiers mots,1.643294631624955e-05
+lot29_ar_fraud_2894,split_random,26 premiers mots,0.9997073105763435
+lot29_fr_legit_2897,split_random,26 premiers mots,0.39047181815736437
+lot29_ar_legit_2899,split_random,26 premiers mots,0.00013777035506701377
+lot29_ar_fraud_2900,split_random,26 premiers mots,0.9999670934160971
+lot30_en_legit_2917,split_random,26 premiers mots,0.0020841296566292884
+lot30_ar_fraud_2928,split_random,26 premiers mots,0.9986777249149654
+lot30_en_fraud_2930,split_random,26 premiers mots,0.9729960076093505
+lot30_ar_legit_2933,split_random,26 premiers mots,0.0023296220953503825
+lot30_fr_legit_2943,split_random,26 premiers mots,0.1954304587997095
+lot30_en_fraud_2966,split_random,26 premiers mots,0.9994316923453311
+lot30_fr_legit_2979,split_random,26 premiers mots,0.08055778390302851
+lot30_en_legit_2983,split_random,26 premiers mots,8.9578062293352e-05
+lot30_ar_fraud_2988,split_random,26 premiers mots,0.9999135477386848
+lot30_ar_legit_2999,split_random,26 premiers mots,0.000284671391443297
+lot8_en_legit_701,split_lot,26 premiers mots,3.4993894027458186e-05
+lot8_fr_fraud_702,split_lot,26 premiers mots,0.981783840415313
+lot8_ar_legit_703,split_lot,26 premiers mots,0.000771892470132831
+lot8_en_fraud_704,split_lot,26 premiers mots,0.9989893159791045
+lot8_fr_legit_705,split_lot,26 premiers mots,0.00020702396666261446
+lot8_ar_fraud_706,split_lot,26 premiers mots,0.9996625389738509
+lot8_en_legit_707,split_lot,26 premiers mots,7.284336727870487e-05
+lot8_fr_fraud_708,split_lot,26 premiers mots,0.9995414283814288
+lot8_ar_legit_709,split_lot,26 premiers mots,0.0009069871399737798
+lot8_en_fraud_710,split_lot,26 premiers mots,0.9915334701820786
+lot8_fr_legit_711,split_lot,26 premiers mots,0.0002938984811209427
+lot8_ar_fraud_712,split_lot,26 premiers mots,0.9988125664937875
+lot8_en_legit_713,split_lot,26 premiers mots,1.5083813849789624e-05
+lot8_fr_fraud_714,split_lot,26 premiers mots,0.999533352217628
+lot8_ar_legit_715,split_lot,26 premiers mots,0.0042663960222019005
+lot8_en_fraud_716,split_lot,26 premiers mots,0.9999438549561572
+lot8_fr_legit_717,split_lot,26 premiers mots,0.0014442900947772735
+lot8_ar_fraud_718,split_lot,26 premiers mots,0.9985575908088219
+lot8_en_legit_719,split_lot,26 premiers mots,0.0003955164648729054
+lot8_fr_fraud_720,split_lot,26 premiers mots,0.999429746993319
+lot8_ar_legit_721,split_lot,26 premiers mots,0.0044196970507354395
+lot8_en_fraud_722,split_lot,26 premiers mots,0.9983603147191003
+lot8_fr_legit_723,split_lot,26 premiers mots,0.0015779580818364892
+lot8_ar_fraud_724,split_lot,26 premiers mots,0.9926672854376609
+lot8_en_legit_725,split_lot,26 premiers mots,0.0001981868219572937
+lot8_fr_fraud_726,split_lot,26 premiers mots,0.9999415090888323
+lot8_ar_legit_727,split_lot,26 premiers mots,0.01530759722544249
+lot8_en_fraud_728,split_lot,26 premiers mots,0.9999940417720123
+lot8_fr_legit_729,split_lot,26 premiers mots,0.003177948854534498
+lot8_ar_fraud_730,split_lot,26 premiers mots,0.9987429843100932
+lot8_en_legit_731,split_lot,26 premiers mots,0.00023213240936547722
+lot8_fr_fraud_732,split_lot,26 premiers mots,0.9998837813570165
+lot8_ar_legit_733,split_lot,26 premiers mots,0.004807070741118726
+lot8_en_fraud_734,split_lot,26 premiers mots,0.9915334701820786
+lot8_fr_legit_735,split_lot,26 premiers mots,0.00012703823636879837
+lot8_ar_fraud_736,split_lot,26 premiers mots,0.9995849480664232
+lot8_en_legit_737,split_lot,26 premiers mots,0.0006485583853056602
+lot8_fr_fraud_738,split_lot,26 premiers mots,0.9993715794131106
+lot8_ar_legit_739,split_lot,26 premiers mots,0.002481116512004303
+lot8_en_fraud_740,split_lot,26 premiers mots,0.9999862691126087
+lot8_fr_legit_741,split_lot,26 premiers mots,0.005450029691739899
+lot8_ar_fraud_742,split_lot,26 premiers mots,0.9983762120621836
+lot8_en_legit_743,split_lot,26 premiers mots,0.00013447969683388103
+lot8_fr_fraud_744,split_lot,26 premiers mots,0.9991049174050142
+lot8_ar_legit_745,split_lot,26 premiers mots,0.017801885939541903
+lot8_en_fraud_746,split_lot,26 premiers mots,0.9985380241121026
+lot8_fr_legit_747,split_lot,26 premiers mots,0.0057467681475943415
+lot8_ar_fraud_748,split_lot,26 premiers mots,0.9989444945267291
+lot8_en_legit_749,split_lot,26 premiers mots,0.006474575378362936
+lot8_fr_fraud_750,split_lot,26 premiers mots,0.9911858437612884
+lot8_ar_legit_751,split_lot,26 premiers mots,0.02845267285945044
+lot8_en_fraud_752,split_lot,26 premiers mots,0.997070634274278
+lot8_fr_legit_753,split_lot,26 premiers mots,0.002441386461146043
+lot8_ar_fraud_754,split_lot,26 premiers mots,0.9979186043898673
+lot8_en_legit_755,split_lot,26 premiers mots,0.0032680061315522187
+lot8_fr_fraud_756,split_lot,26 premiers mots,0.9998203306537503
+lot8_ar_legit_757,split_lot,26 premiers mots,0.0025769166939739996
+lot8_en_fraud_758,split_lot,26 premiers mots,0.9999657977700983
+lot8_fr_legit_759,split_lot,26 premiers mots,0.004637553815022396
+lot8_ar_fraud_760,split_lot,26 premiers mots,0.9968485244411962
+lot8_en_legit_761,split_lot,26 premiers mots,0.00020353542210303454
+lot8_fr_fraud_762,split_lot,26 premiers mots,0.9273312378666797
+lot8_ar_legit_763,split_lot,26 premiers mots,0.004291177215096132
+lot8_en_fraud_764,split_lot,26 premiers mots,0.9989863251446331
+lot8_fr_legit_765,split_lot,26 premiers mots,0.03151264398996489
+lot8_ar_fraud_766,split_lot,26 premiers mots,0.9995849480664232
+lot8_en_legit_767,split_lot,26 premiers mots,0.001946255537561963
+lot8_fr_fraud_768,split_lot,26 premiers mots,0.9994626485746927
+lot8_ar_legit_769,split_lot,26 premiers mots,0.010783331669233221
+lot8_en_fraud_770,split_lot,26 premiers mots,0.9999196905904727
+lot8_fr_legit_771,split_lot,26 premiers mots,0.0074350140066543275
+lot8_ar_fraud_772,split_lot,26 premiers mots,0.9945788796037712
+lot8_en_legit_773,split_lot,26 premiers mots,0.0007827030600601929
+lot8_fr_fraud_774,split_lot,26 premiers mots,0.8930946484613007
+lot8_ar_legit_775,split_lot,26 premiers mots,0.00030522993009023314
+lot8_en_fraud_776,split_lot,26 premiers mots,0.9998812105206227
+lot8_fr_legit_777,split_lot,26 premiers mots,0.02028416458324405
+lot8_ar_fraud_778,split_lot,26 premiers mots,0.9975367090054327
+lot8_en_legit_779,split_lot,26 premiers mots,0.006408803343399445
+lot8_fr_fraud_780,split_lot,26 premiers mots,0.9999916785004377
+lot8_ar_legit_781,split_lot,26 premiers mots,0.0013589050935306722
+lot8_en_fraud_782,split_lot,26 premiers mots,0.999523654052608
+lot8_fr_legit_783,split_lot,26 premiers mots,0.005600613515639979
+lot8_ar_fraud_784,split_lot,26 premiers mots,0.9954893430476903
+lot8_en_legit_785,split_lot,26 premiers mots,0.00040720709686695156
+lot8_fr_fraud_786,split_lot,26 premiers mots,0.9991821846087654
+lot8_ar_legit_787,split_lot,26 premiers mots,0.0010701470823871754
+lot8_en_fraud_788,split_lot,26 premiers mots,0.9980913037835353
+lot8_ar_legit_789,split_lot,26 premiers mots,0.0071975597462998085
+lot8_ar_fraud_790,split_lot,26 premiers mots,0.9997107943388781
+lot8_en_legit_791,split_lot,26 premiers mots,0.00042460095787272474
+lot8_en_fraud_792,split_lot,26 premiers mots,0.9963608754123842
+lot8_fr_legit_793,split_lot,26 premiers mots,0.004578692869783435
+lot8_fr_fraud_794,split_lot,26 premiers mots,0.9969246636696493
+lot8_ar_legit_795,split_lot,26 premiers mots,0.0010125290830453545
+lot8_ar_fraud_796,split_lot,26 premiers mots,0.9997289227236663
+lot8_en_legit_797,split_lot,26 premiers mots,4.884787735256954e-05
+lot8_en_fraud_798,split_lot,26 premiers mots,0.9999438549561572
+lot8_ar_legit_799,split_lot,26 premiers mots,0.00014388172778061122
+lot8_ar_fraud_800,split_lot,26 premiers mots,0.9995743599221281
+lot17_fr_legit_1601,split_lot,26 premiers mots,0.0017058991923152463
+lot17_en_fraud_1602,split_lot,26 premiers mots,0.9958926178207366
+lot17_ar_legit_1603,split_lot,26 premiers mots,0.0038616433644096644
+lot17_fr_legit_1604,split_lot,26 premiers mots,1.1948597415175565e-05
+lot17_en_fraud_1605,split_lot,26 premiers mots,0.9848358875561256
+lot17_ar_legit_1606,split_lot,26 premiers mots,0.006779374294704492
+lot17_en_fraud_1607,split_lot,26 premiers mots,0.9991531070159879
+lot17_fr_legit_1608,split_lot,26 premiers mots,0.0013514422064163241
+lot17_ar_legit_1609,split_lot,26 premiers mots,0.0003141918687858855
+lot17_fr_legit_1610,split_lot,26 premiers mots,0.0012105544170293281
+lot17_en_legit_1611,split_lot,26 premiers mots,0.06292953911504905
+lot17_fr_fraud_1612,split_lot,26 premiers mots,0.9952560496586436
+lot17_ar_fraud_1613,split_lot,26 premiers mots,0.9992518256008514
+lot17_en_legit_1614,split_lot,26 premiers mots,0.00011662312520087497
+lot17_fr_fraud_1615,split_lot,26 premiers mots,0.9993380692978218
+lot17_ar_fraud_1616,split_lot,26 premiers mots,0.998790991463647
+lot17_en_legit_1617,split_lot,26 premiers mots,0.010446418563159587
+lot17_fr_fraud_1618,split_lot,26 premiers mots,0.9718973413888735
+lot17_ar_fraud_1619,split_lot,26 premiers mots,0.9990806273841993
+lot17_en_legit_1620,split_lot,26 premiers mots,0.020985662585808272
+lot17_ar_legit_1621,split_lot,26 premiers mots,0.00030987083244158177
+lot17_en_legit_1622,split_lot,26 premiers mots,0.000957623493723412
+lot17_fr_fraud_1623,split_lot,26 premiers mots,0.9999203082436674
+lot17_ar_legit_1624,split_lot,26 premiers mots,0.0003517587525072858
+lot17_en_legit_1625,split_lot,26 premiers mots,0.00015143312039289964
+lot17_fr_fraud_1626,split_lot,26 premiers mots,0.9958624188079684
+lot17_ar_legit_1627,split_lot,26 premiers mots,0.00012085678121175706
+lot17_en_legit_1628,split_lot,26 premiers mots,0.0010620350250864303
+lot17_fr_fraud_1629,split_lot,26 premiers mots,0.997987693499559
+lot17_ar_legit_1630,split_lot,26 premiers mots,0.003581183408266299
+lot17_fr_fraud_1631,split_lot,26 premiers mots,0.998257332707368
+lot17_en_fraud_1632,split_lot,26 premiers mots,0.9999458852097524
+lot17_ar_legit_1633,split_lot,26 premiers mots,0.005143315533747459
+lot17_fr_fraud_1634,split_lot,26 premiers mots,0.9868290039090057
+lot17_en_fraud_1635,split_lot,26 premiers mots,0.9979953685041087
+lot17_ar_legit_1636,split_lot,26 premiers mots,0.0036201873474628206
+lot17_fr_fraud_1637,split_lot,26 premiers mots,0.9976433597333386
+lot17_en_fraud_1638,split_lot,26 premiers mots,0.9987157451620567
+lot17_ar_legit_1639,split_lot,26 premiers mots,0.0038783706001806672
+lot17_fr_fraud_1640,split_lot,26 premiers mots,0.9985117054793919
+lot17_en_legit_1641,split_lot,26 premiers mots,0.0007466153290422762
+lot17_fr_legit_1642,split_lot,26 premiers mots,0.003918547837360587
+lot17_ar_fraud_1643,split_lot,26 premiers mots,0.9799569580251047
+lot17_en_legit_1644,split_lot,26 premiers mots,0.0002245244359620713
+lot17_fr_legit_1645,split_lot,26 premiers mots,0.004433392800158071
+lot17_ar_fraud_1646,split_lot,26 premiers mots,0.9968505234174115
+lot17_en_legit_1647,split_lot,26 premiers mots,0.0009133657952293459
+lot17_fr_legit_1648,split_lot,26 premiers mots,0.000991481992411672
+lot17_ar_fraud_1649,split_lot,26 premiers mots,0.9998645157841438
+lot17_en_legit_1650,split_lot,26 premiers mots,0.002829223341286032
+lot17_ar_fraud_1651,split_lot,26 premiers mots,0.9983541124724031
+lot17_en_fraud_1652,split_lot,26 premiers mots,0.9993508439312283
+lot17_fr_legit_1653,split_lot,26 premiers mots,0.0002741690864619277
+lot17_ar_fraud_1654,split_lot,26 premiers mots,0.9978041957002325
+lot17_en_fraud_1655,split_lot,26 premiers mots,0.9966226364576148
+lot17_fr_legit_1656,split_lot,26 premiers mots,0.15983843261002836
+lot17_ar_fraud_1657,split_lot,26 premiers mots,0.9997776960500194
+lot17_en_fraud_1658,split_lot,26 premiers mots,0.9999011320225795
+lot17_fr_legit_1659,split_lot,26 premiers mots,0.0007157867897096032
+lot17_ar_fraud_1660,split_lot,26 premiers mots,0.9999261492578607
+lot17_fr_legit_1661,split_lot,26 premiers mots,0.0037040639290605516
+lot17_en_legit_1662,split_lot,26 premiers mots,5.717941612916112e-06
+lot17_ar_fraud_1663,split_lot,26 premiers mots,0.9960380326642106
+lot17_fr_legit_1664,split_lot,26 premiers mots,0.07287881486958717
+lot17_en_legit_1665,split_lot,26 premiers mots,0.00018195068072490462
+lot17_ar_fraud_1666,split_lot,26 premiers mots,0.9700391857305256
+lot17_fr_legit_1667,split_lot,26 premiers mots,0.08189171046374018
+lot17_en_legit_1668,split_lot,26 premiers mots,7.41876074009138e-05
+lot17_ar_fraud_1669,split_lot,26 premiers mots,0.9887488740189195
+lot17_fr_legit_1670,split_lot,26 premiers mots,6.434287714460332e-05
+lot17_en_fraud_1671,split_lot,26 premiers mots,0.9999791222393892
+lot17_fr_fraud_1672,split_lot,26 premiers mots,0.999661676322404
+lot17_ar_legit_1673,split_lot,26 premiers mots,0.0013113784606494402
+lot17_en_fraud_1674,split_lot,26 premiers mots,0.9959489558854233
+lot17_fr_fraud_1675,split_lot,26 premiers mots,0.986421239376766
+lot17_ar_legit_1676,split_lot,26 premiers mots,7.289548510240497e-05
+lot17_en_fraud_1677,split_lot,26 premiers mots,0.9960988437519439
+lot17_fr_fraud_1678,split_lot,26 premiers mots,0.9980617410112269
+lot17_ar_legit_1679,split_lot,26 premiers mots,0.018178537323919476
+lot17_en_fraud_1680,split_lot,26 premiers mots,0.9998574728977665
+lot17_ar_legit_1681,split_lot,26 premiers mots,0.0013850516518653694
+lot17_en_fraud_1682,split_lot,26 premiers mots,0.9998988232155179
+lot17_fr_legit_1683,split_lot,26 premiers mots,0.005773743120374702
+lot17_ar_legit_1684,split_lot,26 premiers mots,0.003309676574935696
+lot17_en_fraud_1685,split_lot,26 premiers mots,0.9999123308354219
+lot17_fr_legit_1686,split_lot,26 premiers mots,5.9807419291306155e-05
+lot17_ar_legit_1687,split_lot,26 premiers mots,0.05781029216241735
+lot17_en_fraud_1688,split_lot,26 premiers mots,0.9952214996560287
+lot17_fr_legit_1689,split_lot,26 premiers mots,6.732404075895327e-05
+lot17_ar_legit_1690,split_lot,26 premiers mots,0.0013179880433976199
+lot17_fr_fraud_1691,split_lot,26 premiers mots,0.9981229586873688
+lot17_en_legit_1692,split_lot,26 premiers mots,0.010028590679427367
+lot17_ar_fraud_1693,split_lot,26 premiers mots,0.9998651510761384
+lot17_fr_fraud_1694,split_lot,26 premiers mots,0.9992870867548325
+lot17_en_legit_1695,split_lot,26 premiers mots,3.7189889754278793e-06
+lot17_ar_fraud_1696,split_lot,26 premiers mots,0.9655368707831887
+lot17_fr_fraud_1697,split_lot,26 premiers mots,0.9993301074529336
+lot17_en_legit_1698,split_lot,26 premiers mots,0.00014902334767303083
+lot17_ar_fraud_1699,split_lot,26 premiers mots,0.9996930484277166
+lot17_fr_fraud_1700,split_lot,26 premiers mots,0.9934143188016308
+lot26_fr_legit_2501,split_lot,26 premiers mots,0.014490907820783452
+lot26_fr_fraud_2502,split_lot,26 premiers mots,0.9766891504195768
+lot26_ar_legit_2503,split_lot,26 premiers mots,0.0005256812608353384
+lot26_ar_fraud_2504,split_lot,26 premiers mots,0.9795242707719803
+lot26_en_legit_2505,split_lot,26 premiers mots,0.007123374952807082
+lot26_en_fraud_2506,split_lot,26 premiers mots,0.9982045991568482
+lot26_fr_legit_2507,split_lot,26 premiers mots,0.03285543630553311
+lot26_fr_fraud_2508,split_lot,26 premiers mots,0.9958492511392042
+lot26_ar_legit_2509,split_lot,26 premiers mots,0.005173960550597219
+lot26_ar_fraud_2510,split_lot,26 premiers mots,0.9998612499408248
+lot26_en_legit_2511,split_lot,26 premiers mots,0.00014883263080478593
+lot26_en_fraud_2512,split_lot,26 premiers mots,0.9889621215925085
+lot26_fr_legit_2513,split_lot,26 premiers mots,0.2399052768153776
+lot26_fr_fraud_2514,split_lot,26 premiers mots,0.9997848759014739
+lot26_ar_legit_2515,split_lot,26 premiers mots,0.010358767904052716
+lot26_ar_fraud_2516,split_lot,26 premiers mots,0.9988829254511463
+lot26_en_legit_2517,split_lot,26 premiers mots,0.0019216162382906484
+lot26_en_fraud_2518,split_lot,26 premiers mots,0.9974354214362199
+lot26_fr_legit_2519,split_lot,26 premiers mots,0.00019694254692846733
+lot26_fr_fraud_2520,split_lot,26 premiers mots,0.9998802659746603
+lot26_ar_legit_2521,split_lot,26 premiers mots,0.0029014845514069164
+lot26_ar_fraud_2522,split_lot,26 premiers mots,0.9915196668714814
+lot26_en_legit_2523,split_lot,26 premiers mots,0.04494460787086661
+lot26_en_fraud_2524,split_lot,26 premiers mots,0.9971757290861831
+lot26_fr_legit_2525,split_lot,26 premiers mots,0.09820321459018115
+lot26_fr_fraud_2526,split_lot,26 premiers mots,0.9998993365052757
+lot26_ar_legit_2527,split_lot,26 premiers mots,0.002716418523715088
+lot26_ar_fraud_2528,split_lot,26 premiers mots,0.9999777965251326
+lot26_en_legit_2529,split_lot,26 premiers mots,0.0023656695066997355
+lot26_en_fraud_2530,split_lot,26 premiers mots,0.9910760390493071
+lot26_fr_legit_2531,split_lot,26 premiers mots,0.30532930931372554
+lot26_fr_fraud_2532,split_lot,26 premiers mots,0.9998170769731729
+lot26_ar_legit_2533,split_lot,26 premiers mots,0.0005279657124702229
+lot26_ar_fraud_2534,split_lot,26 premiers mots,0.9964488500590137
+lot26_en_legit_2535,split_lot,26 premiers mots,0.0003509485814623112
+lot26_en_fraud_2536,split_lot,26 premiers mots,0.9951619997526867
+lot26_fr_legit_2537,split_lot,26 premiers mots,0.0006025391402462996
+lot26_fr_fraud_2538,split_lot,26 premiers mots,0.9945971149566305
+lot26_ar_legit_2539,split_lot,26 premiers mots,0.01235970870798201
+lot26_ar_fraud_2540,split_lot,26 premiers mots,0.9996173579238503
+lot26_en_legit_2541,split_lot,26 premiers mots,3.675160211817049e-06
+lot26_en_fraud_2542,split_lot,26 premiers mots,0.9992789617102353
+lot26_fr_legit_2543,split_lot,26 premiers mots,0.00014614920443567066
+lot26_fr_fraud_2544,split_lot,26 premiers mots,0.9999478280693974
+lot26_ar_legit_2545,split_lot,26 premiers mots,0.0016702117764944146
+lot26_ar_fraud_2546,split_lot,26 premiers mots,0.9948496915421995
+lot26_en_legit_2547,split_lot,26 premiers mots,0.008155362431269257
+lot26_en_fraud_2548,split_lot,26 premiers mots,0.9992040368775523
+lot26_fr_legit_2549,split_lot,26 premiers mots,0.0039476702757571085
+lot26_fr_fraud_2550,split_lot,26 premiers mots,0.9982392624351002
+lot26_ar_legit_2551,split_lot,26 premiers mots,0.017012449019995147
+lot26_ar_fraud_2552,split_lot,26 premiers mots,0.9958640769747812
+lot26_en_legit_2553,split_lot,26 premiers mots,0.021548805999784246
+lot26_en_fraud_2554,split_lot,26 premiers mots,0.9991149138640079
+lot26_fr_legit_2555,split_lot,26 premiers mots,0.001299821434000258
+lot26_fr_fraud_2556,split_lot,26 premiers mots,0.9966139053016194
+lot26_ar_legit_2557,split_lot,26 premiers mots,0.004201408092985166
+lot26_ar_fraud_2558,split_lot,26 premiers mots,0.9992514945273034
+lot26_en_legit_2559,split_lot,26 premiers mots,0.011921351989105957
+lot26_en_fraud_2560,split_lot,26 premiers mots,0.9932422988279626
+lot26_fr_legit_2561,split_lot,26 premiers mots,0.00039442482893195253
+lot26_fr_fraud_2562,split_lot,26 premiers mots,0.9996432921024605
+lot26_ar_legit_2563,split_lot,26 premiers mots,0.009879462554739501
+lot26_ar_fraud_2564,split_lot,26 premiers mots,0.993603967756074
+lot26_en_legit_2565,split_lot,26 premiers mots,0.0010224873800908053
+lot26_en_fraud_2566,split_lot,26 premiers mots,0.9998492805256918
+lot26_fr_legit_2567,split_lot,26 premiers mots,0.00031535108630585223
+lot26_fr_fraud_2568,split_lot,26 premiers mots,0.9934654367969851
+lot26_ar_legit_2569,split_lot,26 premiers mots,0.004341647900987939
+lot26_ar_fraud_2570,split_lot,26 premiers mots,0.9991474670879207
+lot26_en_legit_2571,split_lot,26 premiers mots,0.0006469273321612966
+lot26_en_fraud_2572,split_lot,26 premiers mots,0.9772204132665375
+lot26_fr_legit_2573,split_lot,26 premiers mots,0.0010022827043195122
+lot26_fr_fraud_2574,split_lot,26 premiers mots,0.9990565533066613
+lot26_ar_legit_2575,split_lot,26 premiers mots,0.05552032233605862
+lot26_ar_fraud_2576,split_lot,26 premiers mots,0.9983890614883986
+lot26_en_legit_2577,split_lot,26 premiers mots,0.00032156985012083187
+lot26_en_fraud_2578,split_lot,26 premiers mots,0.9999148708688815
+lot26_fr_legit_2579,split_lot,26 premiers mots,0.021611551267525682
+lot26_fr_fraud_2580,split_lot,26 premiers mots,0.9940687145296998
+lot26_ar_legit_2581,split_lot,26 premiers mots,9.335773353123557e-05
+lot26_ar_fraud_2582,split_lot,26 premiers mots,0.9839598496194029
+lot26_en_legit_2583,split_lot,26 premiers mots,0.0019976135081285133
+lot26_en_fraud_2584,split_lot,26 premiers mots,0.9998709980722209
+lot26_fr_legit_2585,split_lot,26 premiers mots,0.0010650681944436534
+lot26_fr_fraud_2586,split_lot,26 premiers mots,0.996276896350989
+lot26_ar_legit_2587,split_lot,26 premiers mots,0.003820351856949701
+lot26_ar_fraud_2588,split_lot,26 premiers mots,0.994001370726173
+lot26_en_legit_2589,split_lot,26 premiers mots,0.0018324631287937828
+lot26_en_fraud_2590,split_lot,26 premiers mots,0.9995222364613023
+lot26_fr_legit_2591,split_lot,26 premiers mots,0.0022057788621662575
+lot26_fr_fraud_2592,split_lot,26 premiers mots,0.99821053452494
+lot26_ar_legit_2593,split_lot,26 premiers mots,0.001071175460533024
+lot26_ar_fraud_2594,split_lot,26 premiers mots,0.9980882894671521
+lot26_en_legit_2595,split_lot,26 premiers mots,0.000605806356208091
+lot26_en_fraud_2596,split_lot,26 premiers mots,0.9969838459838404
+lot26_fr_legit_2597,split_lot,26 premiers mots,7.512241656250387e-05
+lot26_fr_fraud_2598,split_lot,26 premiers mots,0.9964931508748149
+lot26_ar_legit_2599,split_lot,26 premiers mots,0.0023876733563216474
+lot26_ar_fraud_2600,split_lot,26 premiers mots,0.9980163247896494
+lot30_fr_legit_2901,split_lot,26 premiers mots,0.010476707595174157
+lot30_fr_fraud_2902,split_lot,26 premiers mots,0.9959518370474622
+lot30_ar_legit_2903,split_lot,26 premiers mots,0.006190742121432172
+lot30_ar_fraud_2904,split_lot,26 premiers mots,0.9994661198000714
+lot30_en_legit_2905,split_lot,26 premiers mots,0.0011630435816449233
+lot30_en_fraud_2906,split_lot,26 premiers mots,0.9999932757617379
+lot30_fr_legit_2907,split_lot,26 premiers mots,0.11465879272295439
+lot30_fr_fraud_2908,split_lot,26 premiers mots,0.999765193060802
+lot30_ar_legit_2909,split_lot,26 premiers mots,0.009012893676386
+lot30_ar_fraud_2910,split_lot,26 premiers mots,0.9993726058919651
+lot30_en_legit_2911,split_lot,26 premiers mots,0.0013537828457721433
+lot30_en_fraud_2912,split_lot,26 premiers mots,0.9983166983964377
+lot30_fr_legit_2913,split_lot,26 premiers mots,0.002230087631624117
+lot30_fr_fraud_2914,split_lot,26 premiers mots,0.9983253435058194
+lot30_ar_legit_2915,split_lot,26 premiers mots,0.002669180324156917
+lot30_ar_fraud_2916,split_lot,26 premiers mots,0.9998672788500603
+lot30_en_legit_2917,split_lot,26 premiers mots,0.0029584534314061415
+lot30_en_fraud_2918,split_lot,26 premiers mots,0.9921778206396852
+lot30_fr_legit_2919,split_lot,26 premiers mots,0.12155569696511914
+lot30_fr_fraud_2920,split_lot,26 premiers mots,0.9972936146203667
+lot30_ar_legit_2921,split_lot,26 premiers mots,0.00042499343804270473
+lot30_ar_fraud_2922,split_lot,26 premiers mots,0.9999000083522752
+lot30_en_legit_2923,split_lot,26 premiers mots,0.002509859097595821
+lot30_en_fraud_2924,split_lot,26 premiers mots,0.999940801425378
+lot30_fr_legit_2925,split_lot,26 premiers mots,0.010806042288875486
+lot30_fr_fraud_2926,split_lot,26 premiers mots,0.998689468849609
+lot30_ar_legit_2927,split_lot,26 premiers mots,0.00037961617077826983
+lot30_ar_fraud_2928,split_lot,26 premiers mots,0.9983865295576558
+lot30_en_legit_2929,split_lot,26 premiers mots,0.007046788469651984
+lot30_en_fraud_2930,split_lot,26 premiers mots,0.9774800054543896
+lot30_fr_legit_2931,split_lot,26 premiers mots,0.011434343198498037
+lot30_fr_fraud_2932,split_lot,26 premiers mots,0.9996022079727483
+lot30_ar_legit_2933,split_lot,26 premiers mots,0.0016994652210781092
+lot30_ar_fraud_2934,split_lot,26 premiers mots,0.9946552289494497
+lot30_en_legit_2935,split_lot,26 premiers mots,0.000570862148652294
+lot30_en_fraud_2936,split_lot,26 premiers mots,0.9998631478613783
+lot30_fr_legit_2937,split_lot,26 premiers mots,0.0042918794295629045
+lot30_fr_fraud_2938,split_lot,26 premiers mots,0.9996340092644321
+lot30_ar_legit_2939,split_lot,26 premiers mots,0.023251874837198108
+lot30_ar_fraud_2940,split_lot,26 premiers mots,0.999899951536179
+lot30_en_legit_2941,split_lot,26 premiers mots,0.0006136620976266299
+lot30_en_fraud_2942,split_lot,26 premiers mots,0.9956839164076257
+lot30_fr_legit_2943,split_lot,26 premiers mots,0.1826184660846491
+lot30_fr_fraud_2944,split_lot,26 premiers mots,0.994662081134944
+lot30_ar_legit_2945,split_lot,26 premiers mots,0.00020394401670039095
+lot30_ar_fraud_2946,split_lot,26 premiers mots,0.9988477391503936
+lot30_en_legit_2947,split_lot,26 premiers mots,0.0038261295874917984
+lot30_en_fraud_2948,split_lot,26 premiers mots,0.9997857616274644
+lot30_fr_legit_2949,split_lot,26 premiers mots,0.00417446272190915
+lot30_fr_fraud_2950,split_lot,26 premiers mots,0.9986697515660043
+lot30_ar_legit_2951,split_lot,26 premiers mots,0.0013242076077563867
+lot30_ar_fraud_2952,split_lot,26 premiers mots,0.9993267711810744
+lot30_en_legit_2953,split_lot,26 premiers mots,0.0003011048888539349
+lot30_en_fraud_2954,split_lot,26 premiers mots,0.9997470151230392
+lot30_fr_legit_2955,split_lot,26 premiers mots,0.026134030842194837
+lot30_fr_fraud_2956,split_lot,26 premiers mots,0.9994702596892053
+lot30_ar_legit_2957,split_lot,26 premiers mots,0.00045296151045908883
+lot30_ar_fraud_2958,split_lot,26 premiers mots,0.9989329766485473
+lot30_en_legit_2959,split_lot,26 premiers mots,0.00495543546015704
+lot30_en_fraud_2960,split_lot,26 premiers mots,0.99998958794357
+lot30_fr_legit_2961,split_lot,26 premiers mots,0.003507809382788861
+lot30_fr_fraud_2962,split_lot,26 premiers mots,0.991993530586241
+lot30_ar_legit_2963,split_lot,26 premiers mots,0.0023358580968147616
+lot30_ar_fraud_2964,split_lot,26 premiers mots,0.9993669701995679
+lot30_en_legit_2965,split_lot,26 premiers mots,0.00012839494018496633
+lot30_en_fraud_2966,split_lot,26 premiers mots,0.9995033878150419
+lot30_fr_legit_2967,split_lot,26 premiers mots,0.31639759482219054
+lot30_fr_fraud_2968,split_lot,26 premiers mots,0.9996210175625148
+lot30_ar_legit_2969,split_lot,26 premiers mots,0.00102614293130444
+lot30_ar_fraud_2970,split_lot,26 premiers mots,0.9937179319552308
+lot30_en_legit_2971,split_lot,26 premiers mots,0.0008946930030030779
+lot30_en_fraud_2972,split_lot,26 premiers mots,0.9914690974343529
+lot30_fr_legit_2973,split_lot,26 premiers mots,0.06329464886299158
+lot30_fr_fraud_2974,split_lot,26 premiers mots,0.9347834170781149
+lot30_ar_legit_2975,split_lot,26 premiers mots,0.00020380121751346092
+lot30_ar_fraud_2976,split_lot,26 premiers mots,0.999565308755398
+lot30_en_legit_2977,split_lot,26 premiers mots,0.0013088627064559725
+lot30_en_fraud_2978,split_lot,26 premiers mots,0.9996430730485123
+lot30_fr_legit_2979,split_lot,26 premiers mots,0.07503251383950285
+lot30_fr_fraud_2980,split_lot,26 premiers mots,0.9847358874924111
+lot30_ar_legit_2981,split_lot,26 premiers mots,0.00025312170428245514
+lot30_ar_fraud_2982,split_lot,26 premiers mots,0.9998357424744686
+lot30_en_legit_2983,split_lot,26 premiers mots,0.00013939317375633863
+lot30_en_fraud_2984,split_lot,26 premiers mots,0.9991602599512672
+lot30_fr_legit_2985,split_lot,26 premiers mots,0.38818975313218
+lot30_fr_fraud_2986,split_lot,26 premiers mots,0.9994687087054632
+lot30_ar_legit_2987,split_lot,26 premiers mots,0.0009981670496712865
+lot30_ar_fraud_2988,split_lot,26 premiers mots,0.9998586663916877
+lot30_en_legit_2989,split_lot,26 premiers mots,0.006910339848844339
+lot30_en_fraud_2990,split_lot,26 premiers mots,0.9987111278764522
+lot30_fr_legit_2991,split_lot,26 premiers mots,0.0038753038722630284
+lot30_fr_fraud_2992,split_lot,26 premiers mots,0.9984446256557898
+lot30_ar_legit_2993,split_lot,26 premiers mots,0.04150793329761232
+lot30_ar_fraud_2994,split_lot,26 premiers mots,0.9999443860518106
+lot30_en_legit_2995,split_lot,26 premiers mots,0.06673988440428585
+lot30_en_fraud_2996,split_lot,26 premiers mots,0.997744214430059
+lot30_fr_legit_2997,split_lot,26 premiers mots,0.07569965037489464
+lot30_fr_fraud_2998,split_lot,26 premiers mots,0.9995232570136063
+lot30_ar_legit_2999,split_lot,26 premiers mots,0.00025345354813387027
+lot30_ar_fraud_3000,split_lot,26 premiers mots,0.9999375609090556

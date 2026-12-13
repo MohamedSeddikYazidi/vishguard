@@ -1,0 +1,33 @@
+model,type,split,version,accuracy,f1,auc,seuil
+TF-IDF caractères,classique,split_random,normal,1.0,1.0,1.0,0.4499999999999999
+TF-IDF caractères,classique,split_random,sans_ouverture,0.9891067538126361,0.9891065469889926,0.999734194038352,0.4499999999999999
+TF-IDF caractères,classique,split_random,bruit,1.0,1.0,1.0,0.4499999999999999
+TF-IDF caractères,classique,split_random,sans_ouverture+bruit,0.9891067538126361,0.9891059264709373,0.9996202771976457,0.4499999999999999
+TF-IDF caractères,classique,split_lot,normal,0.9975,0.9974999843749024,1.0,0.37999999999999995
+TF-IDF caractères,classique,split_lot,sans_ouverture,0.97,0.9699812382739212,0.9998999974999375,0.37999999999999995
+TF-IDF caractères,classique,split_lot,bruit,0.9975,0.9974999843749024,1.0,0.37999999999999995
+TF-IDF caractères,classique,split_lot,sans_ouverture+bruit,0.9675,0.9674754032737258,0.9997749943748594,0.37999999999999995
+multilingual-e5-small (gelé),Transformer gelé,split_random,normal,0.9956427015250545,0.9956426808429846,1.0,0.24999999999999994
+multilingual-e5-small (gelé),Transformer gelé,split_random,sans_ouverture,0.9825708061002179,0.98257006151743,0.9992595405354092,0.24999999999999994
+multilingual-e5-small (gelé),Transformer gelé,split_random,bruit,0.9956427015250545,0.9956426808429846,0.9999810138598824,0.24999999999999994
+multilingual-e5-small (gelé),Transformer gelé,split_random,sans_ouverture+bruit,0.9738562091503268,0.9738461538461538,0.9987089424719955,0.24999999999999994
+multilingual-e5-small (gelé),Transformer gelé,split_lot,normal,0.99,0.9899997499937498,1.0,0.19
+multilingual-e5-small (gelé),Transformer gelé,split_lot,sans_ouverture,0.9625,0.9624810060092922,0.9991999799994999,0.19
+multilingual-e5-small (gelé),Transformer gelé,split_lot,bruit,0.9875,0.987499296835447,0.9999749993749844,0.19
+multilingual-e5-small (gelé),Transformer gelé,split_lot,sans_ouverture+bruit,0.96,0.9599509399013793,0.9988749718742969,0.19
+multilingual-e5-base (gelé),Transformer gelé,split_random,normal,1.0,1.0,1.0,0.21999999999999997
+multilingual-e5-base (gelé),Transformer gelé,split_random,sans_ouverture,0.9869281045751634,0.9869265532432021,0.9999050692994114,0.21999999999999997
+multilingual-e5-base (gelé),Transformer gelé,split_random,bruit,0.9956427015250545,0.9956426808429846,0.9999810138598824,0.21999999999999997
+multilingual-e5-base (gelé),Transformer gelé,split_random,sans_ouverture+bruit,0.9803921568627451,0.9803888058107242,0.9996582494778812,0.21999999999999997
+multilingual-e5-base (gelé),Transformer gelé,split_lot,normal,0.9975,0.9974999843749024,1.0,0.3499999999999999
+multilingual-e5-base (gelé),Transformer gelé,split_lot,sans_ouverture,0.9825,0.9824972651976871,0.9996249906247656,0.3499999999999999
+multilingual-e5-base (gelé),Transformer gelé,split_lot,bruit,0.9975,0.9974999843749024,1.0,0.3499999999999999
+multilingual-e5-base (gelé),Transformer gelé,split_lot,sans_ouverture+bruit,0.985,0.984998499849985,0.9995249881247031,0.3499999999999999
+multilingual-e5-large (gelé),Transformer gelé,split_random,normal,0.9956427015250545,0.9956425153793576,1.0,0.84
+multilingual-e5-large (gelé),Transformer gelé,split_random,sans_ouverture,0.9912854030501089,0.9912843688288016,1.0,0.84
+multilingual-e5-large (gelé),Transformer gelé,split_random,bruit,0.9956427015250545,0.9956425153793576,1.0,0.84
+multilingual-e5-large (gelé),Transformer gelé,split_random,sans_ouverture+bruit,0.9956427015250545,0.9956425153793576,1.0,0.84
+multilingual-e5-large (gelé),Transformer gelé,split_lot,normal,0.9975,0.9974999843749024,1.0,0.4099999999999999
+multilingual-e5-large (gelé),Transformer gelé,split_lot,sans_ouverture,0.9875,0.987499296835447,0.9998249956248906,0.4099999999999999
+multilingual-e5-large (gelé),Transformer gelé,split_lot,bruit,0.9925,0.992499953124707,0.9999749993749844,0.4099999999999999
+multilingual-e5-large (gelé),Transformer gelé,split_lot,sans_ouverture+bruit,0.9875,0.987499296835447,0.9995249881247031,0.4099999999999999

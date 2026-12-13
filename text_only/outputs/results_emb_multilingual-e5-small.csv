@@ -1,0 +1,5 @@
+model,eval,accuracy,f1,auc,f1_en,f1_fr,f1_ar,window
+multilingual-e5-small | texte complet,VISHGUARD split_random,1.0,1.0,1.0,1.0,1.0,1.0,texte complet
+multilingual-e5-small | texte complet,VISHGUARD split_lot,1.0,1.0,1.0,1.0,1.0,1.0,texte complet
+multilingual-e5-small | 26 premiers mots,VISHGUARD split_random,0.9956427015250545,0.9956426808429846,1.0,1.0,0.9865717375630858,1.0,26 premiers mots
+multilingual-e5-small | 26 premiers mots,VISHGUARD split_lot,0.99,0.9899997499937498,1.0,1.0,0.9698822463768115,1.0,26 premiers mots

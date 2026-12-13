@@ -40,3 +40,9 @@ runs/
 
 # Local Git worktrees
 /.worktrees/
+
+# Large datasets and generated artifacts
+*.zip
+*.npz
+*.log
+**/outputs/checkpoint*/
